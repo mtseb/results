@@ -1,0 +1,48 @@
+{
+  "task_name": "WordSynonymsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "WordSynonyms",
+  "dataset_revision": "zenodo:11198396",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2818613008885712,
+  "scores": {
+    "v_measure": 0.2818613008885712,
+    "ari": 0.06743580689071234,
+    "v_measure_per_seed": [
+      0.2808558869557955,
+      0.2889576377739314,
+      0.2817303689393122,
+      0.2803766703163174,
+      0.27925718753968665,
+      0.28408918261572497,
+      0.2776415648858442,
+      0.2860985185435452,
+      0.2778501137697218,
+      0.28175587754583287
+    ],
+    "ari_per_seed": [
+      0.072074679683797,
+      0.068627581669411,
+      0.056139754234088436,
+      0.06257391842474164,
+      0.07243585895241995,
+      0.06762132837678102,
+      0.06372674611167341,
+      0.06910082393742921,
+      0.07266455563347936,
+      0.06939282188330234
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.5773967879940756,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T23:00:28+00:00"
+}

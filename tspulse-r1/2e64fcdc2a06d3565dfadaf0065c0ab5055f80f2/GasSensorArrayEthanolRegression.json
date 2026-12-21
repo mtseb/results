@@ -1,0 +1,25 @@
+{
+  "task_name": "GasSensorArrayEthanolRegression",
+  "task_type": "Regression",
+  "dataset_name": "GasSensorArrayEthanol",
+  "dataset_revision": "zenodo:11235596",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "62662671686399caaf0c3b655dbc503b4ce1c177",
+  "is_code_modified": false,
+  "main_score": 0.41762474872890787,
+  "scores": {
+    "r2": 0.41762474872890787,
+    "rmse": 0.2565754962796168,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.7239103990000046,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T09:29:33+00:00"
+}

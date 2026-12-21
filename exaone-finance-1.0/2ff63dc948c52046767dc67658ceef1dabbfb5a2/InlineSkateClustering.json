@@ -1,0 +1,48 @@
+{
+  "task_name": "InlineSkateClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InlineSkate",
+  "dataset_revision": "zenodo:11197575",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.07746712417423951,
+  "scores": {
+    "v_measure": 0.07746712417423951,
+    "ari": 0.02822854258340616,
+    "v_measure_per_seed": [
+      0.07407511704123776,
+      0.08329709465830186,
+      0.06652422034743032,
+      0.07518716328476614,
+      0.07793941731116466,
+      0.062123941772238775,
+      0.07841602616164273,
+      0.09933033385234784,
+      0.0768245407165252,
+      0.08095338659673966
+    ],
+    "ari_per_seed": [
+      0.030189684152254405,
+      0.032859910857189645,
+      0.025662195185581382,
+      0.028987200409788964,
+      0.029639292395659426,
+      0.02171141337864223,
+      0.027788226406429938,
+      0.03218736453850417,
+      0.021038744814814492,
+      0.032221393695196957
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3894990280095953,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:25:50+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "DailyTemperatureLatitudeRegression",
+  "task_type": "Regression",
+  "dataset_name": "DailyTemperatureLatitude",
+  "dataset_revision": "zenodo:11235506",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.9292396362167498,
+  "scores": {
+    "r2": 0.9292396362167498,
+    "rmse": 5.615014397413897,
+    "alpha": 100.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 100.16825338901253,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T14:43:28+00:00"
+}

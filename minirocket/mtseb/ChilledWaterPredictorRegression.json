@@ -1,0 +1,25 @@
+{
+  "task_name": "ChilledWaterPredictorRegression",
+  "task_type": "Regression",
+  "dataset_name": "ChilledWaterPredictor",
+  "dataset_revision": "zenodo:11235475",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": -11.248145876318768,
+  "scores": {
+    "r2": -11.248145876318768,
+    "rmse": 1779.989051270374,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.78451983100058,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:58:07+00:00"
+}

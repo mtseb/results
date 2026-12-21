@@ -1,0 +1,25 @@
+{
+  "task_name": "ParkingBirmingham_eqRegression",
+  "task_type": "Regression",
+  "dataset_name": "ParkingBirmingham_eq",
+  "dataset_revision": "zenodo:11236708",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2968740318464026,
+  "scores": {
+    "r2": 0.2968740318464026,
+    "rmse": 0.19587709724306432,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.079255224001827,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:02:29+00:00"
+}

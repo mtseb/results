@@ -1,0 +1,48 @@
+{
+  "task_name": "ChlorineConcentrationClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ChlorineConcentration",
+  "dataset_revision": "zenodo:11186229",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.0009673277764633097,
+  "scores": {
+    "v_measure": 0.0009673277764633097,
+    "ari": 0.0004119541932393326,
+    "v_measure_per_seed": [
+      0.0008090395023078233,
+      0.0007661282877542525,
+      0.0007661282877542525,
+      0.0007661282877542525,
+      0.0008090395023078233,
+      0.0007661282877542525,
+      0.0008090395023078233,
+      0.0007661282877542525,
+      0.0007661282877542525,
+      0.0026493895311841117
+    ],
+    "ari_per_seed": [
+      -0.00015485026066412413,
+      -0.0001493282978621119,
+      -0.0001493282978621119,
+      -0.0001493282978621119,
+      -0.00015485026066412413,
+      -0.0001493282978621119,
+      -0.00015485026066412413,
+      -0.0001493282978621119,
+      -0.0001493282978621119,
+      0.0054800625015583694
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.20983120801975,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:43:19+00:00"
+}

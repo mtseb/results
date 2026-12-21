@@ -1,0 +1,179 @@
+{
+  "task_name": "SMAP-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "SMAP-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "timesfm-2.5",
+  "model_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2629013342207094,
+  "scores": {
+    "vus_pr": 0.2629013342207094,
+    "auc_pr": 0.2693350493987208,
+    "n_series": 25,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "144_SMAP_id_1_Sensor_tr_2052_1st_5300.csv": {
+        "vus_pr": 0.7060247602147768,
+        "auc_pr": 0.6931276015258693,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "145_SMAP_id_2_Sensor_tr_2133_1st_5400.csv": {
+        "vus_pr": 0.23162003506516232,
+        "auc_pr": 0.22224033292237008,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "146_SMAP_id_3_Sensor_tr_2128_1st_5000.csv": {
+        "vus_pr": 0.2969760509801459,
+        "auc_pr": 0.49631826782706956,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "147_SMAP_id_4_Sensor_tr_2160_1st_6449.csv": {
+        "vus_pr": 0.011394214103373317,
+        "auc_pr": 0.008958065751423274,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "148_SMAP_id_5_Sensor_tr_2011_1st_5060.csv": {
+        "vus_pr": 0.7470554021759489,
+        "auc_pr": 0.642,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "150_SMAP_id_7_Sensor_tr_2077_1st_5394.csv": {
+        "vus_pr": 0.7280027677632824,
+        "auc_pr": 0.7552607301520242,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "151_SMAP_id_8_Sensor_tr_1971_1st_4870.csv": {
+        "vus_pr": 0.49395782909025726,
+        "auc_pr": 0.4072456900216875,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "152_SMAP_id_9_Sensor_tr_2073_1st_5600.csv": {
+        "vus_pr": 0.07570482852839258,
+        "auc_pr": 0.06787390867845236,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "153_SMAP_id_10_Sensor_tr_1840_1st_4030.csv": {
+        "vus_pr": 0.03554015063815972,
+        "auc_pr": 0.013259970106664855,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "154_SMAP_id_11_Sensor_tr_2117_1st_4770.csv": {
+        "vus_pr": 0.06755048767718227,
+        "auc_pr": 0.05798807796139382,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "155_SMAP_id_12_Sensor_tr_1907_1st_4800.csv": {
+        "vus_pr": 0.06071556325718434,
+        "auc_pr": 0.02917620137299771,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "156_SMAP_id_13_Sensor_tr_1173_1st_2750.csv": {
+        "vus_pr": 0.06682101563350303,
+        "auc_pr": 0.06566382375524235,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "157_SMAP_id_14_Sensor_tr_2126_1st_5000.csv": {
+        "vus_pr": 0.3651858284546352,
+        "auc_pr": 0.6884614371688651,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "158_SMAP_id_15_Sensor_tr_2075_1st_5610.csv": {
+        "vus_pr": 0.05903020795379719,
+        "auc_pr": 0.04392820907879767,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "159_SMAP_id_16_Sensor_tr_1757_1st_2650.csv": {
+        "vus_pr": 0.3715821463305372,
+        "auc_pr": 0.45270799090618996,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "160_SMAP_id_17_Sensor_tr_1832_1st_5300.csv": {
+        "vus_pr": 0.8328600295856291,
+        "auc_pr": 0.8138426030120602,
+        "period": 93.0,
+        "window": 186.0
+      },
+      "161_SMAP_id_18_Sensor_tr_2075_1st_5550.csv": {
+        "vus_pr": 0.08557083272840672,
+        "auc_pr": 0.07890039374038091,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "162_SMAP_id_19_Sensor_tr_1908_1st_4690.csv": {
+        "vus_pr": 0.020622795822273943,
+        "auc_pr": 0.021009713424360307,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "163_SMAP_id_20_Sensor_tr_2051_1st_4575.csv": {
+        "vus_pr": 0.032098740295123114,
+        "auc_pr": 0.0279578563287129,
+        "period": 94.0,
+        "window": 188.0
+      },
+      "165_SMAP_id_22_Sensor_tr_2129_1st_5000.csv": {
+        "vus_pr": 0.12675947206206045,
+        "auc_pr": 0.14635572425122606,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "166_SMAP_id_23_Sensor_tr_1113_1st_1890.csv": {
+        "vus_pr": 0.05074494717333819,
+        "auc_pr": 0.03683720170356286,
+        "period": 57.0,
+        "window": 114.0
+      },
+      "167_SMAP_id_24_Sensor_tr_2094_1st_5600.csv": {
+        "vus_pr": 0.6642217780353359,
+        "auc_pr": 0.582,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "168_SMAP_id_25_Sensor_tr_1998_1st_2098.csv": {
+        "vus_pr": 0.3623245715075928,
+        "auc_pr": 0.325433207881794,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "169_SMAP_id_26_Sensor_tr_1811_1st_4510.csv": {
+        "vus_pr": 0.06277176419374132,
+        "auc_pr": 0.045835952694340217,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "170_SMAP_id_27_Sensor_tr_2160_1st_4690.csv": {
+        "vus_pr": 0.01739713624789581,
+        "auc_pr": 0.01099327470253492,
+        "period": 125.0,
+        "window": 250.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 123.44634255499113,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T03:35:10+00:00"
+}

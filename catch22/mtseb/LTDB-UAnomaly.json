@@ -1,0 +1,73 @@
+{
+  "task_name": "LTDB-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "LTDB-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.4443897909523882,
+  "scores": {
+    "vus_pr": 0.4443897909523882,
+    "auc_pr": 0.362597306089095,
+    "n_series": 8,
+    "n_series_skipped": 1,
+    "skipped_series": [
+      "220_LTDB_id_5_Medical_tr_500_1st_26.csv"
+    ],
+    "per_series": {
+      "216_LTDB_id_1_Medical_tr_500_1st_266.csv": {
+        "vus_pr": 0.2872596496185312,
+        "auc_pr": 0.23197639827681493,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "218_LTDB_id_3_Medical_tr_500_1st_266.csv": {
+        "vus_pr": 0.3091912567187568,
+        "auc_pr": 0.2671773007927766,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv": {
+        "vus_pr": 0.604714916719495,
+        "auc_pr": 0.45232297497081714,
+        "period": 101.0,
+        "window": 202.0
+      },
+      "221_LTDB_id_6_Medical_tr_500_1st_26.csv": {
+        "vus_pr": 0.2973001947767736,
+        "auc_pr": 0.2693469967286137,
+        "period": 45.0,
+        "window": 90.0
+      },
+      "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv": {
+        "vus_pr": 0.7359550945632201,
+        "auc_pr": 0.6063101061810038,
+        "period": 102.0,
+        "window": 204.0
+      },
+      "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv": {
+        "vus_pr": 0.32555312697638905,
+        "auc_pr": 0.2837330497375995,
+        "period": 114.0,
+        "window": 228.0
+      },
+      "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv": {
+        "vus_pr": 0.5507542972935513,
+        "auc_pr": 0.42731431593603963,
+        "period": 115.0,
+        "window": 230.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.020451695000247,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:18:54+00:00"
+}

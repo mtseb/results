@@ -1,0 +1,48 @@
+{
+  "task_name": "InsectWingbeatSoundClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InsectWingbeatSound",
+  "dataset_revision": "zenodo:11197635",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.23158189122298478,
+  "scores": {
+    "v_measure": 0.23158189122298478,
+    "ari": 0.11955112271881645,
+    "v_measure_per_seed": [
+      0.23603178123891455,
+      0.23837119227943135,
+      0.2325543943195011,
+      0.22942275522263,
+      0.2384801044269547,
+      0.22383338580649928,
+      0.2322144608101031,
+      0.22618559430777438,
+      0.23589996332522578,
+      0.22282528049281367
+    ],
+    "ari_per_seed": [
+      0.12622954569038253,
+      0.12225038340048831,
+      0.11853836856321061,
+      0.12093998726421007,
+      0.12220319611357064,
+      0.11310489403809763,
+      0.11356865914292659,
+      0.11696056873426139,
+      0.12447864365892877,
+      0.1172369805820881
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.0892869730014354,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T16:36:17+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "ElectricityPredictorRegression",
+  "task_type": "Regression",
+  "dataset_name": "ElectricityPredictor",
+  "dataset_revision": "zenodo:11235530",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.11969567863618813,
+  "scores": {
+    "r2": 0.11969567863618813,
+    "rmse": 482.17152601309084,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.236170950025553,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:50:22+00:00"
+}

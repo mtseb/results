@@ -1,0 +1,209 @@
+{
+  "task_name": "Exathlon-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "Exathlon-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.5639056033983287,
+  "scores": {
+    "vus_pr": 0.5639056033983287,
+    "auc_pr": 0.5603782513942765,
+    "n_series": 30,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.9186538413847313,
+        "auc_pr": 0.9157194772951323,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "811_Exathlon_id_2_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.9548762003013546,
+        "auc_pr": 0.9532172129350442,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.6611590630803633,
+        "auc_pr": 0.6608647912693022,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "814_Exathlon_id_5_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.9548762003013546,
+        "auc_pr": 0.9532172129350442,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.6611590630803633,
+        "auc_pr": 0.6608647912693022,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "816_Exathlon_id_7_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.13365074674458818,
+        "auc_pr": 0.1332946570993387,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "817_Exathlon_id_8_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.5612158209314358,
+        "auc_pr": 0.5620662790463204,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv": {
+        "vus_pr": 0.1757548207159657,
+        "auc_pr": 0.17397362531997462,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.6837141865215278,
+        "auc_pr": 0.6818083634890343,
+        "period": 5.0,
+        "window": 32.0
+      },
+      "820_Exathlon_id_11_Facility_tr_11665_1st_13484.csv": {
+        "vus_pr": 0.4220874796236752,
+        "auc_pr": 0.42246799966480486,
+        "period": 20.0,
+        "window": 40.0
+      },
+      "821_Exathlon_id_12_Facility_tr_6985_1st_7085.csv": {
+        "vus_pr": 0.6174597311028102,
+        "auc_pr": 0.5700287149652797,
+        "period": 140.0,
+        "window": 280.0
+      },
+      "822_Exathlon_id_13_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.5612158209314358,
+        "auc_pr": 0.5620662790463204,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "823_Exathlon_id_14_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.17298957245260213,
+        "auc_pr": 0.17895439167370075,
+        "period": 5.0,
+        "window": 32.0
+      },
+      "824_Exathlon_id_15_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.8745473659980912,
+        "auc_pr": 0.8750971803267816,
+        "period": 6.0,
+        "window": 32.0
+      },
+      "826_Exathlon_id_17_Facility_tr_11665_1st_13484.csv": {
+        "vus_pr": 0.4220874796236752,
+        "auc_pr": 0.42246799966480486,
+        "period": 20.0,
+        "window": 40.0
+      },
+      "827_Exathlon_id_18_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.8745473659980912,
+        "auc_pr": 0.8750971803267816,
+        "period": 6.0,
+        "window": 32.0
+      },
+      "828_Exathlon_id_19_Facility_tr_11663_1st_13482.csv": {
+        "vus_pr": 0.32724276072333114,
+        "auc_pr": 0.3259496968068307,
+        "period": 25.0,
+        "window": 50.0
+      },
+      "829_Exathlon_id_20_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.13365074674458818,
+        "auc_pr": 0.1332946570993387,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "830_Exathlon_id_21_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.8664085224493465,
+        "auc_pr": 0.8729484402652437,
+        "period": 15.0,
+        "window": 32.0
+      },
+      "831_Exathlon_id_22_Facility_tr_11665_1st_13484.csv": {
+        "vus_pr": 0.4220874796236752,
+        "auc_pr": 0.42246799966480486,
+        "period": 20.0,
+        "window": 40.0
+      },
+      "832_Exathlon_id_23_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.13365074674458818,
+        "auc_pr": 0.1332946570993387,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "833_Exathlon_id_24_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.6611590630803633,
+        "auc_pr": 0.6608647912693022,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "834_Exathlon_id_25_Facility_tr_11665_1st_13484.csv": {
+        "vus_pr": 0.4220874796236752,
+        "auc_pr": 0.42246799966480486,
+        "period": 20.0,
+        "window": 40.0
+      },
+      "835_Exathlon_id_26_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.8906876759715688,
+        "auc_pr": 0.8815578379639775,
+        "period": 20.0,
+        "window": 40.0
+      },
+      "836_Exathlon_id_27_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.6611590630803633,
+        "auc_pr": 0.6608647912693022,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "837_Exathlon_id_28_Facility_tr_8898_1st_8998.csv": {
+        "vus_pr": 0.7762118190852495,
+        "auc_pr": 0.7277243974996526,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "838_Exathlon_id_29_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.5612158209314358,
+        "auc_pr": 0.5620662790463204,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "839_Exathlon_id_30_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.13365074674458818,
+        "auc_pr": 0.1332946570993387,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "840_Exathlon_id_31_Facility_tr_10766_1st_12590.csv": {
+        "vus_pr": 0.8745473659980912,
+        "auc_pr": 0.8750971803267816,
+        "period": 6.0,
+        "window": 32.0
+      },
+      "841_Exathlon_id_32_Facility_tr_11663_1st_13482.csv": {
+        "vus_pr": 0.4034140523569313,
+        "auc_pr": 0.39824800042629444,
+        "period": 15.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 119.90473102800024,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T18:28:30+00:00"
+}

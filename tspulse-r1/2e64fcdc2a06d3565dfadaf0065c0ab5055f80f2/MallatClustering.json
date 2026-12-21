@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.9276173603792754,
+  "scores": {
+    "v_measure": 0.9276173603792754,
+    "ari": 0.8849578083511235,
+    "v_measure_per_seed": [
+      0.9530938780645818,
+      0.8800768237204298,
+      0.9525158224184687,
+      0.9530938780645819,
+      0.9530938780645818,
+      0.8980469228297142,
+      0.8291147185899251,
+      0.9530938780645818,
+      0.9525158224184684,
+      0.9515279815574202
+    ],
+    "ari_per_seed": [
+      0.9447267700996694,
+      0.7750375971008832,
+      0.941601410479746,
+      0.9447267700996694,
+      0.9447267700996694,
+      0.8081161899482994,
+      0.663721459231891,
+      0.9447267700996694,
+      0.941601410479746,
+      0.940592935871991
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.5774175130000003,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T10:03:05+00:00"
+}

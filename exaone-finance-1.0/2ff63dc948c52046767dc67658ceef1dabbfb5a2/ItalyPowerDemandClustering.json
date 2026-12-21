@@ -1,0 +1,48 @@
+{
+  "task_name": "ItalyPowerDemandClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ItalyPowerDemand",
+  "dataset_revision": "zenodo:11197656",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.016326133774314765,
+  "scores": {
+    "v_measure": 0.016326133774314765,
+    "ari": 0.012451609344121031,
+    "v_measure_per_seed": [
+      0.01882973776482856,
+      0.014610170077757516,
+      0.01882973776482856,
+      0.01882973776482856,
+      0.013486981368463312,
+      0.014041534735857375,
+      0.01882973776482856,
+      0.013486981368463312,
+      0.013486981368463312,
+      0.01882973776482856
+    ],
+    "ari_per_seed": [
+      0.0141091442809115,
+      0.011385131500233035,
+      0.0141091442809115,
+      0.0141091442809115,
+      0.010541845093643802,
+      0.010959705255488353,
+      0.0141091442809115,
+      0.010541845093643802,
+      0.010541845093643802,
+      0.0141091442809115
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.2884113439940847,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:26:17+00:00"
+}

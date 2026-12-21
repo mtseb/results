@@ -1,0 +1,25 @@
+{
+  "task_name": "VentilatorPressureRegression",
+  "task_type": "Regression",
+  "dataset_name": "VentilatorPressure",
+  "dataset_revision": "zenodo:11236769",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7168293179734185,
+  "scores": {
+    "r2": 0.7168293179734185,
+    "rmse": 1.6695676804845954,
+    "alpha": 10.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 48.58011164799973,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:07:38+00:00"
+}

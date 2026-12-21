@@ -1,0 +1,48 @@
+{
+  "task_name": "SharePriceIncreaseClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SharePriceIncrease",
+  "dataset_revision": "zenodo:11218021",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.0008675823338886808,
+  "scores": {
+    "v_measure": 0.0008675823338886808,
+    "ari": -0.00474588391166828,
+    "v_measure_per_seed": [
+      0.0002628869005127997,
+      0.0018551812598023845,
+      0.0012369792019921082,
+      0.00013295051814391192,
+      0.00012729045486587975,
+      0.00013295051814391192,
+      0.0011506274287021042,
+      0.0018551812598023845,
+      0.0016335214224611283,
+      0.00028825437446019586
+    ],
+    "ari_per_seed": [
+      -0.002301904989222176,
+      -0.007151824110120726,
+      -0.005758323209122128,
+      -0.0020765624061317464,
+      -0.002001305587160664,
+      -0.0020765624061317464,
+      -0.005680299514555379,
+      -0.007151824110120726,
+      -0.010665529837646223,
+      -0.002594702946471291
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.8745178759854753,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:53:46+00:00"
+}

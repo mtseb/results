@@ -1,0 +1,48 @@
+{
+  "task_name": "SymbolsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Symbols",
+  "dataset_revision": "zenodo:11198322",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8720471174488236,
+  "scores": {
+    "v_measure": 0.8720471174488236,
+    "ari": 0.7750808048764609,
+    "v_measure_per_seed": [
+      0.8935754352467373,
+      0.8645940851197605,
+      0.9295581988045026,
+      0.8936085806480892,
+      0.9337560053691955,
+      0.832131575382674,
+      0.8353877962474069,
+      0.8364083020551363,
+      0.8411926639906332,
+      0.8602585316240988
+    ],
+    "ari_per_seed": [
+      0.7688444054440164,
+      0.7469854873967091,
+      0.9235989985468167,
+      0.768920431101002,
+      0.92828014646504,
+      0.7201771027994497,
+      0.7213296689675622,
+      0.7168891706633946,
+      0.7247677110214833,
+      0.7310149263591353
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 1.265868300019065,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T00:47:41+00:00"
+}

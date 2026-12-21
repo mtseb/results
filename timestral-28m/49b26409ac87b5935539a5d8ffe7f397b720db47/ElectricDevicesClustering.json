@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDevicesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "timestral-28m",
+  "model_revision": "49b26409ac87b5935539a5d8ffe7f397b720db47",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.38646512604060623,
+  "scores": {
+    "v_measure": 0.38646512604060623,
+    "ari": 0.2245477956609699,
+    "v_measure_per_seed": [
+      0.38665491422931386,
+      0.38239825672295313,
+      0.38172311659077446,
+      0.39424934314537363,
+      0.38331817045945243,
+      0.3835598851426531,
+      0.3812470682199001,
+      0.3946737721373343,
+      0.3823982567229531,
+      0.3944284770353543
+    ],
+    "ari_per_seed": [
+      0.27163330505866057,
+      0.20565356487090528,
+      0.2054880770999829,
+      0.24071908130603786,
+      0.20787688330348406,
+      0.2080209526382832,
+      0.2189221802649195,
+      0.24083811328193197,
+      0.20565356487090528,
+      0.24067223391458867
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.7111777670070296,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T05:25:03+00:00"
+}

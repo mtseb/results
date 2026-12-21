@@ -1,0 +1,49 @@
+{
+  "task_name": "LTDB-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "LTDB-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.34521518964338244,
+  "scores": {
+    "vus_pr": 0.34521518964338244,
+    "auc_pr": 0.29749135311834657,
+    "n_series": 4,
+    "n_series_skipped": 1,
+    "skipped_series": [
+      "081_LTDB_id_3_Medical_tr_500_1st_26.csv"
+    ],
+    "per_series": {
+      "079_LTDB_id_1_Medical_tr_3618_1st_3718.csv": {
+        "vus_pr": 0.7640862650761127,
+        "auc_pr": 0.6433091581177774,
+        "period": 102.0,
+        "window": 204.0
+      },
+      "080_LTDB_id_2_Medical_tr_500_1st_266.csv": {
+        "vus_pr": 0.22637253750580708,
+        "auc_pr": 0.20479952940576074,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "083_LTDB_id_5_Medical_tr_15502_1st_15602.csv": {
+        "vus_pr": 0.045186766348227644,
+        "auc_pr": 0.044365371831501556,
+        "period": 7.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 6.109372873000211,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:08:50+00:00"
+}

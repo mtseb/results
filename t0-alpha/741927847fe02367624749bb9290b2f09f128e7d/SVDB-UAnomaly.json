@@ -1,0 +1,137 @@
+{
+  "task_name": "SVDB-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "SVDB-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "t0-alpha",
+  "model_revision": "741927847fe02367624749bb9290b2f09f128e7d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.4492934170330823,
+  "scores": {
+    "vus_pr": 0.4492934170330823,
+    "auc_pr": 0.48519020660533524,
+    "n_series": 18,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "237_SVDB_id_1_Medical_tr_11587_1st_11687.csv": {
+        "vus_pr": 0.6134175223399494,
+        "auc_pr": 0.8921394991067508,
+        "period": 142.0,
+        "window": 284.0
+      },
+      "238_SVDB_id_2_Medical_tr_25000_1st_71963.csv": {
+        "vus_pr": 0.8795285119956555,
+        "auc_pr": 0.8468966593843625,
+        "period": 106.0,
+        "window": 212.0
+      },
+      "239_SVDB_id_3_Medical_tr_50000_1st_106634.csv": {
+        "vus_pr": 0.6203487574798441,
+        "auc_pr": 0.7103590888855628,
+        "period": 124.0,
+        "window": 248.0
+      },
+      "240_SVDB_id_4_Medical_tr_18462_1st_18562.csv": {
+        "vus_pr": 0.3166571227060589,
+        "auc_pr": 0.31857439719696784,
+        "period": 114.0,
+        "window": 228.0
+      },
+      "241_SVDB_id_5_Medical_tr_11587_1st_11687.csv": {
+        "vus_pr": 0.5770968490705487,
+        "auc_pr": 0.8757816851848227,
+        "period": 142.0,
+        "window": 284.0
+      },
+      "243_SVDB_id_7_Medical_tr_11393_1st_11493.csv": {
+        "vus_pr": 0.14462722021589272,
+        "auc_pr": 0.16946216044409929,
+        "period": 122.0,
+        "window": 244.0
+      },
+      "244_SVDB_id_8_Medical_tr_17803_1st_17903.csv": {
+        "vus_pr": 0.6915857879455081,
+        "auc_pr": 0.5966289101099679,
+        "period": 114.0,
+        "window": 228.0
+      },
+      "245_SVDB_id_9_Medical_tr_12607_1st_12707.csv": {
+        "vus_pr": 0.5263998699683913,
+        "auc_pr": 0.44577210385404936,
+        "period": 84.0,
+        "window": 168.0
+      },
+      "246_SVDB_id_10_Medical_tr_20100_1st_68460.csv": {
+        "vus_pr": 0.2712727143876874,
+        "auc_pr": 0.31739987482937937,
+        "period": 111.0,
+        "window": 222.0
+      },
+      "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv": {
+        "vus_pr": 0.6357313344866936,
+        "auc_pr": 0.5350655267381528,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "248_SVDB_id_12_Medical_tr_18462_1st_18562.csv": {
+        "vus_pr": 0.5141416810426164,
+        "auc_pr": 0.48244631935614074,
+        "period": 118.0,
+        "window": 236.0
+      },
+      "249_SVDB_id_13_Medical_tr_50000_1st_54982.csv": {
+        "vus_pr": 0.13146460034715926,
+        "auc_pr": 0.11981590542161494,
+        "period": 131.0,
+        "window": 262.0
+      },
+      "250_SVDB_id_14_Medical_tr_50000_1st_107354.csv": {
+        "vus_pr": 0.4225526109177297,
+        "auc_pr": 0.7719879778544174,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "251_SVDB_id_15_Medical_tr_5421_1st_5521.csv": {
+        "vus_pr": 0.4414466581464071,
+        "auc_pr": 0.3486535113568642,
+        "period": 120.0,
+        "window": 240.0
+      },
+      "253_SVDB_id_17_Medical_tr_17803_1st_17903.csv": {
+        "vus_pr": 0.6617221149579127,
+        "auc_pr": 0.6043204976378849,
+        "period": 114.0,
+        "window": 228.0
+      },
+      "254_SVDB_id_18_Medical_tr_30824_1st_30924.csv": {
+        "vus_pr": 0.33874948814876055,
+        "auc_pr": 0.3737633851892124,
+        "period": 138.0,
+        "window": 276.0
+      },
+      "255_SVDB_id_19_Medical_tr_50000_1st_54982.csv": {
+        "vus_pr": 0.11573820329750872,
+        "auc_pr": 0.10510826686563192,
+        "period": 131.0,
+        "window": 262.0
+      },
+      "256_SVDB_id_20_Medical_tr_6264_1st_6364.csv": {
+        "vus_pr": 0.18480045914115562,
+        "auc_pr": 0.21924794948015255,
+        "period": 108.0,
+        "window": 216.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 35.755543312989175,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T13:16:55+00:00"
+}

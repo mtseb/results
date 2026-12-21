@@ -1,0 +1,138 @@
+{
+  "task_name": "NAB-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "NAB-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "t0-beta",
+  "model_revision": "941e522547ec63f0f2aad57089fa0f5b8498bdf8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.3285734990611224,
+  "scores": {
+    "vus_pr": 0.3285734990611224,
+    "auc_pr": 0.3313070572796702,
+    "n_series": 23,
+    "n_series_skipped": 6,
+    "skipped_series": [
+      "009_NAB_id_9_Traffic_tr_500_1st_438.csv",
+      "010_NAB_id_10_WebService_tr_500_1st_271.csv",
+      "015_NAB_id_15_Synthetic_tr_1007_1st_2787.csv",
+      "020_NAB_id_20_Synthetic_tr_1007_1st_2679.csv",
+      "024_NAB_id_24_Synthetic_tr_1007_1st_2787.csv",
+      "028_NAB_id_28_Facility_tr_1007_1st_3447.csv"
+    ],
+    "per_series": {
+      "001_NAB_id_1_Facility_tr_1007_1st_2014.csv": {
+        "vus_pr": 0.28146587454730104,
+        "auc_pr": 0.3516952637501027,
+        "period": 12.0,
+        "window": 32.0
+      },
+      "002_NAB_id_2_WebService_tr_1500_1st_4106.csv": {
+        "vus_pr": 0.14254893077842365,
+        "auc_pr": 0.14276543756181762,
+        "period": 9.0,
+        "window": 32.0
+      },
+      "005_NAB_id_5_Traffic_tr_594_1st_1645.csv": {
+        "vus_pr": 0.10507997944711844,
+        "auc_pr": 0.10478327495131123,
+        "period": 8.0,
+        "window": 32.0
+      },
+      "006_NAB_id_6_Traffic_tr_2579_1st_5839.csv": {
+        "vus_pr": 0.24975120401847642,
+        "auc_pr": 0.2695551613812073,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "008_NAB_id_8_Synthetic_tr_1007_1st_2734.csv": {
+        "vus_pr": 0.7461854192438193,
+        "auc_pr": 0.6741660735646318,
+        "period": 215.0,
+        "window": 430.0
+      },
+      "011_NAB_id_11_Facility_tr_1007_1st_1526.csv": {
+        "vus_pr": 0.44526594741721964,
+        "auc_pr": 0.4481828403422011,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "013_NAB_id_13_Traffic_tr_623_1st_2084.csv": {
+        "vus_pr": 0.5620617630755077,
+        "auc_pr": 0.5888007851137894,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "014_NAB_id_14_WebService_tr_500_1st_1045.csv": {
+        "vus_pr": 0.23671744448403256,
+        "auc_pr": 0.23130207658194477,
+        "period": 24.0,
+        "window": 48.0
+      },
+      "016_NAB_id_16_Environment_tr_1816_1st_3540.csv": {
+        "vus_pr": 0.1006044262553477,
+        "auc_pr": 0.09771517671764286,
+        "period": 22.0,
+        "window": 44.0
+      },
+      "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv": {
+        "vus_pr": 0.8474494934851793,
+        "auc_pr": 0.870845812044116,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "018_NAB_id_18_Facility_tr_500_1st_669.csv": {
+        "vus_pr": 0.24071393456580495,
+        "auc_pr": 0.23441420724231724,
+        "period": 5.0,
+        "window": 32.0
+      },
+      "019_NAB_id_19_Facility_tr_1007_1st_1171.csv": {
+        "vus_pr": 0.15175412096769428,
+        "auc_pr": 0.18244406935110852,
+        "period": 8.0,
+        "window": 32.0
+      },
+      "022_NAB_id_22_Facility_tr_1007_1st_2980.csv": {
+        "vus_pr": 0.4811784222289572,
+        "auc_pr": 0.44141269393983185,
+        "period": 36.0,
+        "window": 72.0
+      },
+      "023_NAB_id_23_Facility_tr_4512_1st_16551.csv": {
+        "vus_pr": 0.5277710463713917,
+        "auc_pr": 0.5289978586327437,
+        "period": 12.0,
+        "window": 32.0
+      },
+      "025_NAB_id_25_WebService_tr_3958_1st_4614.csv": {
+        "vus_pr": 0.13048685213429673,
+        "auc_pr": 0.12910440787786526,
+        "period": 17.0,
+        "window": 34.0
+      },
+      "026_NAB_id_26_Traffic_tr_624_1st_2261.csv": {
+        "vus_pr": 0.2990961105103042,
+        "auc_pr": 0.2991605974229399,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "027_NAB_id_27_Facility_tr_757_1st_2582.csv": {
+        "vus_pr": 0.03761851450820495,
+        "auc_pr": 0.0368742372788219,
+        "period": 19.0,
+        "window": 38.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 5.2487861779518425,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T11:24:57+00:00"
+}

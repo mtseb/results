@@ -1,0 +1,24 @@
+{
+  "task_name": "FordBClassification",
+  "task_type": "Classification",
+  "dataset_name": "FordB",
+  "dataset_revision": "zenodo:11191172",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7641975308641975,
+  "scores": {
+    "accuracy": 0.7641975308641975,
+    "f1_macro": 0.764067715966261
+  },
+  "leakage": "unseen",
+  "evaluation_time": 13.56064243799483,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T02:26:54+00:00"
+}

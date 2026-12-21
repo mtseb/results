@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5261356952247762,
+  "scores": {
+    "v_measure": 0.5261356952247762,
+    "ari": 0.4206781259042395,
+    "v_measure_per_seed": [
+      0.5173183182489461,
+      0.5172700266030649,
+      0.5498505024767816,
+      0.5495663870544006,
+      0.49470398093170237,
+      0.5026556969117112,
+      0.5393125703335334,
+      0.518537388130996,
+      0.5191058477585926,
+      0.5530362337980343
+    ],
+    "ari_per_seed": [
+      0.41364403191955657,
+      0.4121408181939488,
+      0.44402345829550965,
+      0.4479042852322304,
+      0.3702019269964084,
+      0.39371201089236657,
+      0.43598696410932497,
+      0.3962213621468863,
+      0.4337552744181453,
+      0.45919112683801805
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.281962143999408,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T19:28:53+00:00"
+}

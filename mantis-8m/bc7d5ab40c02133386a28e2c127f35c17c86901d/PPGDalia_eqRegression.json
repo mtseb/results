@@ -1,0 +1,25 @@
+{
+  "task_name": "PPGDalia_eqRegression",
+  "task_type": "Regression",
+  "dataset_name": "PPGDalia_eq",
+  "dataset_revision": "zenodo:18485135",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6064492358432563,
+  "scores": {
+    "r2": 0.6064492358432563,
+    "rmse": 14.034412906213415,
+    "alpha": 31.622776601683793
+  },
+  "leakage": "unseen",
+  "evaluation_time": 36.32837396299874,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T14:39:38+00:00"
+}

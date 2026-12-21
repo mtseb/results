@@ -1,0 +1,48 @@
+{
+  "task_name": "NonInvasiveFetalECGThorax1Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "NonInvasiveFetalECGThorax1",
+  "dataset_revision": "zenodo:11197821",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.41928408327456756,
+  "scores": {
+    "v_measure": 0.41928408327456756,
+    "ari": 0.11704974221750578,
+    "v_measure_per_seed": [
+      0.41616691302115505,
+      0.4172257094224638,
+      0.4148207501649845,
+      0.41761176465892574,
+      0.41798249347599653,
+      0.421445587775046,
+      0.42116242465958914,
+      0.4249589268776224,
+      0.42095590995800775,
+      0.4205103527318843
+    ],
+    "ari_per_seed": [
+      0.11339953804582104,
+      0.11564473428051679,
+      0.1121159911950881,
+      0.11453602881308605,
+      0.11504112655666797,
+      0.1188423613009035,
+      0.12088999965132152,
+      0.12611344681479195,
+      0.11584164196442678,
+      0.11807255355243405
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 9.484518543000377,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:32:26+00:00"
+}

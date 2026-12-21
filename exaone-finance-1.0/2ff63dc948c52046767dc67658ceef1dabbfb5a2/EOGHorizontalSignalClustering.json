@@ -1,0 +1,48 @@
+{
+  "task_name": "EOGHorizontalSignalClustering",
+  "task_type": "Clustering",
+  "dataset_name": "EOGHorizontalSignal",
+  "dataset_revision": "zenodo:11190930",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.46364046483377896,
+  "scores": {
+    "v_measure": 0.46364046483377896,
+    "ari": 0.2654061679752096,
+    "v_measure_per_seed": [
+      0.4893881892429232,
+      0.47349210932223107,
+      0.44719352953705355,
+      0.5039225034159883,
+      0.44039864400560835,
+      0.4819922052582454,
+      0.4547998894473815,
+      0.43820275729277947,
+      0.45194163695851847,
+      0.4550731838570598
+    ],
+    "ari_per_seed": [
+      0.2950061778067452,
+      0.2668168499750009,
+      0.2435950647695545,
+      0.3278896726071511,
+      0.2341030759885892,
+      0.2826875499167811,
+      0.25942273045540365,
+      0.21730333572239793,
+      0.2593707057412893,
+      0.26786651676918344
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.386896223993972,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:48:47+00:00"
+}

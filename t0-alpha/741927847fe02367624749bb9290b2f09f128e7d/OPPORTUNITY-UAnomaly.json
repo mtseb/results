@@ -1,0 +1,182 @@
+{
+  "task_name": "OPPORTUNITY-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "OPPORTUNITY-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "t0-alpha",
+  "model_revision": "741927847fe02367624749bb9290b2f09f128e7d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.05025854685518477,
+  "scores": {
+    "vus_pr": 0.05025854685518477,
+    "auc_pr": 0.04858342074362007,
+    "n_series": 27,
+    "n_series_skipped": 2,
+    "skipped_series": [
+      "844_OPPORTUNITY_id_3_HumanActivity_tr_500_1st_566.csv",
+      "869_OPPORTUNITY_id_28_HumanActivity_tr_500_1st_566.csv"
+    ],
+    "per_series": {
+      "842_OPPORTUNITY_id_1_HumanActivity_tr_7295_1st_27516.csv": {
+        "vus_pr": 0.00801829370689012,
+        "auc_pr": 0.007861196604685549,
+        "period": 13.0,
+        "window": 32.0
+      },
+      "843_OPPORTUNITY_id_2_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.07189016671093293,
+        "auc_pr": 0.0712831738656648,
+        "period": 29.0,
+        "window": 58.0
+      },
+      "845_OPPORTUNITY_id_4_HumanActivity_tr_7295_1st_27516.csv": {
+        "vus_pr": 0.014107563204409685,
+        "auc_pr": 0.013869038196914325,
+        "period": 17.0,
+        "window": 34.0
+      },
+      "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv": {
+        "vus_pr": 0.029339114662427425,
+        "auc_pr": 0.02684636115200096,
+        "period": 50.0,
+        "window": 100.0
+      },
+      "847_OPPORTUNITY_id_6_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.09826357704493477,
+        "auc_pr": 0.09715192883533504,
+        "period": 12.0,
+        "window": 32.0
+      },
+      "848_OPPORTUNITY_id_7_HumanActivity_tr_1477_1st_1577.csv": {
+        "vus_pr": 0.03396531086945054,
+        "auc_pr": 0.03069585001761265,
+        "period": 32.0,
+        "window": 64.0
+      },
+      "849_OPPORTUNITY_id_8_HumanActivity_tr_1100_1st_1200.csv": {
+        "vus_pr": 0.015402106579747867,
+        "auc_pr": 0.01456203016497917,
+        "period": 30.0,
+        "window": 60.0
+      },
+      "850_OPPORTUNITY_id_9_HumanActivity_tr_895_1st_995.csv": {
+        "vus_pr": 0.025412033411898842,
+        "auc_pr": 0.025239479705823135,
+        "period": 8.0,
+        "window": 32.0
+      },
+      "851_OPPORTUNITY_id_10_HumanActivity_tr_6213_1st_7311.csv": {
+        "vus_pr": 0.11859894933509588,
+        "auc_pr": 0.11393716645983873,
+        "period": 224.0,
+        "window": 448.0
+      },
+      "853_OPPORTUNITY_id_12_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.074281703461085,
+        "auc_pr": 0.07244980609548902,
+        "period": 59.0,
+        "window": 118.0
+      },
+      "854_OPPORTUNITY_id_13_HumanActivity_tr_1477_1st_1577.csv": {
+        "vus_pr": 0.018223640580355673,
+        "auc_pr": 0.015658288261665692,
+        "period": 33.0,
+        "window": 66.0
+      },
+      "855_OPPORTUNITY_id_14_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.07420284970190688,
+        "auc_pr": 0.07325072160832413,
+        "period": 35.0,
+        "window": 70.0
+      },
+      "856_OPPORTUNITY_id_15_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.07570464035241001,
+        "auc_pr": 0.07566373808753817,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "857_OPPORTUNITY_id_16_HumanActivity_tr_500_1st_566.csv": {
+        "vus_pr": 0.03809070691245124,
+        "auc_pr": 0.037901497687141884,
+        "period": 12.0,
+        "window": 32.0
+      },
+      "858_OPPORTUNITY_id_17_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.07351068077817512,
+        "auc_pr": 0.07286073393570668,
+        "period": 29.0,
+        "window": 58.0
+      },
+      "859_OPPORTUNITY_id_18_HumanActivity_tr_895_1st_995.csv": {
+        "vus_pr": 0.019359867871910304,
+        "auc_pr": 0.019260542347839152,
+        "period": 6.0,
+        "window": 32.0
+      },
+      "860_OPPORTUNITY_id_19_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.07324125986417054,
+        "auc_pr": 0.07317547708529913,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "861_OPPORTUNITY_id_20_HumanActivity_tr_2085_1st_2185.csv": {
+        "vus_pr": 0.02381151546520053,
+        "auc_pr": 0.02280099738522037,
+        "period": 39.0,
+        "window": 78.0
+      },
+      "862_OPPORTUNITY_id_21_HumanActivity_tr_500_1st_566.csv": {
+        "vus_pr": 0.038394309023140616,
+        "auc_pr": 0.03640795796762689,
+        "period": 40.0,
+        "window": 80.0
+      },
+      "863_OPPORTUNITY_id_22_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.1406423443694019,
+        "auc_pr": 0.1333590400721747,
+        "period": 84.0,
+        "window": 168.0
+      },
+      "865_OPPORTUNITY_id_24_HumanActivity_tr_2085_1st_2185.csv": {
+        "vus_pr": 0.024268540191241555,
+        "auc_pr": 0.023321493361124532,
+        "period": 41.0,
+        "window": 82.0
+      },
+      "866_OPPORTUNITY_id_25_HumanActivity_tr_6213_1st_7311.csv": {
+        "vus_pr": 0.019667089669581996,
+        "auc_pr": 0.019444836970466346,
+        "period": 30.0,
+        "window": 60.0
+      },
+      "867_OPPORTUNITY_id_26_HumanActivity_tr_808_1st_908.csv": {
+        "vus_pr": 0.10959250659252637,
+        "auc_pr": 0.10037370641816125,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "868_OPPORTUNITY_id_27_HumanActivity_tr_2085_1st_2185.csv": {
+        "vus_pr": 0.025165106440683975,
+        "auc_pr": 0.02464968389733102,
+        "period": 20.0,
+        "window": 40.0
+      },
+      "870_OPPORTUNITY_id_29_HumanActivity_tr_1477_1st_1577.csv": {
+        "vus_pr": 0.013309794579589663,
+        "auc_pr": 0.01256077240653851,
+        "period": 32.0,
+        "window": 64.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 16.425528670006315,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T13:00:13+00:00"
+}

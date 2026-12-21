@@ -1,0 +1,25 @@
+{
+  "task_name": "IronConcentrationRegression",
+  "task_type": "Regression",
+  "dataset_name": "IronConcentration",
+  "dataset_revision": "zenodo:11236615",
+  "model_name": "timestral-123m",
+  "model_revision": "5a147287addda85f6acd8da3fb8858fe9af7e8f7",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.3414914875831049,
+  "scores": {
+    "r2": 0.3414914875831049,
+    "rmse": 67.35854263421875,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.8081608740030788,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:06:59+00:00"
+}

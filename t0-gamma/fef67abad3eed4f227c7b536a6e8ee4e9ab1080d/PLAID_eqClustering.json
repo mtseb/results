@@ -1,0 +1,48 @@
+{
+  "task_name": "PLAID_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PLAID_eq",
+  "dataset_revision": "zenodo:11197936",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.34654375703980833,
+  "scores": {
+    "v_measure": 0.34654375703980833,
+    "ari": 0.17561352100626673,
+    "v_measure_per_seed": [
+      0.34374322673811836,
+      0.328953840812997,
+      0.3679250527705877,
+      0.3801342433420913,
+      0.3342541814531121,
+      0.36398922207361717,
+      0.352679000961238,
+      0.3263230811627998,
+      0.3307491817916772,
+      0.33668653929184483
+    ],
+    "ari_per_seed": [
+      0.170720342902055,
+      0.16065116384680653,
+      0.1984103403271905,
+      0.20517052833337832,
+      0.16174574507007672,
+      0.194671313452958,
+      0.17927247892813006,
+      0.15368772872739753,
+      0.16533940542653983,
+      0.1664661630481347
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.4672151660197414,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T13:49:34+00:00"
+}

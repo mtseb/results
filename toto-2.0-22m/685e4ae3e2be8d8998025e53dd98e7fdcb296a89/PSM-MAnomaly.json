@@ -1,0 +1,35 @@
+{
+  "task_name": "PSM-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "PSM-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.17801741842048405,
+  "scores": {
+    "vus_pr": 0.17801741842048405,
+    "auc_pr": 0.16886983892650925,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "115_PSM_id_1_Facility_tr_50000_1st_129872.csv": {
+        "vus_pr": 0.17801741842048405,
+        "auc_pr": 0.16886983892650925,
+        "period": 125.0,
+        "window": 250.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 46.7926462010073,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T04:58:34+00:00"
+}

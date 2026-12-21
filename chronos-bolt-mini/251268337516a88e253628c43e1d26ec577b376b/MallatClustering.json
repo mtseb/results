@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6770860519921856,
+  "scores": {
+    "v_measure": 0.6770860519921856,
+    "ari": 0.48729236859629177,
+    "v_measure_per_seed": [
+      0.66487266621396,
+      0.6247480271152405,
+      0.67812975113085,
+      0.7128769895288449,
+      0.7128769895288449,
+      0.711143309862942,
+      0.6214292911136375,
+      0.6703280168424431,
+      0.6650876302889119,
+      0.7093678482961809
+    ],
+    "ari_per_seed": [
+      0.45634003971742626,
+      0.4402631936138647,
+      0.48356106871521787,
+      0.5318263137040253,
+      0.5318263137040253,
+      0.5294306978030192,
+      0.42154356357908646,
+      0.4931673749431108,
+      0.4566850103527391,
+      0.5282801098304023
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.9023793649976142,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:23:11+00:00"
+}

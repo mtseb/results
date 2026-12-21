@@ -1,0 +1,48 @@
+{
+  "task_name": "StarLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.7303878974423906,
+  "scores": {
+    "v_measure": 0.7303878974423906,
+    "ari": 0.7644167082211879,
+    "v_measure_per_seed": [
+      0.7633506674428616,
+      0.6535635153860105,
+      0.6529118725522095,
+      0.6535945269034991,
+      0.7633506674428616,
+      0.7634025291525293,
+      0.7636531932153484,
+      0.7633506674428616,
+      0.7633506674428616,
+      0.7633506674428616
+    ],
+    "ari_per_seed": [
+      0.8411859778714433,
+      0.5852244195634129,
+      0.5848492546973776,
+      0.5852698832113602,
+      0.8411859778714433,
+      0.8413843109124626,
+      0.8415093244700491,
+      0.8411859778714433,
+      0.8411859778714433,
+      0.8411859778714433
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 4.131832130951807,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T18:27:54+00:00"
+}

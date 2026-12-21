@@ -1,0 +1,48 @@
+{
+  "task_name": "StarLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3740712699774097,
+  "scores": {
+    "v_measure": 0.3740712699774097,
+    "ari": 0.277533713230427,
+    "v_measure_per_seed": [
+      0.3750050656480834,
+      0.3750050656480834,
+      0.372667168128158,
+      0.3750050656480834,
+      0.3750050656480834,
+      0.37268080150112354,
+      0.372667168128158,
+      0.37266716812815787,
+      0.3750050656480834,
+      0.3750050656480834
+    ],
+    "ari_per_seed": [
+      0.2787155509694731,
+      0.2787155509694731,
+      0.2757427878936358,
+      0.2787155509694731,
+      0.2787155509694731,
+      0.2758154628065243,
+      0.2757427878936358,
+      0.2757427878936358,
+      0.2787155509694731,
+      0.2787155509694731
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.3303862000029767,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T05:15:02+00:00"
+}

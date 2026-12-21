@@ -1,0 +1,25 @@
+{
+  "task_name": "MadridPM10Quality_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "MadridPM10Quality_nmv",
+  "dataset_revision": "zenodo:11236664",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.4843753141211201,
+  "scores": {
+    "r2": 0.4843753141211201,
+    "rmse": 9.390010014363163,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 42.13256184401689,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T22:22:37+00:00"
+}

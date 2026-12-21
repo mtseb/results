@@ -1,0 +1,48 @@
+{
+  "task_name": "AconityMINIPrinterLarge_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AconityMINIPrinterLarge_eq",
+  "dataset_revision": "zenodo:24305012",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.11928141041284031,
+  "scores": {
+    "v_measure": 0.11928141041284031,
+    "ari": 0.18166821902121053,
+    "v_measure_per_seed": [
+      0.12522707075957976,
+      0.10873668887757625,
+      0.12522707075957976,
+      0.11744054626565775,
+      0.12248962067474893,
+      0.1257655875169486,
+      0.12522707075957976,
+      0.10873668887757625,
+      0.10873668887757625,
+      0.12522707075957976
+    ],
+    "ari_per_seed": [
+      0.19281351777314865,
+      0.1638082049437011,
+      0.19281351777314865,
+      0.17508347354713238,
+      0.18598561923103818,
+      0.19293441151023683,
+      0.19281351777314865,
+      0.1638082049437011,
+      0.1638082049437011,
+      0.19281351777314865
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 19.405004448999534,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:46:50+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "DiatomSizeReductionClassification",
+  "task_type": "Classification",
+  "dataset_name": "DiatomSizeReduction",
+  "dataset_revision": "zenodo:11186365",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "62662671686399caaf0c3b655dbc503b4ce1c177",
+  "is_code_modified": false,
+  "main_score": 0.9705882352941176,
+  "scores": {
+    "accuracy": 0.9705882352941176,
+    "f1_macro": 0.9518637315005958
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.920870625006501,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T01:12:54+00:00"
+}

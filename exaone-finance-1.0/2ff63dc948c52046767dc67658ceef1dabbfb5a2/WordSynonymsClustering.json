@@ -1,0 +1,48 @@
+{
+  "task_name": "WordSynonymsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "WordSynonyms",
+  "dataset_revision": "zenodo:11198396",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.499633433085486,
+  "scores": {
+    "v_measure": 0.499633433085486,
+    "ari": 0.22561883761939394,
+    "v_measure_per_seed": [
+      0.4889357927809865,
+      0.49135078266339416,
+      0.5161134546935658,
+      0.5092249224929714,
+      0.49278522578368567,
+      0.5111001071886785,
+      0.5123940557624077,
+      0.48679103565379905,
+      0.5009635648742259,
+      0.4866753889611453
+    ],
+    "ari_per_seed": [
+      0.1881288558204034,
+      0.20856924392631812,
+      0.2395976543157762,
+      0.24254280892763783,
+      0.21760671645523239,
+      0.23918668176146954,
+      0.2264448355684124,
+      0.2157248304645134,
+      0.2587039300589734,
+      0.2196828188952026
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.5410403150017373,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T13:07:57+00:00"
+}

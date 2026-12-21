@@ -1,0 +1,48 @@
+{
+  "task_name": "PLAID_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PLAID_eq",
+  "dataset_revision": "zenodo:11197936",
+  "model_name": "moment-small",
+  "model_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.38258440020699,
+  "scores": {
+    "v_measure": 0.38258440020699,
+    "ari": 0.22383460443909886,
+    "v_measure_per_seed": [
+      0.3700310275912538,
+      0.39229433755477466,
+      0.39585132453270955,
+      0.384730507002226,
+      0.3884326538239802,
+      0.38985494292045664,
+      0.3916778908831365,
+      0.3928612239863902,
+      0.3812885314908393,
+      0.3388215622841333
+    ],
+    "ari_per_seed": [
+      0.22288894654692773,
+      0.23216593647758707,
+      0.22895639139323037,
+      0.220514924381856,
+      0.22662363466313204,
+      0.2291512435325028,
+      0.23130678643645955,
+      0.2336863861019562,
+      0.23469373234991556,
+      0.1783580625074213
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.9837727970007109,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T11:25:27+00:00"
+}

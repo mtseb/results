@@ -1,0 +1,48 @@
+{
+  "task_name": "FordAClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FordA",
+  "dataset_revision": "zenodo:11191164",
+  "model_name": "moment-small",
+  "model_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.1528009815631813,
+  "scores": {
+    "v_measure": 0.1528009815631813,
+    "ari": 0.12103968900871594,
+    "v_measure_per_seed": [
+      0.152205450706146,
+      0.1541905535629303,
+      0.152205450706146,
+      0.152205450706146,
+      0.1541905535629303,
+      0.1541905535629303,
+      0.152205450706146,
+      0.152205450706146,
+      0.152205450706146,
+      0.152205450706146
+    ],
+    "ari_per_seed": [
+      0.1207220357032998,
+      0.12178088005468693,
+      0.1207220357032998,
+      0.1207220357032998,
+      0.12178088005468693,
+      0.12178088005468693,
+      0.1207220357032998,
+      0.1207220357032998,
+      0.1207220357032998,
+      0.1207220357032998
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.6061634719953872,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T10:43:38+00:00"
+}

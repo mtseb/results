@@ -1,0 +1,48 @@
+{
+  "task_name": "AllGestureWiimoteX_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AllGestureWiimoteX_eq",
+  "dataset_revision": "zenodo:11185036",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.3433816652037372,
+  "scores": {
+    "v_measure": 0.3433816652037372,
+    "ari": 0.20279881754435372,
+    "v_measure_per_seed": [
+      0.3535448360859207,
+      0.32497769120241626,
+      0.34514844909241743,
+      0.35617633485399314,
+      0.3329611716122475,
+      0.35258498415463085,
+      0.33185441993938003,
+      0.3326478397696556,
+      0.3662567424874184,
+      0.3376641828392919
+    ],
+    "ari_per_seed": [
+      0.2254808473580775,
+      0.17003249680539495,
+      0.2016670762011391,
+      0.22965802952511752,
+      0.19684458654814102,
+      0.22586073551147423,
+      0.1661502260343714,
+      0.1795967793157915,
+      0.2224471714654253,
+      0.21025022667860477
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.591878975974396,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:27:16+00:00"
+}

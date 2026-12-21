@@ -1,0 +1,25 @@
+{
+  "task_name": "VentilatorPressureRegression",
+  "task_type": "Regression",
+  "dataset_name": "VentilatorPressure",
+  "dataset_revision": "zenodo:11236769",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.5467123150962677,
+  "scores": {
+    "r2": 0.5467123150962677,
+    "rmse": 2.1123547017465842,
+    "alpha": 10.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 94.55847091299984,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:43:36+00:00"
+}

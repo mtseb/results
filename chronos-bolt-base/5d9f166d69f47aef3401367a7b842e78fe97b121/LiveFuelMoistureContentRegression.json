@@ -1,0 +1,25 @@
+{
+  "task_name": "LiveFuelMoistureContentRegression",
+  "task_type": "Regression",
+  "dataset_name": "LiveFuelMoistureContent",
+  "dataset_revision": "zenodo:18484619",
+  "model_name": "chronos-bolt-base",
+  "model_revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": -0.25650809295027543,
+  "scores": {
+    "r2": -0.25650809295027543,
+    "rmse": 46.10221302206175,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 25.83518308599014,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T15:36:39+00:00"
+}

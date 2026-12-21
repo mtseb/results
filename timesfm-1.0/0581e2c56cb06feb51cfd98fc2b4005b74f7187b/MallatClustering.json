@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "timesfm-1.0",
+  "model_revision": "0581e2c56cb06feb51cfd98fc2b4005b74f7187b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5288395324322857,
+  "scores": {
+    "v_measure": 0.5288395324322857,
+    "ari": 0.37177998805118245,
+    "v_measure_per_seed": [
+      0.5307890313458762,
+      0.50867129299697,
+      0.551590255926891,
+      0.5260171706129668,
+      0.5241100788112076,
+      0.5247756073303007,
+      0.5330741975589484,
+      0.5237876354566933,
+      0.5210447343919178,
+      0.5445353198910844
+    ],
+    "ari_per_seed": [
+      0.3682408739429787,
+      0.3595192544845025,
+      0.4080955866672677,
+      0.3734519666592291,
+      0.34511373582292443,
+      0.3727626131030517,
+      0.3708531187724171,
+      0.3781540782360877,
+      0.3620731696375087,
+      0.3795354831858568
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.3314567630004603,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T14:16:44+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "FloodModeling1Regression",
+  "task_type": "Regression",
+  "dataset_name": "FloodModeling1",
+  "dataset_revision": "zenodo:18484910",
+  "model_name": "timeh2o-v1-tiny",
+  "model_revision": "33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.34543828453557657,
+  "scores": {
+    "r2": 0.34543828453557657,
+    "rmse": 0.015249124846202505,
+    "alpha": 100.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.8920884560011473,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:01:57+00:00"
+}

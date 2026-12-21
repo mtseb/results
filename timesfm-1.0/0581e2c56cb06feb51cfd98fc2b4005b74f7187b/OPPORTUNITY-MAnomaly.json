@@ -1,0 +1,71 @@
+{
+  "task_name": "OPPORTUNITY-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "OPPORTUNITY-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "timesfm-1.0",
+  "model_revision": "0581e2c56cb06feb51cfd98fc2b4005b74f7187b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.07274079418375587,
+  "scores": {
+    "vus_pr": 0.07274079418375587,
+    "auc_pr": 0.07104589049852354,
+    "n_series": 7,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "129_OPPORTUNITY_id_1_HumanActivity_tr_1801_1st_1901.csv": {
+        "vus_pr": 0.019446202601761726,
+        "auc_pr": 0.01820980840506099,
+        "period": 39.0,
+        "window": 78.0
+      },
+      "130_OPPORTUNITY_id_2_HumanActivity_tr_1045_1st_1145.csv": {
+        "vus_pr": 0.0947751939975344,
+        "auc_pr": 0.08943962556396105,
+        "period": 51.0,
+        "window": 102.0
+      },
+      "132_OPPORTUNITY_id_4_HumanActivity_tr_895_1st_995.csv": {
+        "vus_pr": 0.03326469546195132,
+        "auc_pr": 0.033165216545921763,
+        "period": 5.0,
+        "window": 32.0
+      },
+      "133_OPPORTUNITY_id_5_HumanActivity_tr_1745_1st_6500.csv": {
+        "vus_pr": 0.2938770723542579,
+        "auc_pr": 0.29402228341517594,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "134_OPPORTUNITY_id_6_HumanActivity_tr_1477_1st_1577.csv": {
+        "vus_pr": 0.014229448689013845,
+        "auc_pr": 0.01393439241879367,
+        "period": 32.0,
+        "window": 64.0
+      },
+      "135_OPPORTUNITY_id_7_HumanActivity_tr_2085_1st_2185.csv": {
+        "vus_pr": 0.038416919471755615,
+        "auc_pr": 0.033558597455983226,
+        "period": 160.0,
+        "window": 320.0
+      },
+      "136_OPPORTUNITY_id_8_HumanActivity_tr_1495_1st_1595.csv": {
+        "vus_pr": 0.01517602671001625,
+        "auc_pr": 0.014991309684768118,
+        "period": 7.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 795.4306287649961,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T14:34:20+00:00"
+}

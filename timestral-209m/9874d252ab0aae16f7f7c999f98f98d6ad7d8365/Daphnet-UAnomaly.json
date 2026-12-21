@@ -1,0 +1,35 @@
+{
+  "task_name": "Daphnet-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "Daphnet-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "timestral-209m",
+  "model_revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.1160992499634523,
+  "scores": {
+    "vus_pr": 0.1160992499634523,
+    "auc_pr": 0.12354566299984984,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "169_Daphnet_id_1_HumanActivity_tr_9693_1st_20732.csv": {
+        "vus_pr": 0.1160992499634523,
+        "auc_pr": 0.12354566299984984,
+        "period": 7.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.8708820149768144,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T16:17:21+00:00"
+}

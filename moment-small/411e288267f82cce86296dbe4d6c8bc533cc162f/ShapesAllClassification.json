@@ -1,0 +1,24 @@
+{
+  "task_name": "ShapesAllClassification",
+  "task_type": "Classification",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "moment-small",
+  "model_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.8816666666666667,
+  "scores": {
+    "accuracy": 0.8816666666666667,
+    "f1_macro": 0.8803642443424603
+  },
+  "leakage": "seen",
+  "evaluation_time": 43.43571285701182,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T11:45:56+00:00"
+}

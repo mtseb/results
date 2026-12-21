@@ -1,0 +1,32 @@
+{
+  "task_name": "Daphnet-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "Daphnet-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "59be58f770ac9bb6ccd3e40a0aad228e0b510923",
+  "is_code_modified": false,
+  "main_score": 0.043852759006946164,
+  "scores": {
+    "vus_pr": 0.043852759006946164,
+    "auc_pr": 0.04327366945975403,
+    "per_series": {
+      "018_Daphnet_id_1_HumanActivity_tr_9693_1st_20732.csv": {
+        "vus_pr": 0.043852759006946164,
+        "auc_pr": 0.04327366945975403,
+        "period": 23.0,
+        "window": 46.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.9038598320039455,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T23:02:21+00:00"
+}

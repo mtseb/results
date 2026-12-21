@@ -1,0 +1,77 @@
+{
+  "task_name": "MGAB-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "MGAB-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.0803053665759248,
+  "scores": {
+    "vus_pr": 0.0803053665759248,
+    "auc_pr": 0.10894487290556709,
+    "n_series": 8,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv": {
+        "vus_pr": 0.05807971079488814,
+        "auc_pr": 0.08589360750778989,
+        "period": 49.0,
+        "window": 98.0
+      },
+      "226_MGAB_id_2_Synthetic_tr_20000_1st_45134.csv": {
+        "vus_pr": 0.08703909090825226,
+        "auc_pr": 0.13899026407832318,
+        "period": 49.0,
+        "window": 98.0
+      },
+      "227_MGAB_id_3_Synthetic_tr_25000_1st_44340.csv": {
+        "vus_pr": 0.0656525156578099,
+        "auc_pr": 0.0992294123649321,
+        "period": 48.0,
+        "window": 96.0
+      },
+      "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv": {
+        "vus_pr": 0.0629088448645477,
+        "auc_pr": 0.10599774218589482,
+        "period": 48.0,
+        "window": 96.0
+      },
+      "229_MGAB_id_5_Synthetic_tr_25000_1st_33098.csv": {
+        "vus_pr": 0.06777692448581042,
+        "auc_pr": 0.09414227673562331,
+        "period": 49.0,
+        "window": 98.0
+      },
+      "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv": {
+        "vus_pr": 0.08873231466376146,
+        "auc_pr": 0.12132305687278411,
+        "period": 49.0,
+        "window": 98.0
+      },
+      "232_MGAB_id_8_Synthetic_tr_25000_1st_32708.csv": {
+        "vus_pr": 0.1515901697895549,
+        "auc_pr": 0.1491912761839147,
+        "period": 49.0,
+        "window": 98.0
+      },
+      "233_MGAB_id_9_Synthetic_tr_25000_1st_41300.csv": {
+        "vus_pr": 0.06066336144277361,
+        "auc_pr": 0.07679134731527469,
+        "period": 103.0,
+        "window": 206.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 39.349528843013104,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T16:41:13+00:00"
+}

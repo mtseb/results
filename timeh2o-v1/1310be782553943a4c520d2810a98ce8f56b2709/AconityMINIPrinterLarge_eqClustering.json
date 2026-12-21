@@ -1,0 +1,48 @@
+{
+  "task_name": "AconityMINIPrinterLarge_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AconityMINIPrinterLarge_eq",
+  "dataset_revision": "zenodo:24305012",
+  "model_name": "timeh2o-v1",
+  "model_revision": "1310be782553943a4c520d2810a98ce8f56b2709",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.008600995337335526,
+  "scores": {
+    "v_measure": 0.008600995337335526,
+    "ari": 0.013927034241040984,
+    "v_measure_per_seed": [
+      0.008295188644672285,
+      0.008295188644672285,
+      0.008295188644672285,
+      0.009314544286883095,
+      0.008295188644672285,
+      0.009314544286883095,
+      0.008295188644672285,
+      0.008295188644672285,
+      0.009314544286883095,
+      0.008295188644672285
+    ],
+    "ari_per_seed": [
+      0.013223359885215226,
+      0.013223359885215226,
+      0.013223359885215226,
+      0.015568941071301084,
+      0.013223359885215226,
+      0.015568941071301084,
+      0.013223359885215226,
+      0.013223359885215226,
+      0.015568941071301084,
+      0.013223359885215226
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 8.449545950003085,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T13:21:50+00:00"
+}

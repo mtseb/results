@@ -1,0 +1,48 @@
+{
+  "task_name": "HandwritingClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.26773682224260137,
+  "scores": {
+    "v_measure": 0.26773682224260137,
+    "ari": 0.055101671391289075,
+    "v_measure_per_seed": [
+      0.26674539472030007,
+      0.2651515449538198,
+      0.25201278634363583,
+      0.26653411221319834,
+      0.26327921498818807,
+      0.25840170699119386,
+      0.27526837456602526,
+      0.27323068391676986,
+      0.27731154032181693,
+      0.2794328634110657
+    ],
+    "ari_per_seed": [
+      0.053971275073439635,
+      0.05193239817677668,
+      0.0478680937466323,
+      0.05384961101137777,
+      0.0542711697358087,
+      0.04984490946317971,
+      0.05669683796448206,
+      0.0596242727882125,
+      0.05981251896793264,
+      0.06314562698504872
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.5255510560000403,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:06:22+00:00"
+}

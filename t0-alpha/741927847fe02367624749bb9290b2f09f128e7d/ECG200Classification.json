@@ -1,0 +1,24 @@
+{
+  "task_name": "ECG200Classification",
+  "task_type": "Classification",
+  "dataset_name": "ECG200",
+  "dataset_revision": "zenodo:11186675",
+  "model_name": "t0-alpha",
+  "model_revision": "741927847fe02367624749bb9290b2f09f128e7d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.81,
+  "scores": {
+    "accuracy": 0.81,
+    "f1_macro": 0.7834757834757835
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.22456426000280771,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T11:59:41+00:00"
+}

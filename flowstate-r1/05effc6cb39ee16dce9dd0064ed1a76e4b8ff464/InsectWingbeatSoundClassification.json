@@ -1,0 +1,24 @@
+{
+  "task_name": "InsectWingbeatSoundClassification",
+  "task_type": "Classification",
+  "dataset_name": "InsectWingbeatSound",
+  "dataset_revision": "zenodo:11197635",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6308080808080808,
+  "scores": {
+    "accuracy": 0.6308080808080808,
+    "f1_macro": 0.6334666273609084
+  },
+  "leakage": "unknown",
+  "evaluation_time": 4.539021655000397,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T20:43:31+00:00"
+}

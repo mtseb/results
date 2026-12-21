@@ -1,0 +1,25 @@
+{
+  "task_name": "LPGasMonitoringHomeActivityRegression",
+  "task_type": "Regression",
+  "dataset_name": "LPGasMonitoringHomeActivity",
+  "dataset_revision": "zenodo:11236623",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": -0.06636435745995106,
+  "scores": {
+    "r2": -0.06636435745995106,
+    "rmse": 1.355619229711968,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 9.402678810999987,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T09:58:44+00:00"
+}

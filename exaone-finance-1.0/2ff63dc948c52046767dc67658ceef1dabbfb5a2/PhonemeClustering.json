@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Phoneme",
+  "dataset_revision": "zenodo:11197891",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.29134358307105745,
+  "scores": {
+    "v_measure": 0.29134358307105745,
+    "ari": 0.06457744189048453,
+    "v_measure_per_seed": [
+      0.292681299644096,
+      0.29135423329067317,
+      0.29246416720256435,
+      0.29272790285796135,
+      0.28899955105037556,
+      0.2866780253000862,
+      0.2884419119402842,
+      0.2975558369692573,
+      0.288816167790332,
+      0.2937167346649445
+    ],
+    "ari_per_seed": [
+      0.06432309662831633,
+      0.06367768586021184,
+      0.0658450602232746,
+      0.06234928387970335,
+      0.06028653071298439,
+      0.06468762697878937,
+      0.061360146116420114,
+      0.06755827059391818,
+      0.0675714369760571,
+      0.06811528093517
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 5.461214809998637,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:02:46+00:00"
+}

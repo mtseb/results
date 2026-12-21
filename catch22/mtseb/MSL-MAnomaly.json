@@ -1,0 +1,74 @@
+{
+  "task_name": "MSL-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "MSL-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.34359202586743437,
+  "scores": {
+    "vus_pr": 0.34359202586743437,
+    "auc_pr": 0.2951349130336224,
+    "n_series": 14,
+    "n_series_skipped": 8,
+    "skipped_series": [
+      "002_MSL_id_1_Sensor_tr_500_1st_900.csv",
+      "003_MSL_id_2_Sensor_tr_883_1st_1238.csv",
+      "005_MSL_id_4_Sensor_tr_855_1st_2700.csv",
+      "007_MSL_id_6_Sensor_tr_980_1st_3550.csv",
+      "010_MSL_id_9_Sensor_tr_554_1st_1172.csv",
+      "012_MSL_id_11_Sensor_tr_539_1st_940.csv",
+      "013_MSL_id_12_Sensor_tr_554_1st_1200.csv",
+      "017_MSL_id_16_Sensor_tr_512_1st_1850.csv"
+    ],
+    "per_series": {
+      "006_MSL_id_5_Sensor_tr_1150_1st_1250.csv": {
+        "vus_pr": 0.06330297590088596,
+        "auc_pr": 0.05700490704968182,
+        "period": 23.0,
+        "window": 46.0
+      },
+      "008_MSL_id_7_Sensor_tr_656_1st_1630.csv": {
+        "vus_pr": 0.30415294821544925,
+        "auc_pr": 0.16882319022789202,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "009_MSL_id_8_Sensor_tr_714_1st_1390.csv": {
+        "vus_pr": 0.07352770108797445,
+        "auc_pr": 0.021,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "014_MSL_id_13_Sensor_tr_1525_1st_4575.csv": {
+        "vus_pr": 0.8035233557369198,
+        "auc_pr": 0.7332474226804124,
+        "period": 194.0,
+        "window": 388.0
+      },
+      "015_MSL_id_14_Sensor_tr_575_1st_1250.csv": {
+        "vus_pr": 0.40229624504950406,
+        "auc_pr": 0.39359532961370824,
+        "period": 18.0,
+        "window": 36.0
+      },
+      "016_MSL_id_15_Sensor_tr_500_1st_780.csv": {
+        "vus_pr": 0.41474892921387296,
+        "auc_pr": 0.39713862863003974,
+        "period": 7.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 45.311705560000064,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:25:22+00:00"
+}

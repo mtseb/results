@@ -1,0 +1,48 @@
+{
+  "task_name": "SharePriceIncreaseClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SharePriceIncrease",
+  "dataset_revision": "zenodo:11218021",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.02185616150430257,
+  "scores": {
+    "v_measure": 0.02185616150430257,
+    "ari": 0.03656730203124806,
+    "v_measure_per_seed": [
+      0.022550489207281563,
+      0.021763539712155215,
+      0.020723301931526755,
+      0.021299512715704592,
+      0.022550489207281563,
+      0.022550489207281563,
+      0.022550489207281563,
+      0.021299512715704592,
+      0.020723301931526755,
+      0.022550489207281563
+    ],
+    "ari_per_seed": [
+      0.041040749044419,
+      0.03298797296579525,
+      0.030213093123615517,
+      0.033527557938679654,
+      0.041040749044419,
+      0.041040749044419,
+      0.041040749044419,
+      0.033527557938679654,
+      0.030213093123615517,
+      0.041040749044419
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.822404368999742,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:39:53+00:00"
+}

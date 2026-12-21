@@ -1,0 +1,131 @@
+{
+  "task_name": "SMAP-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "SMAP-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "ttm-r2",
+  "model_revision": "d6a79570cac0f33d526601cd3a0fc7c80a8f9a2f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.5267378627778295,
+  "scores": {
+    "vus_pr": 0.5267378627778295,
+    "auc_pr": 0.48877147971184565,
+    "n_series": 17,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv": {
+        "vus_pr": 0.7638698305817172,
+        "auc_pr": 0.662,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv": {
+        "vus_pr": 0.4580471600792976,
+        "auc_pr": 0.4040046407754471,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv": {
+        "vus_pr": 0.9980101962798152,
+        "auc_pr": 0.9968560599635324,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv": {
+        "vus_pr": 0.7070554021759489,
+        "auc_pr": 0.602,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv": {
+        "vus_pr": 0.11758240289822884,
+        "auc_pr": 0.01650326797385621,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "537_SMAP_id_7_Sensor_tr_2077_1st_5394.csv": {
+        "vus_pr": 0.9802981931682798,
+        "auc_pr": 0.9391413855696269,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv": {
+        "vus_pr": 0.5056865154954895,
+        "auc_pr": 0.446933476344469,
+        "period": 99.0,
+        "window": 198.0
+      },
+      "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv": {
+        "vus_pr": 0.017123684427804126,
+        "auc_pr": 0.009486780715396579,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv": {
+        "vus_pr": 0.9722732213630843,
+        "auc_pr": 0.9410889956531685,
+        "period": 94.0,
+        "window": 188.0
+      },
+      "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv": {
+        "vus_pr": 0.3671790923937367,
+        "auc_pr": 0.36479822875513634,
+        "period": 93.0,
+        "window": 186.0
+      },
+      "542_SMAP_id_12_Sensor_tr_1908_1st_4690.csv": {
+        "vus_pr": 0.9704826452809551,
+        "auc_pr": 0.9585253456221198,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "544_SMAP_id_14_Sensor_tr_1978_1st_4450.csv": {
+        "vus_pr": 0.8382295683030234,
+        "auc_pr": 0.7830330330330332,
+        "period": 90.0,
+        "window": 180.0
+      },
+      "545_SMAP_id_15_Sensor_tr_1173_1st_2750.csv": {
+        "vus_pr": 0.013330637166604287,
+        "auc_pr": 0.01323612586514313,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "546_SMAP_id_16_Sensor_tr_2117_1st_4770.csv": {
+        "vus_pr": 0.021573636662283745,
+        "auc_pr": 0.018064360313040782,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "547_SMAP_id_17_Sensor_tr_2133_1st_5400.csv": {
+        "vus_pr": 0.8178031500626896,
+        "auc_pr": 0.8346705830539815,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "548_SMAP_id_18_Sensor_tr_2094_1st_5600.csv": {
+        "vus_pr": 0.012253131566944252,
+        "auc_pr": 0.0062272174969623326,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "549_SMAP_id_19_Sensor_tr_1998_1st_2098.csv": {
+        "vus_pr": 0.3937451993171994,
+        "auc_pr": 0.31254565396646145,
+        "period": 98.0,
+        "window": 196.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.6510227440157905,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T00:53:46+00:00"
+}

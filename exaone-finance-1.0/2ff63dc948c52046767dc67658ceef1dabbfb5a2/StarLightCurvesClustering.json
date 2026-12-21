@@ -1,0 +1,48 @@
+{
+  "task_name": "StarLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6260489109368466,
+  "scores": {
+    "v_measure": 0.6260489109368466,
+    "ari": 0.5114609018793483,
+    "v_measure_per_seed": [
+      0.5975069443480847,
+      0.5975069443480847,
+      0.5975069443480847,
+      0.5975069443480847,
+      0.5975069443480847,
+      0.6509300754566032,
+      0.8295034791271846,
+      0.5975069443480847,
+      0.5975069443480847,
+      0.5975069443480847
+    ],
+    "ari_per_seed": [
+      0.4548367166982098,
+      0.4548367166982098,
+      0.4548367166982098,
+      0.4548367166982098,
+      0.4548367166982098,
+      0.5879935360077699,
+      0.8879217492000355,
+      0.4548367166982098,
+      0.4548367166982098,
+      0.4548367166982098
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.032292296004016,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:54:14+00:00"
+}

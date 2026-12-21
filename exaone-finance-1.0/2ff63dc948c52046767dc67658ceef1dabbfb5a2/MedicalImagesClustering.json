@@ -1,0 +1,48 @@
+{
+  "task_name": "MedicalImagesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2925264974854917,
+  "scores": {
+    "v_measure": 0.2925264974854917,
+    "ari": 0.09142799311130724,
+    "v_measure_per_seed": [
+      0.30821644554392497,
+      0.2734504272509651,
+      0.31582188761267865,
+      0.29861164730287537,
+      0.30449543000448415,
+      0.31312660914333806,
+      0.2772462870594809,
+      0.2972205473865263,
+      0.2550545929832546,
+      0.2820211005673894
+    ],
+    "ari_per_seed": [
+      0.09777661262784852,
+      0.0693418852391379,
+      0.11035582791935057,
+      0.09995738729103872,
+      0.1038902218855853,
+      0.10307867858031852,
+      0.08192503316440915,
+      0.10236291480715283,
+      0.06261184732815538,
+      0.08297952227007553
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.278095141024096,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:43:50+00:00"
+}

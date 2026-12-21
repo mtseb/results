@@ -1,0 +1,24 @@
+{
+  "task_name": "StarLightCurvesClassification",
+  "task_type": "Classification",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.9724380767362798,
+  "scores": {
+    "accuracy": 0.9724380767362798,
+    "f1_macro": 0.960028632486228
+  },
+  "leakage": "seen",
+  "evaluation_time": 19.156365688017104,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T00:47:06+00:00"
+}

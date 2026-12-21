@@ -1,0 +1,24 @@
+{
+  "task_name": "ElectricDevicesClassification",
+  "task_type": "Classification",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6109454026715082,
+  "scores": {
+    "accuracy": 0.6109454026715082,
+    "f1_macro": 0.5444563303071702
+  },
+  "leakage": "unknown",
+  "evaluation_time": 25.805568220999703,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:44:04+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "SonyAIBORobotSurface2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SonyAIBORobotSurface2",
+  "dataset_revision": "zenodo:11198290",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.08650563241316725,
+  "scores": {
+    "v_measure": 0.08650563241316725,
+    "ari": 0.1241034256200294,
+    "v_measure_per_seed": [
+      0.12328589954923944,
+      0.12328589954923944,
+      0.12328589954923944,
+      0.12328589954923944,
+      0.12786939135542824,
+      0.028963204864356305,
+      0.03141551265066725,
+      0.03141551265066725,
+      0.12328589954923944,
+      0.028963204864356305
+    ],
+    "ari_per_seed": [
+      0.19331193153664034,
+      0.19331193153664034,
+      0.19331193153664034,
+      0.19331193153664034,
+      0.19925878329858632,
+      0.018679307599270303,
+      0.018928600009982744,
+      0.018928600009982744,
+      0.19331193153664034,
+      0.018679307599270303
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.2754566000003251,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:39:44+00:00"
+}

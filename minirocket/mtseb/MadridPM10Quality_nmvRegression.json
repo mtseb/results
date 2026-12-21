@@ -1,0 +1,25 @@
+{
+  "task_name": "MadridPM10Quality_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "MadridPM10Quality_nmv",
+  "dataset_revision": "zenodo:11236664",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.577087178535052,
+  "scores": {
+    "r2": 0.577087178535052,
+    "rmse": 8.504027006359456,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 56.54321155100115,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T15:48:49+00:00"
+}

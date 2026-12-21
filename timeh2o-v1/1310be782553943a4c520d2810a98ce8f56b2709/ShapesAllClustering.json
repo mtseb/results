@@ -1,0 +1,48 @@
+{
+  "task_name": "ShapesAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "timeh2o-v1",
+  "model_revision": "1310be782553943a4c520d2810a98ce8f56b2709",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7115230073157324,
+  "scores": {
+    "v_measure": 0.7115230073157324,
+    "ari": 0.33239890345391826,
+    "v_measure_per_seed": [
+      0.7225978069031195,
+      0.7200352939653258,
+      0.712944675499659,
+      0.702781724624758,
+      0.6975910195386725,
+      0.7134951210092477,
+      0.7011065294540981,
+      0.7153324171586326,
+      0.7094534116050397,
+      0.7198920733987705
+    ],
+    "ari_per_seed": [
+      0.36490620276856356,
+      0.34689121533928735,
+      0.3360112011703844,
+      0.3162867045681489,
+      0.30632645260930064,
+      0.33576507800445266,
+      0.3182158612738029,
+      0.3390334115660169,
+      0.31785198192977004,
+      0.34270092530945556
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.3959576320048654,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T15:42:04+00:00"
+}

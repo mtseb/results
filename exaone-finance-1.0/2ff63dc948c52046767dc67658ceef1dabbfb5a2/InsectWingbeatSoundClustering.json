@@ -1,0 +1,48 @@
+{
+  "task_name": "InsectWingbeatSoundClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InsectWingbeatSound",
+  "dataset_revision": "zenodo:11197635",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.41225911348040123,
+  "scores": {
+    "v_measure": 0.41225911348040123,
+    "ari": 0.23781820700834616,
+    "v_measure_per_seed": [
+      0.4041336645639276,
+      0.4043548121019216,
+      0.4088792158288479,
+      0.419113068670148,
+      0.3970119146887631,
+      0.42462606970110206,
+      0.410277039076955,
+      0.42568220857269773,
+      0.40955228877695116,
+      0.4189608528226983
+    ],
+    "ari_per_seed": [
+      0.2387145903422339,
+      0.22153733642236356,
+      0.23801160229408183,
+      0.25036915938926796,
+      0.22449692664086288,
+      0.24774254268205484,
+      0.2240075241608198,
+      0.24869695066141395,
+      0.234602551819657,
+      0.25000288567070583
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.9331352089939173,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:26:13+00:00"
+}

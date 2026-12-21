@@ -1,0 +1,48 @@
+{
+  "task_name": "AconityMINIPrinterLarge_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AconityMINIPrinterLarge_eq",
+  "dataset_revision": "zenodo:24305012",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.0355179323322347,
+  "scores": {
+    "v_measure": 0.0355179323322347,
+    "ari": 0.03497540252268364,
+    "v_measure_per_seed": [
+      0.03692727297723879,
+      0.03694910845473169,
+      0.03694910845473169,
+      0.03694910845473169,
+      0.03694910845473169,
+      0.03694910845473169,
+      0.032185799872239365,
+      0.03694910845473169,
+      0.032185799872239365,
+      0.032185799872239365
+    ],
+    "ari_per_seed": [
+      0.03611653827923299,
+      0.035417170552710465,
+      0.035417170552710465,
+      0.035417170552710465,
+      0.035417170552710465,
+      0.035417170552710465,
+      0.03371148787711356,
+      0.035417170552710465,
+      0.03371148787711356,
+      0.03371148787711356
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 5.330240875999152,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:08:04+00:00"
+}

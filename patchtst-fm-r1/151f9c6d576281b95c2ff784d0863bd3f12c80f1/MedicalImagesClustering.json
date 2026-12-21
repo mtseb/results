@@ -1,0 +1,48 @@
+{
+  "task_name": "MedicalImagesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.196103351852784,
+  "scores": {
+    "v_measure": 0.196103351852784,
+    "ari": 0.04879691420478412,
+    "v_measure_per_seed": [
+      0.19146478541465717,
+      0.19379394327437446,
+      0.20090923237216335,
+      0.18862584737361068,
+      0.20003805515817719,
+      0.187648625493023,
+      0.2033003522846763,
+      0.19944552082344694,
+      0.20786509189022878,
+      0.18794206444348216
+    ],
+    "ari_per_seed": [
+      0.04334816095011308,
+      0.04300290150443544,
+      0.05245939602846218,
+      0.04492496993479363,
+      0.04548409080668022,
+      0.039909883014145636,
+      0.047105353858344405,
+      0.06150012731167087,
+      0.06296796666451908,
+      0.04726629197467659
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.3774145600036718,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T16:51:28+00:00"
+}

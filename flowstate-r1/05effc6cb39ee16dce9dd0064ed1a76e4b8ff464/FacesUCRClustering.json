@@ -1,0 +1,48 @@
+{
+  "task_name": "FacesUCRClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FacesUCR",
+  "dataset_revision": "zenodo:11191065",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3633764287164166,
+  "scores": {
+    "v_measure": 0.3633764287164166,
+    "ari": 0.2533255101821036,
+    "v_measure_per_seed": [
+      0.3775506960773181,
+      0.3605339308586686,
+      0.37763282961464234,
+      0.3645929951669175,
+      0.36152575987587804,
+      0.36556011616008405,
+      0.3615598288821062,
+      0.3345459977622721,
+      0.3560353306785917,
+      0.37422680208768766
+    ],
+    "ari_per_seed": [
+      0.26935561085068044,
+      0.26340927170510553,
+      0.26833501347110905,
+      0.2600262854851571,
+      0.2563025154794636,
+      0.2617476459751475,
+      0.2554334402503162,
+      0.17432387993986487,
+      0.2559007644640343,
+      0.26842067420015686
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.4406029989986564,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T18:51:16+00:00"
+}

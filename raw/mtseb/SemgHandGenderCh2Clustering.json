@@ -1,0 +1,48 @@
+{
+  "task_name": "SemgHandGenderCh2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SemgHandGenderCh2",
+  "dataset_revision": "zenodo:11198193",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.06315614439902732,
+  "scores": {
+    "v_measure": 0.06315614439902732,
+    "ari": 0.07127833816255483,
+    "v_measure_per_seed": [
+      0.06142511960659643,
+      0.06446100135819507,
+      0.06446100135819507,
+      0.06446100135819507,
+      0.06446100135819507,
+      0.06446100135819507,
+      0.06045042039090547,
+      0.06446100135819507,
+      0.06446100135819507,
+      0.05845889448540573
+    ],
+    "ari_per_seed": [
+      0.07148849372149801,
+      0.07144460870156662,
+      0.07144460870156662,
+      0.07144460870156662,
+      0.07144460870156662,
+      0.07144460870156662,
+      0.07148849372149801,
+      0.07144460870156662,
+      0.07144460870156662,
+      0.06969413327158591
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.41321496400632896,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:10:11+00:00"
+}

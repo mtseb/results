@@ -1,0 +1,48 @@
+{
+  "task_name": "LargeKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LargeKitchenAppliances",
+  "dataset_revision": "zenodo:11197689",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "20492d7816530733102aadb87837e6f9124db0e3",
+  "is_code_modified": true,
+  "main_score": 0.02444454714918312,
+  "scores": {
+    "v_measure": 0.02444454714918312,
+    "ari": 0.01619045391994472,
+    "v_measure_per_seed": [
+      0.03532769898531832,
+      0.02382159605004554,
+      0.017370928513658408,
+      0.018367772901181433,
+      0.02322851384511848,
+      0.04376628224528921,
+      0.017844001259893015,
+      0.012613088018719682,
+      0.02712280368313705,
+      0.024982785989470086
+    ],
+    "ari_per_seed": [
+      0.030597233909317637,
+      0.017316965017662576,
+      0.014488778710087523,
+      0.013834275415745065,
+      0.017779013790307267,
+      0.022275808705691947,
+      0.009899354737439204,
+      0.004123571372499057,
+      0.01983848014417682,
+      0.011751057396520137
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.36560469499090686,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T23:36:05+00:00"
+}

@@ -1,0 +1,73 @@
+{
+  "task_name": "LTDB-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "LTDB-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "chronos-t5-base",
+  "model_revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.39547978345184404,
+  "scores": {
+    "vus_pr": 0.39547978345184404,
+    "auc_pr": 0.33609223354095363,
+    "n_series": 8,
+    "n_series_skipped": 1,
+    "skipped_series": [
+      "220_LTDB_id_5_Medical_tr_500_1st_26.csv"
+    ],
+    "per_series": {
+      "216_LTDB_id_1_Medical_tr_500_1st_266.csv": {
+        "vus_pr": 0.240589531538715,
+        "auc_pr": 0.20132206188371876,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "218_LTDB_id_3_Medical_tr_500_1st_266.csv": {
+        "vus_pr": 0.21499994815492848,
+        "auc_pr": 0.16439205438524618,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "219_LTDB_id_4_Medical_tr_3618_1st_3718.csv": {
+        "vus_pr": 0.5571815268118986,
+        "auc_pr": 0.45417857718085486,
+        "period": 101.0,
+        "window": 202.0
+      },
+      "221_LTDB_id_6_Medical_tr_500_1st_26.csv": {
+        "vus_pr": 0.3630633891982126,
+        "auc_pr": 0.33238421243103555,
+        "period": 45.0,
+        "window": 90.0
+      },
+      "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv": {
+        "vus_pr": 0.4425214584783645,
+        "auc_pr": 0.3786330810463592,
+        "period": 102.0,
+        "window": 204.0
+      },
+      "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv": {
+        "vus_pr": 0.5820605337021499,
+        "auc_pr": 0.4934282664139703,
+        "period": 114.0,
+        "window": 228.0
+      },
+      "224_LTDB_id_9_Medical_tr_4456_1st_4556.csv": {
+        "vus_pr": 0.3679420962786385,
+        "auc_pr": 0.32830738144549065,
+        "period": 115.0,
+        "window": 230.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 75.40414747898467,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T03:12:11+00:00"
+}

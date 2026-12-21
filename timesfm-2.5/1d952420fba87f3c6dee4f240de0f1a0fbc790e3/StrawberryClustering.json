@@ -1,0 +1,48 @@
+{
+  "task_name": "StrawberryClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Strawberry",
+  "dataset_revision": "zenodo:11198313",
+  "model_name": "timesfm-2.5",
+  "model_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.03884698110141292,
+  "scores": {
+    "v_measure": 0.03884698110141292,
+    "ari": 0.013386111463556487,
+    "v_measure_per_seed": [
+      0.03840126126492951,
+      0.0425076106718808,
+      0.03729600560511855,
+      0.03164466706872072,
+      0.0425076106718808,
+      0.03840126126492951,
+      0.03840126126492951,
+      0.03840126126492951,
+      0.03840126126492951,
+      0.0425076106718808
+    ],
+    "ari_per_seed": [
+      -0.019891284391931534,
+      0.06647439127186863,
+      0.053649326912937896,
+      -0.019754964133321246,
+      0.06647439127186863,
+      -0.019891284391931534,
+      -0.019891284391931534,
+      -0.019891284391931534,
+      -0.019891284391931534,
+      0.06647439127186863
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.8082044420007151,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T03:59:11+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "ChilledWaterPredictorRegression",
+  "task_type": "Regression",
+  "dataset_name": "ChilledWaterPredictor",
+  "dataset_revision": "zenodo:11235475",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": -6.28402730059077,
+  "scores": {
+    "r2": -6.28402730059077,
+    "rmse": 1372.6756769708418,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0671018100001675,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:30:30+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "FordAClassification",
+  "task_type": "Classification",
+  "dataset_name": "FordA",
+  "dataset_revision": "zenodo:11191164",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "62662671686399caaf0c3b655dbc503b4ce1c177",
+  "is_code_modified": false,
+  "main_score": 0.8886363636363637,
+  "scores": {
+    "accuracy": 0.8886363636363637,
+    "f1_macro": 0.8885390656099591
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.6340948300000093,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T09:29:18+00:00"
+}

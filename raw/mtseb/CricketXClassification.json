@@ -1,0 +1,24 @@
+{
+  "task_name": "CricketXClassification",
+  "task_type": "Classification",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "59be58f770ac9bb6ccd3e40a0aad228e0b510923",
+  "is_code_modified": false,
+  "main_score": 0.2692307692307692,
+  "scores": {
+    "accuracy": 0.2692307692307692,
+    "f1_macro": 0.2676636804086463
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.36680431399145164,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T22:57:35+00:00"
+}

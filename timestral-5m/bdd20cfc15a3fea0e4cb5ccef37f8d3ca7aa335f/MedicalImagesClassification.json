@@ -1,0 +1,24 @@
+{
+  "task_name": "MedicalImagesClassification",
+  "task_type": "Classification",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6157894736842106,
+  "scores": {
+    "accuracy": 0.6157894736842106,
+    "f1_macro": 0.48118643082004525
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.396188581000388,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:07:09+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "ECG200Classification",
+  "task_type": "Classification",
+  "dataset_name": "ECG200",
+  "dataset_revision": "zenodo:11186675",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.72,
+  "scores": {
+    "accuracy": 0.72,
+    "f1_macro": 0.6996996996996997
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.06280462199356407,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:47:01+00:00"
+}

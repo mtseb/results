@@ -1,0 +1,25 @@
+{
+  "task_name": "CalciumConcentrationRegression",
+  "task_type": "Regression",
+  "dataset_name": "CalciumConcentration",
+  "dataset_revision": "zenodo:11235454",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "62662671686399caaf0c3b655dbc503b4ce1c177",
+  "is_code_modified": false,
+  "main_score": 0.6987148715065045,
+  "scores": {
+    "r2": 0.6987148715065045,
+    "rmse": 1923.1432052632292,
+    "alpha": 31.622776601683793
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.134725737007102,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T01:02:12+00:00"
+}

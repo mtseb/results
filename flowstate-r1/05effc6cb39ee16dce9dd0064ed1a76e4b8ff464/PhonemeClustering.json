@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Phoneme",
+  "dataset_revision": "zenodo:11197891",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.25715159111450536,
+  "scores": {
+    "v_measure": 0.25715159111450536,
+    "ari": 0.05404352726093838,
+    "v_measure_per_seed": [
+      0.2516428240523742,
+      0.2525096587454002,
+      0.2582657466942419,
+      0.2604720279355824,
+      0.2574057994740887,
+      0.254954622610655,
+      0.26252834258164515,
+      0.2553323956123438,
+      0.2560114737409932,
+      0.2623930196977293
+    ],
+    "ari_per_seed": [
+      0.05145710440967854,
+      0.05008055498566933,
+      0.055118363268035916,
+      0.056191128123281774,
+      0.052930299556397796,
+      0.055262831400530794,
+      0.05397570346908724,
+      0.053770703640438997,
+      0.05508594773367392,
+      0.056562636022589555
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 562.090723223002,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T23:30:56+00:00"
+}

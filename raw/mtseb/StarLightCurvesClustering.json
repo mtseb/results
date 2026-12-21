@@ -1,0 +1,48 @@
+{
+  "task_name": "StarLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.6012329313900954,
+  "scores": {
+    "v_measure": 0.6012329313900954,
+    "ari": 0.519757499290722,
+    "v_measure_per_seed": [
+      0.6009810153556984,
+      0.6013408954048368,
+      0.6013408954048368,
+      0.6009810153556985,
+      0.6013408954048368,
+      0.6009810153556984,
+      0.6013408954048368,
+      0.6013408954048368,
+      0.6013408954048368,
+      0.6013408954048368
+    ],
+    "ari_per_seed": [
+      0.5201152089245292,
+      0.5196041951619476,
+      0.5196041951619476,
+      0.5201152089245292,
+      0.5196041951619476,
+      0.5201152089245292,
+      0.5196041951619476,
+      0.5196041951619476,
+      0.5196041951619476,
+      0.5196041951619476
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.56248695901013,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:13:08+00:00"
+}

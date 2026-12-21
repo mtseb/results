@@ -1,0 +1,48 @@
+{
+  "task_name": "AdiacClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6967401279786108,
+  "scores": {
+    "v_measure": 0.6967401279786108,
+    "ari": 0.33314403884511024,
+    "v_measure_per_seed": [
+      0.7050175081661285,
+      0.6796782722749947,
+      0.68136554144819,
+      0.6955755819606722,
+      0.7049960115003325,
+      0.7208458792561449,
+      0.7045767340825431,
+      0.6930088340139529,
+      0.6908905096787246,
+      0.6914464074044255
+    ],
+    "ari_per_seed": [
+      0.3467274549601075,
+      0.3166138220904466,
+      0.3166971894963012,
+      0.34083824713541344,
+      0.32201584935798394,
+      0.3666339539288589,
+      0.34365364856895986,
+      0.3395361581143613,
+      0.3260108121673186,
+      0.3127132526313515
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.1798467709995748,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:41:20+00:00"
+}

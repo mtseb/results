@@ -1,0 +1,48 @@
+{
+  "task_name": "AllGestureWiimoteX_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AllGestureWiimoteX_eq",
+  "dataset_revision": "zenodo:11185036",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.14377216943931656,
+  "scores": {
+    "v_measure": 0.14377216943931656,
+    "ari": 0.06432657364789797,
+    "v_measure_per_seed": [
+      0.1449842243902747,
+      0.14692014760614336,
+      0.15141633867950305,
+      0.14251773654223227,
+      0.13962653595028995,
+      0.13937990075817192,
+      0.14633905229360758,
+      0.13935615049889516,
+      0.13964578502463942,
+      0.14753582264940832
+    ],
+    "ari_per_seed": [
+      0.06735091202913805,
+      0.06759605979887835,
+      0.0703348817584159,
+      0.06226962373547289,
+      0.061540277066239636,
+      0.06393371285894262,
+      0.06292745296166143,
+      0.06239052174451009,
+      0.05657337096254463,
+      0.06834892356317598
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.6087717629852705,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:40:55+00:00"
+}

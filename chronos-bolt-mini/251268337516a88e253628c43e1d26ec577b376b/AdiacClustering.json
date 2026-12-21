@@ -1,0 +1,48 @@
+{
+  "task_name": "AdiacClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7064256228230585,
+  "scores": {
+    "v_measure": 0.7064256228230585,
+    "ari": 0.3284418251579877,
+    "v_measure_per_seed": [
+      0.721111815013838,
+      0.697131474313361,
+      0.7229835354119316,
+      0.7079314937547969,
+      0.7018960407576579,
+      0.7237430696124217,
+      0.6992626924265971,
+      0.6911052920977399,
+      0.6810624005222817,
+      0.71802841431996
+    ],
+    "ari_per_seed": [
+      0.36657627261247483,
+      0.31450382713667924,
+      0.37159022373253603,
+      0.3228529189983935,
+      0.3323401567380228,
+      0.35969007158881194,
+      0.30400641191063155,
+      0.2815824267663043,
+      0.27273987970334346,
+      0.3585360623926791
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.25982118699903367,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:08:51+00:00"
+}

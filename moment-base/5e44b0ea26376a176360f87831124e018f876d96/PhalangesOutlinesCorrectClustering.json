@@ -1,0 +1,48 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.04613220486190262,
+  "scores": {
+    "v_measure": 0.04613220486190262,
+    "ari": 0.06238458754939672,
+    "v_measure_per_seed": [
+      0.047110391311104984,
+      0.047110391311104984,
+      0.047110391311104984,
+      0.047110391311104984,
+      0.043849769813763755,
+      0.047110391311104984,
+      0.047110391311104984,
+      0.043849769813763755,
+      0.043849769813763755,
+      0.047110391311104984
+    ],
+    "ari_per_seed": [
+      0.06344574982558707,
+      0.06344574982558707,
+      0.06344574982558707,
+      0.06344574982558707,
+      0.05990854223828592,
+      0.06344574982558707,
+      0.06344574982558707,
+      0.05990854223828592,
+      0.05990854223828592,
+      0.06344574982558707
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 1.2729231499833986,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T23:49:07+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "ScreenTypeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.07611242514422845,
+  "scores": {
+    "v_measure": 0.07611242514422845,
+    "ari": 0.05520583009886539,
+    "v_measure_per_seed": [
+      0.03773050533282742,
+      0.11551919685650099,
+      0.11537978208886272,
+      0.11551919685650099,
+      0.03773050533282742,
+      0.11537978208886274,
+      0.03302449013138459,
+      0.11537978208886274,
+      0.03773050533282742,
+      0.03773050533282742
+    ],
+    "ari_per_seed": [
+      0.03748604793586712,
+      0.07401742438584809,
+      0.07383808938300288,
+      0.07401742438584809,
+      0.03748604793586712,
+      0.07383808938300288,
+      0.032564992324480714,
+      0.07383808938300288,
+      0.03748604793586712,
+      0.03748604793586712
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.39113129500765353,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T14:14:44+00:00"
+}

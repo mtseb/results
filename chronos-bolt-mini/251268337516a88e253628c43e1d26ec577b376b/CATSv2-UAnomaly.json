@@ -1,0 +1,35 @@
+{
+  "task_name": "CATSv2-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "CATSv2-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.24150759922054674,
+  "scores": {
+    "vus_pr": 0.24150759922054674,
+    "auc_pr": 0.49190311482979654,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "286_CATSv2_id_1_Sensor_tr_17792_1st_17892.csv": {
+        "vus_pr": 0.24150759922054674,
+        "auc_pr": 0.49190311482979654,
+        "period": 134.0,
+        "window": 268.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.2331478630003403,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:10:07+00:00"
+}

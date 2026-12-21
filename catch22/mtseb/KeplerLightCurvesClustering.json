@@ -1,0 +1,48 @@
+{
+  "task_name": "KeplerLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "KeplerLightCurves",
+  "dataset_revision": "zenodo:11218015",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.21426086944947728,
+  "scores": {
+    "v_measure": 0.21426086944947728,
+    "ari": 0.12480192519989246,
+    "v_measure_per_seed": [
+      0.19722641548161227,
+      0.24256708958355658,
+      0.22241555822236225,
+      0.1916270047084338,
+      0.23628900572616476,
+      0.21365502743398465,
+      0.2019320300236617,
+      0.2204807294910693,
+      0.19462046496717464,
+      0.22179536885675297
+    ],
+    "ari_per_seed": [
+      0.11314238769739435,
+      0.1406721793683977,
+      0.12263918584428149,
+      0.10720876027585109,
+      0.1386109846696856,
+      0.13260636500238507,
+      0.1209841759891186,
+      0.13599362062956075,
+      0.10269889149390167,
+      0.13346270102834829
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.94568388100015,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:18:07+00:00"
+}

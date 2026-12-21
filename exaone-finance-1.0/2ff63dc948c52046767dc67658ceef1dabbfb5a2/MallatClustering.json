@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6804013627470746,
+  "scores": {
+    "v_measure": 0.6804013627470746,
+    "ari": 0.5294526253195906,
+    "v_measure_per_seed": [
+      0.6590162302147534,
+      0.6460425567541428,
+      0.7581955596673065,
+      0.6809149540304474,
+      0.5965673895753615,
+      0.7373644344945672,
+      0.7126454731100101,
+      0.5851106484995938,
+      0.7262949129222424,
+      0.7018614682023215
+    ],
+    "ari_per_seed": [
+      0.4748603691037342,
+      0.4707031308987967,
+      0.6359595822313893,
+      0.5439508769749474,
+      0.4139056375064143,
+      0.6247609606471655,
+      0.5836642257254476,
+      0.387150928063592,
+      0.5918146904785984,
+      0.5677558515658215
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.095045823021792,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:42:51+00:00"
+}

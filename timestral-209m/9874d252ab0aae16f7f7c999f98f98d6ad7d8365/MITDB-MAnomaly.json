@@ -1,0 +1,95 @@
+{
+  "task_name": "MITDB-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "MITDB-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "timestral-209m",
+  "model_revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.3100546966524855,
+  "scores": {
+    "vus_pr": 0.3100546966524855,
+    "auc_pr": 0.31981847835790783,
+    "n_series": 11,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "019_MITDB_id_1_Medical_tr_37500_1st_103211.csv": {
+        "vus_pr": 0.35242985880298033,
+        "auc_pr": 0.3514660990578406,
+        "period": 140.0,
+        "window": 280.0
+      },
+      "020_MITDB_id_2_Medical_tr_50000_1st_52315.csv": {
+        "vus_pr": 0.025617421233641816,
+        "auc_pr": 0.021503773691375763,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "021_MITDB_id_3_Medical_tr_50000_1st_57595.csv": {
+        "vus_pr": 0.49428650173950456,
+        "auc_pr": 0.43821819570375187,
+        "period": 299.0,
+        "window": 512.0
+      },
+      "022_MITDB_id_4_Medical_tr_50000_1st_54253.csv": {
+        "vus_pr": 0.1332953912236725,
+        "auc_pr": 0.1413284985813757,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "024_MITDB_id_6_Medical_tr_50000_1st_58118.csv": {
+        "vus_pr": 0.8098924071924197,
+        "auc_pr": 0.8450717951383544,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "025_MITDB_id_7_Medical_tr_37500_1st_88864.csv": {
+        "vus_pr": 0.5765641618776142,
+        "auc_pr": 0.7097787510829929,
+        "period": 240.0,
+        "window": 480.0
+      },
+      "026_MITDB_id_8_Medical_tr_30495_1st_30595.csv": {
+        "vus_pr": 0.14702241584527814,
+        "auc_pr": 0.1503321932680718,
+        "period": 13.0,
+        "window": 32.0
+      },
+      "027_MITDB_id_9_Medical_tr_25000_1st_52255.csv": {
+        "vus_pr": 0.029989704433745826,
+        "auc_pr": 0.028753012774163922,
+        "period": 119.0,
+        "window": 238.0
+      },
+      "029_MITDB_id_11_Medical_tr_50000_1st_518037.csv": {
+        "vus_pr": 0.4751480370951034,
+        "auc_pr": 0.5163598372240108,
+        "period": 59.0,
+        "window": 118.0
+      },
+      "030_MITDB_id_12_Medical_tr_50000_1st_84572.csv": {
+        "vus_pr": 0.298674405037025,
+        "auc_pr": 0.259827199586025,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "031_MITDB_id_13_Medical_tr_50000_1st_79433.csv": {
+        "vus_pr": 0.06768135869635417,
+        "auc_pr": 0.05536390582902375,
+        "period": 278.0,
+        "window": 512.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 179.33432469298714,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T17:35:08+00:00"
+}

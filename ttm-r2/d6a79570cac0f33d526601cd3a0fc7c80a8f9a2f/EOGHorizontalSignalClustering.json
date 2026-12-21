@@ -1,0 +1,48 @@
+{
+  "task_name": "EOGHorizontalSignalClustering",
+  "task_type": "Clustering",
+  "dataset_name": "EOGHorizontalSignal",
+  "dataset_revision": "zenodo:11190930",
+  "model_name": "ttm-r2",
+  "model_revision": "d6a79570cac0f33d526601cd3a0fc7c80a8f9a2f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.35152866117556003,
+  "scores": {
+    "v_measure": 0.35152866117556003,
+    "ari": 0.18842604647082356,
+    "v_measure_per_seed": [
+      0.34136366686555614,
+      0.3622720720584892,
+      0.31769356127760984,
+      0.36535332293474704,
+      0.3563458319446185,
+      0.3635090069603,
+      0.3322538214364761,
+      0.3492061404651825,
+      0.34809537912601557,
+      0.3791938086866052
+    ],
+    "ari_per_seed": [
+      0.2020212742880137,
+      0.20551661748145392,
+      0.14759681665824426,
+      0.20984147002936285,
+      0.1814695162454235,
+      0.19561593087730642,
+      0.16759244579040147,
+      0.1977794747274953,
+      0.17939523613157868,
+      0.19743168247895546
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.2108085519867018,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T00:42:44+00:00"
+}

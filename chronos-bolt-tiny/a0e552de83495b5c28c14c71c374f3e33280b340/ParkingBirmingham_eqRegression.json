@@ -1,0 +1,25 @@
+{
+  "task_name": "ParkingBirmingham_eqRegression",
+  "task_type": "Regression",
+  "dataset_name": "ParkingBirmingham_eq",
+  "dataset_revision": "zenodo:11236708",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.3847996122591033,
+  "scores": {
+    "r2": 0.3847996122591033,
+    "rmse": 0.183221059774832,
+    "alpha": 31.622776601683793
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.3924854030192364,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T00:26:13+00:00"
+}

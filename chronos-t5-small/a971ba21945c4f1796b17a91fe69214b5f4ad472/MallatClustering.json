@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "chronos-t5-small",
+  "model_revision": "a971ba21945c4f1796b17a91fe69214b5f4ad472",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.396772404662426,
+  "scores": {
+    "v_measure": 0.396772404662426,
+    "ari": 0.25309335240181924,
+    "v_measure_per_seed": [
+      0.38457434199941554,
+      0.3820326201251531,
+      0.41548566814125026,
+      0.37724451391340924,
+      0.386636262842228,
+      0.4057148906803803,
+      0.42827297858452246,
+      0.39291415430337495,
+      0.400871961152659,
+      0.39397665488186706
+    ],
+    "ari_per_seed": [
+      0.2409229927094508,
+      0.24729697782242227,
+      0.2700572275932621,
+      0.2426748640486698,
+      0.2412648705794423,
+      0.26705445775877634,
+      0.27529550218461146,
+      0.2543749028444958,
+      0.24448681948776985,
+      0.2475049089892914
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0778483019967098,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T08:29:37+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "DailyTemperatureLatitudeRegression",
+  "task_type": "Regression",
+  "dataset_name": "DailyTemperatureLatitude",
+  "dataset_revision": "zenodo:11235506",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.90117309528243,
+  "scores": {
+    "r2": 0.90117309528243,
+    "rmse": 6.63580235694539,
+    "alpha": 0.31622776601683794
+  },
+  "leakage": "unknown",
+  "evaluation_time": 6.848761993984226,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-06T23:44:54+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "ComputersClassification",
+  "task_type": "Classification",
+  "dataset_name": "Computers",
+  "dataset_revision": "zenodo:11186293",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.752,
+  "scores": {
+    "accuracy": 0.752,
+    "f1_macro": 0.7509800141379088
+  },
+  "leakage": "unknown",
+  "evaluation_time": 8.257783058041241,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-11T06:17:47+00:00"
+}

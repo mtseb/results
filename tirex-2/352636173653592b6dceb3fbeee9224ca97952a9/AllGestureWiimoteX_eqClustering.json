@@ -1,0 +1,48 @@
+{
+  "task_name": "AllGestureWiimoteX_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AllGestureWiimoteX_eq",
+  "dataset_revision": "zenodo:11185036",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.1814217894501113,
+  "scores": {
+    "v_measure": 0.1814217894501113,
+    "ari": 0.09152553202913079,
+    "v_measure_per_seed": [
+      0.17361729671442055,
+      0.18138088888323745,
+      0.17074972033700173,
+      0.18974275344580252,
+      0.18432946845239206,
+      0.1579082113651836,
+      0.19157800289805654,
+      0.1978517597212544,
+      0.19313527220919952,
+      0.17392452047456494
+    ],
+    "ari_per_seed": [
+      0.09498567207042818,
+      0.09328940740963798,
+      0.0863168886457419,
+      0.09604091611784686,
+      0.09130163655616354,
+      0.08188168577790103,
+      0.08962832620375186,
+      0.09425134281360606,
+      0.10402604468126156,
+      0.08353340001496884
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 17.025208024992025,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:48:10+00:00"
+}

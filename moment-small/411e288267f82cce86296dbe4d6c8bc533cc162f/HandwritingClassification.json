@@ -1,0 +1,24 @@
+{
+  "task_name": "HandwritingClassification",
+  "task_type": "Classification",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "moment-small",
+  "model_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.32588235294117646,
+  "scores": {
+    "accuracy": 0.32588235294117646,
+    "f1_macro": 0.29471733071974665
+  },
+  "leakage": "seen",
+  "evaluation_time": 10.435421788002714,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T10:56:50+00:00"
+}

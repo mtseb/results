@@ -1,0 +1,24 @@
+{
+  "task_name": "InsectWingbeatSoundClassification",
+  "task_type": "Classification",
+  "dataset_name": "InsectWingbeatSound",
+  "dataset_revision": "zenodo:11197635",
+  "model_name": "timestral-123m",
+  "model_revision": "5a147287addda85f6acd8da3fb8858fe9af7e8f7",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5702020202020202,
+  "scores": {
+    "accuracy": 0.5702020202020202,
+    "f1_macro": 0.5680853277649981
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.2210362519981572,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:06:56+00:00"
+}

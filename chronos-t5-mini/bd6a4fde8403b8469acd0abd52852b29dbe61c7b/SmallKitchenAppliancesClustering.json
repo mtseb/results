@@ -1,0 +1,48 @@
+{
+  "task_name": "SmallKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SmallKitchenAppliances",
+  "dataset_revision": "zenodo:11198251",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.19449261815929314,
+  "scores": {
+    "v_measure": 0.19449261815929314,
+    "ari": 0.10407270640193063,
+    "v_measure_per_seed": [
+      0.16991514718249245,
+      0.15738221163249627,
+      0.15034764336171272,
+      0.16991514718249245,
+      0.2436636519120749,
+      0.2231705653548494,
+      0.15034764336171272,
+      0.15034764336171272,
+      0.27189825933332773,
+      0.2579382689100603
+    ],
+    "ari_per_seed": [
+      0.07062841180129013,
+      0.06142260335544572,
+      0.05630746218151026,
+      0.07062841180129013,
+      0.13624516345988907,
+      0.1179156488242242,
+      0.05630746218151026,
+      0.05630746218151026,
+      0.24947082282808986,
+      0.16549361540454632
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.903845408000052,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:05:34+00:00"
+}

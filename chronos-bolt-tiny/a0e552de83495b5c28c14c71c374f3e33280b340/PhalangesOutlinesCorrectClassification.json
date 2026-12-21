@@ -1,0 +1,24 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClassification",
+  "task_type": "Classification",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.796037296037296,
+  "scores": {
+    "accuracy": 0.796037296037296,
+    "f1_macro": 0.77230507934823
+  },
+  "leakage": "unknown",
+  "evaluation_time": 5.739987408975139,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T00:26:19+00:00"
+}

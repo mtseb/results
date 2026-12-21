@@ -1,0 +1,48 @@
+{
+  "task_name": "NonInvasiveFetalECGThorax1Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "NonInvasiveFetalECGThorax1",
+  "dataset_revision": "zenodo:11197821",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.798876792326005,
+  "scores": {
+    "v_measure": 0.798876792326005,
+    "ari": 0.5499146272132318,
+    "v_measure_per_seed": [
+      0.7841478501389455,
+      0.7924566726829946,
+      0.7925807037444371,
+      0.800724695310249,
+      0.807776382486176,
+      0.8033128555209891,
+      0.7999470157909323,
+      0.7957851836618425,
+      0.8133667288693791,
+      0.7986698350541043
+    ],
+    "ari_per_seed": [
+      0.5467037356562925,
+      0.5413036876650584,
+      0.5553522895065655,
+      0.5544233904573199,
+      0.5622255446804161,
+      0.5464588121267747,
+      0.5487274886841249,
+      0.5582058887437378,
+      0.5521976088830114,
+      0.5335478257290174
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 5.906010790989967,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:52:48+00:00"
+}

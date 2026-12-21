@@ -1,0 +1,32 @@
+{
+  "task_name": "Genesis-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "Genesis-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "59be58f770ac9bb6ccd3e40a0aad228e0b510923",
+  "is_code_modified": false,
+  "main_score": 0.004707403147156842,
+  "scores": {
+    "vus_pr": 0.004707403147156842,
+    "auc_pr": 0.003862941193107446,
+    "per_series": {
+      "001_Genesis_id_1_Sensor_tr_4055_1st_15538.csv": {
+        "vus_pr": 0.004707403147156842,
+        "auc_pr": 0.003862941193107446,
+        "period": 12.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0457450939866249,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T23:06:07+00:00"
+}

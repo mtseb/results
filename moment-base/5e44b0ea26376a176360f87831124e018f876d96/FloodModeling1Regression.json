@@ -1,0 +1,25 @@
+{
+  "task_name": "FloodModeling1Regression",
+  "task_type": "Regression",
+  "dataset_name": "FloodModeling1",
+  "dataset_revision": "zenodo:18484910",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.3812971540824731,
+  "scores": {
+    "r2": 0.3812971540824731,
+    "rmse": 0.014825545319266017,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.4326858980057295,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T21:16:05+00:00"
+}

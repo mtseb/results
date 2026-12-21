@@ -1,0 +1,48 @@
+{
+  "task_name": "StarLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6438302845739837,
+  "scores": {
+    "v_measure": 0.6438302845739837,
+    "ari": 0.5802019131188988,
+    "v_measure_per_seed": [
+      0.5975633992360234,
+      0.5977109253443497,
+      0.5977109253443496,
+      0.8286123202718463,
+      0.5977109253443497,
+      0.5975633992360234,
+      0.8287407532548254,
+      0.5975633992360234,
+      0.5975633992360234,
+      0.5975633992360234
+    ],
+    "ari_per_seed": [
+      0.50240465342072,
+      0.5027691420509003,
+      0.5027691420509003,
+      0.8908413399466459,
+      0.5027691420509003,
+      0.50240465342072,
+      0.8908470979860401,
+      0.50240465342072,
+      0.50240465342072,
+      0.50240465342072
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.4048285610042512,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T22:57:27+00:00"
+}

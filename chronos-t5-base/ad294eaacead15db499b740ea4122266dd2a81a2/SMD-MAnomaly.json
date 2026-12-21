@@ -1,0 +1,149 @@
+{
+  "task_name": "SMD-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "SMD-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "chronos-t5-base",
+  "model_revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.19336455630104546,
+  "scores": {
+    "vus_pr": 0.19336455630104546,
+    "auc_pr": 0.25053500047783606,
+    "n_series": 20,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "057_SMD_id_1_Facility_tr_4529_1st_4629.csv": {
+        "vus_pr": 0.17346870668801262,
+        "auc_pr": 0.25557856672565094,
+        "period": 30.0,
+        "window": 60.0
+      },
+      "058_SMD_id_2_Facility_tr_1087_1st_1187.csv": {
+        "vus_pr": 0.1127771682933575,
+        "auc_pr": 0.10298873373806788,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "059_SMD_id_3_Facility_tr_757_1st_857.csv": {
+        "vus_pr": 0.1352360589738046,
+        "auc_pr": 0.362655385448659,
+        "period": 9.0,
+        "window": 32.0
+      },
+      "060_SMD_id_4_Facility_tr_7176_1st_10609.csv": {
+        "vus_pr": 0.1739381594164503,
+        "auc_pr": 0.6844545486880559,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "061_SMD_id_5_Facility_tr_7176_1st_15144.csv": {
+        "vus_pr": 0.16723050227334882,
+        "auc_pr": 0.23753753902277336,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "063_SMD_id_7_Facility_tr_5923_1st_6506.csv": {
+        "vus_pr": 0.10010209709488672,
+        "auc_pr": 0.12973901075132774,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "064_SMD_id_8_Facility_tr_2272_1st_2372.csv": {
+        "vus_pr": 0.12504490827290987,
+        "auc_pr": 0.0773461606599014,
+        "period": 295.0,
+        "window": 512.0
+      },
+      "065_SMD_id_9_Facility_tr_737_1st_837.csv": {
+        "vus_pr": 0.18076974677910407,
+        "auc_pr": 0.19729760766988497,
+        "period": 12.0,
+        "window": 32.0
+      },
+      "066_SMD_id_10_Facility_tr_2634_1st_2734.csv": {
+        "vus_pr": 0.08159332564313938,
+        "auc_pr": 0.12163700426066765,
+        "period": 18.0,
+        "window": 36.0
+      },
+      "067_SMD_id_11_Facility_tr_1980_1st_2080.csv": {
+        "vus_pr": 0.05353514036302383,
+        "auc_pr": 0.04254872171315398,
+        "period": 60.0,
+        "window": 120.0
+      },
+      "068_SMD_id_12_Facility_tr_1099_1st_1199.csv": {
+        "vus_pr": 0.22920396559417489,
+        "auc_pr": 0.29143934221477696,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "069_SMD_id_13_Facility_tr_5925_1st_12760.csv": {
+        "vus_pr": 0.24643146494696197,
+        "auc_pr": 0.2574365014252166,
+        "period": 5.0,
+        "window": 32.0
+      },
+      "070_SMD_id_14_Facility_tr_1070_1st_1170.csv": {
+        "vus_pr": 0.10563931100354995,
+        "auc_pr": 0.10195411970106623,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "071_SMD_id_15_Facility_tr_1109_1st_1209.csv": {
+        "vus_pr": 0.2716809213931444,
+        "auc_pr": 0.28742934253160046,
+        "period": 10.0,
+        "window": 32.0
+      },
+      "073_SMD_id_17_Facility_tr_5926_1st_10620.csv": {
+        "vus_pr": 0.06383126060965572,
+        "auc_pr": 0.06484968536647776,
+        "period": 5.0,
+        "window": 32.0
+      },
+      "074_SMD_id_18_Facility_tr_7174_1st_21230.csv": {
+        "vus_pr": 0.4578443990567792,
+        "auc_pr": 0.32865473860657346,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "075_SMD_id_19_Facility_tr_564_1st_664.csv": {
+        "vus_pr": 0.03480560262905366,
+        "auc_pr": 0.17343098378650698,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "076_SMD_id_20_Facility_tr_5925_1st_17580.csv": {
+        "vus_pr": 0.7689194960798622,
+        "auc_pr": 0.7019607048980803,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "077_SMD_id_21_Facility_tr_3026_1st_3126.csv": {
+        "vus_pr": 0.20093184567494196,
+        "auc_pr": 0.10214717327343137,
+        "period": 296.0,
+        "window": 512.0
+      },
+      "078_SMD_id_22_Facility_tr_500_1st_326.csv": {
+        "vus_pr": 0.18430704523474756,
+        "auc_pr": 0.48961413907484813,
+        "period": 28.0,
+        "window": 56.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2237.8720604660048,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T06:41:48+00:00"
+}

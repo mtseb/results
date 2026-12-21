@@ -1,0 +1,48 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "timesfm-2.5",
+  "model_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.00015201631000195232,
+  "scores": {
+    "v_measure": 0.00015201631000195232,
+    "ari": -0.000602473074857721,
+    "v_measure_per_seed": [
+      0.00016501498665641431,
+      0.00016501498665641431,
+      9.337107600118459e-05,
+      0.00016501498665641431,
+      0.00016501498665641431,
+      0.00016501498665641431,
+      0.00016501498665641431,
+      0.00016501498665641431,
+      0.00016501498665641431,
+      0.00010667213076702389
+    ],
+    "ari_per_seed": [
+      -0.0005702952124371764,
+      -0.0005702952124371764,
+      -0.0007661199232649636,
+      -0.0005702952124371764,
+      -0.0005702952124371764,
+      -0.0005702952124371764,
+      -0.0005702952124371764,
+      -0.0005702952124371764,
+      -0.0005702952124371764,
+      -0.0006962491258148351
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.3659900910279248,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T03:31:08+00:00"
+}

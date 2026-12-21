@@ -1,0 +1,48 @@
+{
+  "task_name": "StarLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "moment-small",
+  "model_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6226335595162014,
+  "scores": {
+    "v_measure": 0.6226335595162014,
+    "ari": 0.5500193080634616,
+    "v_measure_per_seed": [
+      0.47889275666878445,
+      0.47886173701266804,
+      0.659067513705278,
+      0.6582803224881087,
+      0.6582803224881087,
+      0.6582803224881087,
+      0.6582803224881087,
+      0.6582803224881087,
+      0.6590444616294613,
+      0.659067513705278
+    ],
+    "ari_per_seed": [
+      0.3921598496043958,
+      0.39208006580400484,
+      0.589767477698491,
+      0.5893357556012003,
+      0.5893357556012003,
+      0.5893357556012003,
+      0.5893357556012003,
+      0.5893357556012003,
+      0.5897394318232317,
+      0.589767477698491
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 2.1099611789977644,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T11:46:09+00:00"
+}

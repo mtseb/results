@@ -1,0 +1,25 @@
+{
+  "task_name": "PrecipitationAndalusia_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "PrecipitationAndalusia_nmv",
+  "dataset_revision": "zenodo:11236733",
+  "model_name": "timeh2o-v1-tiny",
+  "model_revision": "33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.5508904244709982,
+  "scores": {
+    "r2": 0.5508904244709982,
+    "rmse": 0.44457051479439136,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.6364260530008323,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:20:40+00:00"
+}

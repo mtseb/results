@@ -1,0 +1,131 @@
+{
+  "task_name": "SMAP-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "SMAP-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.5924912831603075,
+  "scores": {
+    "vus_pr": 0.5924912831603075,
+    "auc_pr": 0.555603898825943,
+    "n_series": 17,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "531_SMAP_id_1_Sensor_tr_1811_1st_4510.csv": {
+        "vus_pr": 0.6357848566620643,
+        "auc_pr": 0.5568755935422602,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "532_SMAP_id_2_Sensor_tr_2075_1st_5550.csv": {
+        "vus_pr": 0.6329312174323007,
+        "auc_pr": 0.6581575777652884,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "533_SMAP_id_3_Sensor_tr_2052_1st_5300.csv": {
+        "vus_pr": 0.9335960907454756,
+        "auc_pr": 0.9188683196548838,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "534_SMAP_id_4_Sensor_tr_1968_1st_4370.csv": {
+        "vus_pr": 0.694110049572026,
+        "auc_pr": 0.602,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "536_SMAP_id_6_Sensor_tr_2160_1st_5600.csv": {
+        "vus_pr": 0.5764264053951323,
+        "auc_pr": 0.4773869002284844,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "537_SMAP_id_7_Sensor_tr_2077_1st_5394.csv": {
+        "vus_pr": 0.5992822704398095,
+        "auc_pr": 0.5279125654374879,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "538_SMAP_id_8_Sensor_tr_2007_1st_3650.csv": {
+        "vus_pr": 0.5285156839601517,
+        "auc_pr": 0.5432561460277919,
+        "period": 99.0,
+        "window": 198.0
+      },
+      "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv": {
+        "vus_pr": 0.028712586091263644,
+        "auc_pr": 0.018090154211150653,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv": {
+        "vus_pr": 0.9533106890154288,
+        "auc_pr": 0.8948581560283688,
+        "period": 94.0,
+        "window": 188.0
+      },
+      "541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv": {
+        "vus_pr": 0.9983895340002793,
+        "auc_pr": 0.9932834620334621,
+        "period": 93.0,
+        "window": 186.0
+      },
+      "542_SMAP_id_12_Sensor_tr_1908_1st_4690.csv": {
+        "vus_pr": 0.014269437572059077,
+        "auc_pr": 0.014137123800142232,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "544_SMAP_id_14_Sensor_tr_1978_1st_4450.csv": {
+        "vus_pr": 0.7587266143163706,
+        "auc_pr": 0.6925508842175508,
+        "period": 90.0,
+        "window": 180.0
+      },
+      "545_SMAP_id_15_Sensor_tr_1173_1st_2750.csv": {
+        "vus_pr": 0.05349056361609047,
+        "auc_pr": 0.05204838762400653,
+        "period": 4.0,
+        "window": 32.0
+      },
+      "546_SMAP_id_16_Sensor_tr_2117_1st_4770.csv": {
+        "vus_pr": 0.7243548211463918,
+        "auc_pr": 0.6588772941702583,
+        "period": 95.0,
+        "window": 190.0
+      },
+      "547_SMAP_id_17_Sensor_tr_2133_1st_5400.csv": {
+        "vus_pr": 0.8457655620310985,
+        "auc_pr": 0.8554214873415167,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "548_SMAP_id_18_Sensor_tr_2094_1st_5600.csv": {
+        "vus_pr": 0.6642217780353359,
+        "auc_pr": 0.582,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "549_SMAP_id_19_Sensor_tr_1998_1st_2098.csv": {
+        "vus_pr": 0.4304636536939486,
+        "auc_pr": 0.399542227958377,
+        "period": 98.0,
+        "window": 196.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.8334306710021337,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T05:00:46+00:00"
+}

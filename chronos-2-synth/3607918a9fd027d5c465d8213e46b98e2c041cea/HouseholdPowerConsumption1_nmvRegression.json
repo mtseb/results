@@ -1,0 +1,25 @@
+{
+  "task_name": "HouseholdPowerConsumption1_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "HouseholdPowerConsumption1_nmv",
+  "dataset_revision": "zenodo:18484579",
+  "model_name": "chronos-2-synth",
+  "model_revision": "3607918a9fd027d5c465d8213e46b98e2c041cea",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7724892536219454,
+  "scores": {
+    "r2": 0.7724892536219454,
+    "rmse": 246.31282599713802,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 32.238148788004764,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T17:03:24+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "MixedShapesRegularTrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MixedShapesRegularTrain",
+  "dataset_revision": "zenodo:11197803",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.49394658532777524,
+  "scores": {
+    "v_measure": 0.49394658532777524,
+    "ari": 0.4579469054651722,
+    "v_measure_per_seed": [
+      0.4085154480053184,
+      0.5642472983858581,
+      0.5574813298027395,
+      0.48303751106808035,
+      0.47547902491438615,
+      0.48029396458252765,
+      0.4811676542141367,
+      0.44049453869349536,
+      0.48505157420951506,
+      0.5636975094016952
+    ],
+    "ari_per_seed": [
+      0.3777054536487281,
+      0.5391002163325141,
+      0.5352315737778847,
+      0.4518654713058589,
+      0.44147058293229857,
+      0.4445115164360885,
+      0.44748129708187595,
+      0.3503529939952053,
+      0.45129906641086964,
+      0.5404508827303983
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.5330544999960694,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:23:15+00:00"
+}

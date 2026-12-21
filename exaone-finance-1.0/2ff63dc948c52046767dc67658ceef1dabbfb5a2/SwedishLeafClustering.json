@@ -1,0 +1,48 @@
+{
+  "task_name": "SwedishLeafClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SwedishLeaf",
+  "dataset_revision": "zenodo:11198315",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.700855011509619,
+  "scores": {
+    "v_measure": 0.700855011509619,
+    "ari": 0.5000895284854006,
+    "v_measure_per_seed": [
+      0.6982928537495323,
+      0.6928546642806337,
+      0.7116348913882627,
+      0.7234504473591797,
+      0.723634346825718,
+      0.7083877606882524,
+      0.680958257301965,
+      0.6972920510641605,
+      0.6817311030295532,
+      0.6903137394089339
+    ],
+    "ari_per_seed": [
+      0.4953636845222303,
+      0.5143689799896142,
+      0.4727308877252796,
+      0.5548036443399403,
+      0.5370897086678005,
+      0.5213188441713297,
+      0.46187850763111676,
+      0.48032583117353617,
+      0.4796137933281497,
+      0.48340140330500736
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3589261439919937,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:54:33+00:00"
+}

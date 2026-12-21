@@ -1,0 +1,25 @@
+{
+  "task_name": "ElectricityPredictorRegression",
+  "task_type": "Regression",
+  "dataset_name": "ElectricityPredictor",
+  "dataset_revision": "zenodo:11235530",
+  "model_name": "timeh2o-v1-tiny",
+  "model_revision": "33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.1003046764724318,
+  "scores": {
+    "r2": 0.1003046764724318,
+    "rmse": 487.45314277381686,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.78030896600103,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:46:06+00:00"
+}

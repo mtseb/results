@@ -1,0 +1,48 @@
+{
+  "task_name": "CropClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Crop",
+  "dataset_revision": "zenodo:11186344",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3709685088409286,
+  "scores": {
+    "v_measure": 0.3709685088409286,
+    "ari": 0.17722803816879582,
+    "v_measure_per_seed": [
+      0.3656276916447665,
+      0.372748062042627,
+      0.3752156898140538,
+      0.3713561527301293,
+      0.37482460244230004,
+      0.3777790372830536,
+      0.3706400124520321,
+      0.373599639064781,
+      0.36080791740096296,
+      0.36708628353457934
+    ],
+    "ari_per_seed": [
+      0.1737797239881159,
+      0.17616586631083386,
+      0.17681333820254336,
+      0.1722974786889759,
+      0.18471921422817433,
+      0.18470901367066683,
+      0.17610300339847007,
+      0.17995233345255526,
+      0.1705955379063367,
+      0.17714487184128602
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.942464884996298,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T06:10:22+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "WordSynonymsClassification",
+  "task_type": "Classification",
+  "dataset_name": "WordSynonyms",
+  "dataset_revision": "zenodo:11198396",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5579937304075235,
+  "scores": {
+    "accuracy": 0.5579937304075235,
+    "f1_macro": 0.38924148834592975
+  },
+  "leakage": "unseen",
+  "evaluation_time": 17.0913899189909,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T20:23:18+00:00"
+}

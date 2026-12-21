@@ -1,0 +1,24 @@
+{
+  "task_name": "MedicalImagesClassification",
+  "task_type": "Classification",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "chronos-3",
+  "model_revision": "82143e8cca0640097599f53020829e66423e1f20",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.7394736842105263,
+  "scores": {
+    "accuracy": 0.7394736842105263,
+    "f1_macro": 0.6800516366009293
+  },
+  "leakage": "unseen",
+  "evaluation_time": 26.281675928999903,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T07:44:07+00:00"
+}

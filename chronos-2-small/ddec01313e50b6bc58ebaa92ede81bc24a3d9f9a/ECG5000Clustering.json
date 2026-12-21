@@ -1,0 +1,48 @@
+{
+  "task_name": "ECG5000Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "ECG5000",
+  "dataset_revision": "zenodo:11186692",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.41146408183392713,
+  "scores": {
+    "v_measure": 0.41146408183392713,
+    "ari": 0.31327259072123176,
+    "v_measure_per_seed": [
+      0.41109832545973984,
+      0.4109484734743032,
+      0.4004333873089055,
+      0.41544321162435616,
+      0.4115830633559271,
+      0.4115732827063487,
+      0.4193971117935354,
+      0.4115732827063487,
+      0.41171191949618,
+      0.4108787604136269
+    ],
+    "ari_per_seed": [
+      0.35814036611369376,
+      0.3014826546124392,
+      0.31279146360751114,
+      0.3249631451875712,
+      0.3009730102523691,
+      0.3009222952634807,
+      0.3299891377102144,
+      0.3009222952634807,
+      0.30117634197058096,
+      0.3013651972309763
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.7478208989923587,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T06:10:59+00:00"
+}

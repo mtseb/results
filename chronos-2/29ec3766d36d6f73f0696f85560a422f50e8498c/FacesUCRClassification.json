@@ -1,0 +1,24 @@
+{
+  "task_name": "FacesUCRClassification",
+  "task_type": "Classification",
+  "dataset_name": "FacesUCR",
+  "dataset_revision": "zenodo:11191065",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8204878048780487,
+  "scores": {
+    "accuracy": 0.8204878048780487,
+    "f1_macro": 0.7890441216908153
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.487689109999337,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T19:03:59+00:00"
+}

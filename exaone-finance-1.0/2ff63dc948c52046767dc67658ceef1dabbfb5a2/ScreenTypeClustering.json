@@ -1,0 +1,48 @@
+{
+  "task_name": "ScreenTypeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.02639052748744448,
+  "scores": {
+    "v_measure": 0.02639052748744448,
+    "ari": 0.023372859798039897,
+    "v_measure_per_seed": [
+      0.02550818044811375,
+      0.02550818044811375,
+      0.028071160343169452,
+      0.02665254253561218,
+      0.026116640111544062,
+      0.026235949973520287,
+      0.028071160343169456,
+      0.02550818044811375,
+      0.026116640111544062,
+      0.026116640111544062
+    ],
+    "ari_per_seed": [
+      0.022387906885310355,
+      0.022387906885310355,
+      0.026225501667123542,
+      0.025376682450344357,
+      0.022951254749582747,
+      0.019883427291128183,
+      0.026225501667123542,
+      0.022387906885310355,
+      0.022951254749582747,
+      0.022951254749582747
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.42110996998962946,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:53:11+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "CropClassification",
+  "task_type": "Classification",
+  "dataset_name": "Crop",
+  "dataset_revision": "zenodo:11186344",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.6831547619047619,
+  "scores": {
+    "accuracy": 0.6831547619047619,
+    "f1_macro": 0.6814849484681371
+  },
+  "leakage": "unseen",
+  "evaluation_time": 79.99117494500024,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T10:53:01+00:00"
+}

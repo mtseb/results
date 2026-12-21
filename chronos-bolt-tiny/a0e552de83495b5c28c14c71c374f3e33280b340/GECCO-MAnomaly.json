@@ -1,0 +1,35 @@
+{
+  "task_name": "GECCO-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "GECCO-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.07042063268254256,
+  "scores": {
+    "vus_pr": 0.07042063268254256,
+    "auc_pr": 0.07761075122674291,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "173_GECCO_id_1_Sensor_tr_16165_1st_16265.csv": {
+        "vus_pr": 0.07042063268254256,
+        "auc_pr": 0.07761075122674291,
+        "period": 57.0,
+        "window": 114.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 9.264954629004933,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-06T23:52:55+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "HandwritingClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.22399070500506602,
+  "scores": {
+    "v_measure": 0.22399070500506602,
+    "ari": 0.034565374739688313,
+    "v_measure_per_seed": [
+      0.22328760675988737,
+      0.2268945068459305,
+      0.21076978342009603,
+      0.2192671862468846,
+      0.23022459649215288,
+      0.225235142712249,
+      0.22957408843280125,
+      0.22047191656816395,
+      0.23637470733222102,
+      0.21780751524027375
+    ],
+    "ari_per_seed": [
+      0.03180519845667491,
+      0.033849458476344435,
+      0.028762217015698276,
+      0.03348281339570334,
+      0.038836123900762805,
+      0.03737596896403431,
+      0.03576241137113552,
+      0.03247638859935135,
+      0.04016290202930381,
+      0.03314026518787437
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.0497827859944664,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T13:18:13+00:00"
+}

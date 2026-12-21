@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeSpectraClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhonemeSpectra",
+  "dataset_revision": "zenodo:11206261",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.28817142113220157,
+  "scores": {
+    "v_measure": 0.28817142113220157,
+    "ari": 0.06741309086620416,
+    "v_measure_per_seed": [
+      0.2870926235030539,
+      0.2836585181743319,
+      0.2894634017998204,
+      0.2907831293115681,
+      0.2861266864548786,
+      0.29061811172647284,
+      0.28900425863557844,
+      0.28619293248934546,
+      0.29058473322405676,
+      0.28818981600290977
+    ],
+    "ari_per_seed": [
+      0.06659053242784373,
+      0.06558342155010218,
+      0.06869076091080949,
+      0.07106188126480119,
+      0.06548217614007869,
+      0.06587361046219523,
+      0.06745960151102216,
+      0.06693885699447377,
+      0.06892536594113821,
+      0.06752470145957698
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 20.13355461700121,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T14:40:23+00:00"
+}

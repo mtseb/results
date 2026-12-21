@@ -1,0 +1,48 @@
+{
+  "task_name": "DiatomSizeReductionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "DiatomSizeReduction",
+  "dataset_revision": "zenodo:11186365",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5834621315626207,
+  "scores": {
+    "v_measure": 0.5834621315626207,
+    "ari": 0.5542047240992283,
+    "v_measure_per_seed": [
+      0.5116014073000844,
+      0.6359377630516745,
+      0.5573317335434101,
+      0.6421129328589378,
+      0.6319587008006337,
+      0.658955012793183,
+      0.5573317335434101,
+      0.5573317335434101,
+      0.5247285646480531,
+      0.5573317335434104
+    ],
+    "ari_per_seed": [
+      0.47899286445330663,
+      0.5526209928980244,
+      0.5826962205673188,
+      0.5551867484142083,
+      0.5491637941030034,
+      0.5826819476050416,
+      0.5826962205673188,
+      0.5826962205673188,
+      0.4926160112494242,
+      0.5826962205673188
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.3667992749833502,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-11T06:29:22+00:00"
+}

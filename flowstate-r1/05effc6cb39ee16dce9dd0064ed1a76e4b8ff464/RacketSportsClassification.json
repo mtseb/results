@@ -1,0 +1,24 @@
+{
+  "task_name": "RacketSportsClassification",
+  "task_type": "Classification",
+  "dataset_name": "RacketSports",
+  "dataset_revision": "zenodo:11206263",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.8421052631578947,
+  "scores": {
+    "accuracy": 0.8421052631578947,
+    "f1_macro": 0.8481813966104068
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.6918509810057003,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T23:52:46+00:00"
+}

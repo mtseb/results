@@ -1,0 +1,24 @@
+{
+  "task_name": "MallatClassification",
+  "task_type": "Classification",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "chronos-t5-small",
+  "model_revision": "a971ba21945c4f1796b17a91fe69214b5f4ad472",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7987206823027718,
+  "scores": {
+    "accuracy": 0.7987206823027718,
+    "f1_macro": 0.7811019686740136
+  },
+  "leakage": "unseen",
+  "evaluation_time": 9.925923664995935,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T08:29:36+00:00"
+}

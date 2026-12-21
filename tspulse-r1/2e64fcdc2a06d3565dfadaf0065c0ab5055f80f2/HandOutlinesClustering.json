@@ -1,0 +1,48 @@
+{
+  "task_name": "HandOutlinesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "HandOutlines",
+  "dataset_revision": "zenodo:11197528",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.18796389486555948,
+  "scores": {
+    "v_measure": 0.18796389486555948,
+    "ari": 0.24335670819773308,
+    "v_measure_per_seed": [
+      0.188942273348696,
+      0.188942273348696,
+      0.188942273348696,
+      0.188942273348696,
+      0.188942273348696,
+      0.17915848851733054,
+      0.188942273348696,
+      0.188942273348696,
+      0.188942273348696,
+      0.188942273348696
+    ],
+    "ari_per_seed": [
+      0.2449321922144223,
+      0.2449321922144223,
+      0.2449321922144223,
+      0.2449321922144223,
+      0.2449321922144223,
+      0.22917735204752954,
+      0.2449321922144223,
+      0.2449321922144223,
+      0.2449321922144223,
+      0.2449321922144223
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.2556461510000645,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T09:57:33+00:00"
+}

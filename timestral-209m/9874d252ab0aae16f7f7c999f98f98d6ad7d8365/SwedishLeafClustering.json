@@ -1,0 +1,48 @@
+{
+  "task_name": "SwedishLeafClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SwedishLeaf",
+  "dataset_revision": "zenodo:11198315",
+  "model_name": "timestral-209m",
+  "model_revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6297076573988463,
+  "scores": {
+    "v_measure": 0.6297076573988463,
+    "ari": 0.3936985147668857,
+    "v_measure_per_seed": [
+      0.6205262417452256,
+      0.6463556636102858,
+      0.6096576072014918,
+      0.6206756424774355,
+      0.6401694787494714,
+      0.6267234987189357,
+      0.6268087357285734,
+      0.6212493652955347,
+      0.6160440578463422,
+      0.6688662826151666
+    ],
+    "ari_per_seed": [
+      0.3813417648580337,
+      0.3978166092371942,
+      0.3710117069516184,
+      0.354156447164189,
+      0.401068256469807,
+      0.3991698602379886,
+      0.3831286820939996,
+      0.37854635586378227,
+      0.38664611920330183,
+      0.4840993455889429
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.3422131979896221,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T18:37:14+00:00"
+}

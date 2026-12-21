@@ -1,0 +1,48 @@
+{
+  "task_name": "LargeKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LargeKitchenAppliances",
+  "dataset_revision": "zenodo:11197689",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.3128984839314546,
+  "scores": {
+    "v_measure": 0.3128984839314546,
+    "ari": 0.28296288124679225,
+    "v_measure_per_seed": [
+      0.3398100134399544,
+      0.3132049950610837,
+      0.3321404402694103,
+      0.30381917203083075,
+      0.29151566012634533,
+      0.32721440273871205,
+      0.29619462341319375,
+      0.2987854194121625,
+      0.3340623607292267,
+      0.2922377520936262
+    ],
+    "ari_per_seed": [
+      0.309121554259823,
+      0.2900180921185293,
+      0.2948729854539008,
+      0.26510776381525764,
+      0.2594551279647456,
+      0.3259736754117233,
+      0.2712511985910922,
+      0.26215544171330535,
+      0.29378380823067846,
+      0.2578891649088669
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.9553961379860993,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T22:08:49+00:00"
+}

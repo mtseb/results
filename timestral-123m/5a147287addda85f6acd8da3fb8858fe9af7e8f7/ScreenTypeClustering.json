@@ -1,0 +1,48 @@
+{
+  "task_name": "ScreenTypeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "timestral-123m",
+  "model_revision": "5a147287addda85f6acd8da3fb8858fe9af7e8f7",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.08206790104355775,
+  "scores": {
+    "v_measure": 0.08206790104355775,
+    "ari": 0.06671265786870027,
+    "v_measure_per_seed": [
+      0.08298904317789887,
+      0.0925779661735761,
+      0.09072535654544264,
+      0.06373122608380628,
+      0.06373122608380628,
+      0.09072535654544264,
+      0.09072535654544264,
+      0.08298904317789887,
+      0.07874513842920514,
+      0.08373929767305799
+    ],
+    "ari_per_seed": [
+      0.06676092703018381,
+      0.07512418050024132,
+      0.07140607462865971,
+      0.05463298326025322,
+      0.05463298326025322,
+      0.07140607462865971,
+      0.07140607462865971,
+      0.06676092703018381,
+      0.0654176239395725,
+      0.06957872978033572
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.388168723002309,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:42:14+00:00"
+}

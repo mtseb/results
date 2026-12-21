@@ -1,0 +1,25 @@
+{
+  "task_name": "IronConcentrationRegression",
+  "task_type": "Regression",
+  "dataset_name": "IronConcentration",
+  "dataset_revision": "zenodo:11236615",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5042591684973126,
+  "scores": {
+    "r2": 0.5042591684973126,
+    "rmse": 58.443919107067586,
+    "alpha": 31.622776601683793
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.1835671409935458,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T19:20:42+00:00"
+}

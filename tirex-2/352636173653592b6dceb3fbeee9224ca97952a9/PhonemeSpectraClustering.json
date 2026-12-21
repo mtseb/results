@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeSpectraClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhonemeSpectra",
+  "dataset_revision": "zenodo:11206261",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.16218297370196466,
+  "scores": {
+    "v_measure": 0.16218297370196466,
+    "ari": 0.026444715199193447,
+    "v_measure_per_seed": [
+      0.16718416704543337,
+      0.16271450605140128,
+      0.1626106198034179,
+      0.16128150164204297,
+      0.16035669692705165,
+      0.15855115049242594,
+      0.16061308945366773,
+      0.16447155368172497,
+      0.1625095010078186,
+      0.16153695091466222
+    ],
+    "ari_per_seed": [
+      0.027176732490958457,
+      0.025604998819538958,
+      0.02489653617570808,
+      0.02489978356239311,
+      0.025908244614687725,
+      0.026949420120179,
+      0.027439408308348515,
+      0.02537288475569702,
+      0.027890067395335793,
+      0.02830907574908786
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 34.420636506023584,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T22:45:46+00:00"
+}

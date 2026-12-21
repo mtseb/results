@@ -1,0 +1,25 @@
+{
+  "task_name": "PPGDalia_eqRegression",
+  "task_type": "Regression",
+  "dataset_name": "PPGDalia_eq",
+  "dataset_revision": "zenodo:18485135",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6936838437119373,
+  "scores": {
+    "r2": 0.6936838437119373,
+    "rmse": 12.381658503393068,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unseen",
+  "evaluation_time": 521.0957059909997,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T23:46:05+00:00"
+}

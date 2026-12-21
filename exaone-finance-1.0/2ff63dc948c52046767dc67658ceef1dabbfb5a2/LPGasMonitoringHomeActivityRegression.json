@@ -1,0 +1,25 @@
+{
+  "task_name": "LPGasMonitoringHomeActivityRegression",
+  "task_type": "Regression",
+  "dataset_name": "LPGasMonitoringHomeActivity",
+  "dataset_revision": "zenodo:11236623",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": -0.021938892582306302,
+  "scores": {
+    "r2": -0.021938892582306302,
+    "rmse": 1.3270808255789854,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.3958002910076175,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:26:24+00:00"
+}

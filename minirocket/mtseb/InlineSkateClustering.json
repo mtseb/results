@@ -1,0 +1,48 @@
+{
+  "task_name": "InlineSkateClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InlineSkate",
+  "dataset_revision": "zenodo:11197575",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.07535071673578685,
+  "scores": {
+    "v_measure": 0.07535071673578685,
+    "ari": 0.028016719481177083,
+    "v_measure_per_seed": [
+      0.06906686415689732,
+      0.07620468414828246,
+      0.07840540344818839,
+      0.08192032608001046,
+      0.09803723313086632,
+      0.0767318507966432,
+      0.04618204748098469,
+      0.10539437373022677,
+      0.053527008225559704,
+      0.06803737616020923
+    ],
+    "ari_per_seed": [
+      0.028531345524054907,
+      0.029370340083576942,
+      0.01881598342592329,
+      0.034827160646971736,
+      0.040142906813020955,
+      0.02984130283635493,
+      0.011252055377017347,
+      0.045118056864256004,
+      0.016423339825252462,
+      0.02584470341534229
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.677480698999716,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T15:34:23+00:00"
+}

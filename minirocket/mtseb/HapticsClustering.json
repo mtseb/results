@@ -1,0 +1,48 @@
+{
+  "task_name": "HapticsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Haptics",
+  "dataset_revision": "zenodo:11197538",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.12209870210747789,
+  "scores": {
+    "v_measure": 0.12209870210747789,
+    "ari": 0.07914112362232249,
+    "v_measure_per_seed": [
+      0.12280115210749537,
+      0.11554943277586865,
+      0.11370835663547922,
+      0.113449101074723,
+      0.15069170268719542,
+      0.108072080426951,
+      0.1188041093704897,
+      0.11845323498039997,
+      0.12217985667025628,
+      0.13727799434592014
+    ],
+    "ari_per_seed": [
+      0.08741493514552248,
+      0.05593508463729328,
+      0.08380968632573224,
+      0.06092385669122049,
+      0.11197106976234854,
+      0.05712147307596543,
+      0.07733562606641398,
+      0.059450781400444325,
+      0.0916472271873546,
+      0.10580149593092959
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.2224537479996798,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T15:32:23+00:00"
+}

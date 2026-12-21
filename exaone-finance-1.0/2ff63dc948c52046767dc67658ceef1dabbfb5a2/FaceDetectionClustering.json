@@ -1,0 +1,48 @@
+{
+  "task_name": "FaceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FaceDetection",
+  "dataset_revision": "zenodo:11206216",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 1.920407793037805e-05,
+  "scores": {
+    "v_measure": 1.920407793037805e-05,
+    "ari": -0.0002536494003772395,
+    "v_measure_per_seed": [
+      1.9414549099410568e-05,
+      1.915146013811992e-05,
+      1.915146013811992e-05,
+      1.915146013811992e-05,
+      1.915146013811992e-05,
+      1.915146013811992e-05,
+      1.915146013811992e-05,
+      1.915146013811992e-05,
+      1.915146013811992e-05,
+      1.9414549099410568e-05
+    ],
+    "ari_per_seed": [
+      -0.00025140831530923256,
+      -0.0002542096716442413,
+      -0.0002542096716442413,
+      -0.0002542096716442413,
+      -0.0002542096716442413,
+      -0.0002542096716442413,
+      -0.0002542096716442413,
+      -0.0002542096716442413,
+      -0.0002542096716442413,
+      -0.00025140831530923256
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 95.55503576301271,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T09:39:42+00:00"
+}

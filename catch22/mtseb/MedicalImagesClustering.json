@@ -1,0 +1,48 @@
+{
+  "task_name": "MedicalImagesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.18184788362422027,
+  "scores": {
+    "v_measure": 0.18184788362422027,
+    "ari": 0.05934950827393041,
+    "v_measure_per_seed": [
+      0.19301865707155777,
+      0.18086177660274902,
+      0.1868271681181013,
+      0.18749537897643645,
+      0.19357221130934296,
+      0.15322393746381124,
+      0.16995910570088513,
+      0.18837661040730957,
+      0.18737299246465106,
+      0.17777099812735844
+    ],
+    "ari_per_seed": [
+      0.06290585777430681,
+      0.058819701091191744,
+      0.06547791746589968,
+      0.07281524876793007,
+      0.06833315443856325,
+      0.03865684041650158,
+      0.0450514135262454,
+      0.06634473380288823,
+      0.060868113279148116,
+      0.05422210217662911
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.5348972229999163,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:26:07+00:00"
+}

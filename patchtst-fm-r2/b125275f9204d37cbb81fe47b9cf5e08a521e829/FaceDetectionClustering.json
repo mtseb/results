@@ -1,0 +1,48 @@
+{
+  "task_name": "FaceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FaceDetection",
+  "dataset_revision": "zenodo:11206216",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 1.2156097267049524e-05,
+  "scores": {
+    "v_measure": 1.2156097267049524e-05,
+    "ari": -0.00018826121957253513,
+    "v_measure_per_seed": [
+      4.560270222002551e-05,
+      5.019220210075953e-07,
+      4.560270222002551e-05,
+      5.072249947820709e-07,
+      1.63367251686847e-05,
+      0.0,
+      5.072249947820709e-07,
+      0.0,
+      1.2502471051187804e-05,
+      0.0
+    ],
+    "ari_per_seed": [
+      -0.0002204935684164268,
+      -0.00015861121580534532,
+      -0.0002204935684164268,
+      -0.0001573249765947143,
+      -0.0002442883974993888,
+      -0.00015743211235265446,
+      -0.0001573249765947143,
+      -0.00015871944889957434,
+      -0.000249204482246532,
+      -0.00015871944889957434
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 66.50883789296495,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-11T11:20:57+00:00"
+}

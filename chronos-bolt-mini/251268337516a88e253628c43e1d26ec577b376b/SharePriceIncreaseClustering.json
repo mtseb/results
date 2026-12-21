@@ -1,0 +1,48 @@
+{
+  "task_name": "SharePriceIncreaseClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SharePriceIncrease",
+  "dataset_revision": "zenodo:11218021",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.00205372569048363,
+  "scores": {
+    "v_measure": 0.00205372569048363,
+    "ari": -0.0026977683375452545,
+    "v_measure_per_seed": [
+      0.001771293685487599,
+      0.002179908447319137,
+      0.002295284918037939,
+      0.002295284918037939,
+      0.001771293685487599,
+      0.001771293685487599,
+      0.002206410514133816,
+      0.002179908447319137,
+      0.001771293685487599,
+      0.002295284918037939
+    ],
+    "ari_per_seed": [
+      -0.0030266192583324816,
+      -0.002491660009360648,
+      -0.0023905667653703884,
+      -0.0023905667653703884,
+      -0.0030266192583324816,
+      -0.0030266192583324816,
+      -0.0027161860272901547,
+      -0.002491660009360648,
+      -0.0030266192583324816,
+      -0.0023905667653703884
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.3541720070061274,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:30:27+00:00"
+}

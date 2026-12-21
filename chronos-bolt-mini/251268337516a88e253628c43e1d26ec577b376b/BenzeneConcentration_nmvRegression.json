@@ -1,0 +1,25 @@
+{
+  "task_name": "BenzeneConcentration_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "BenzeneConcentration_nmv",
+  "dataset_revision": "zenodo:21871727",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.2786734549490528,
+  "scores": {
+    "r2": 0.2786734549490528,
+    "rmse": 6.8069557714994495,
+    "alpha": 3.1622776601683795
+  },
+  "leakage": "unknown",
+  "evaluation_time": 14.898808138001186,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:09:37+00:00"
+}

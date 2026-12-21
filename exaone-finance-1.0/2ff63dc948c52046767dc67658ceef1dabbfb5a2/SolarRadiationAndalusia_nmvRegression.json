@@ -1,0 +1,25 @@
+{
+  "task_name": "SolarRadiationAndalusia_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "SolarRadiationAndalusia_nmv",
+  "dataset_revision": "zenodo:11236753",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.29968260907669475,
+  "scores": {
+    "r2": 0.29968260907669475,
+    "rmse": 0.6533845549623138,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.029867529985495,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:53:51+00:00"
+}

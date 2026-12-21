@@ -1,0 +1,24 @@
+{
+  "task_name": "HandwritingClassification",
+  "task_type": "Classification",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.31882352941176473,
+  "scores": {
+    "accuracy": 0.31882352941176473,
+    "f1_macro": 0.29336292002580383
+  },
+  "leakage": "unknown",
+  "evaluation_time": 5.82168100799754,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:19:47+00:00"
+}

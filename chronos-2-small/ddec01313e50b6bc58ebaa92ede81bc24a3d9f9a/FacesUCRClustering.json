@@ -1,0 +1,48 @@
+{
+  "task_name": "FacesUCRClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FacesUCR",
+  "dataset_revision": "zenodo:11191065",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.4248087983806782,
+  "scores": {
+    "v_measure": 0.4248087983806782,
+    "ari": 0.24186068495170296,
+    "v_measure_per_seed": [
+      0.4149134041122861,
+      0.4212366407597906,
+      0.4213692675604722,
+      0.4334340776993787,
+      0.42963685989422445,
+      0.4195472058516631,
+      0.40478439517817005,
+      0.4433987237021496,
+      0.4353909182868067,
+      0.42437649076184075
+    ],
+    "ari_per_seed": [
+      0.2142564044854322,
+      0.22360067330609404,
+      0.21709103729307194,
+      0.28851516494754015,
+      0.2826656070872076,
+      0.22239811638565649,
+      0.21951209563359944,
+      0.29396537786129456,
+      0.23486029395852923,
+      0.22174207855860395
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.5653249969909666,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T06:34:01+00:00"
+}

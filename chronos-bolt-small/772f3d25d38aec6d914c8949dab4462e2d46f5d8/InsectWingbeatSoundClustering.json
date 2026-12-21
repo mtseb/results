@@ -1,0 +1,48 @@
+{
+  "task_name": "InsectWingbeatSoundClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InsectWingbeatSound",
+  "dataset_revision": "zenodo:11197635",
+  "model_name": "chronos-bolt-small",
+  "model_revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.46840324958370927,
+  "scores": {
+    "v_measure": 0.46840324958370927,
+    "ari": 0.30260343559390546,
+    "v_measure_per_seed": [
+      0.45218982337137353,
+      0.4775303097212683,
+      0.4772515075217329,
+      0.4729559808291671,
+      0.47609773553559065,
+      0.4689833246960533,
+      0.4441504645705755,
+      0.45830498897920613,
+      0.4812104840276473,
+      0.4753578765844777
+    ],
+    "ari_per_seed": [
+      0.28645732408670677,
+      0.31856056226400103,
+      0.31394690775464507,
+      0.2994173580997233,
+      0.31874600770739353,
+      0.3000350781377777,
+      0.2832341465636569,
+      0.28885396650904516,
+      0.30975786389727017,
+      0.30702514091883504
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.5929166779969819,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T09:40:31+00:00"
+}

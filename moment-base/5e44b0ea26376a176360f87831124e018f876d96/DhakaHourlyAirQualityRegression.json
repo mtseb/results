@@ -1,0 +1,25 @@
+{
+  "task_name": "DhakaHourlyAirQualityRegression",
+  "task_type": "Regression",
+  "dataset_name": "DhakaHourlyAirQuality",
+  "dataset_revision": "zenodo:11235519",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5011692199479267,
+  "scores": {
+    "r2": 0.5011692199479267,
+    "rmse": 45.16658107050961,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.9959972749929875,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T19:07:20+00:00"
+}

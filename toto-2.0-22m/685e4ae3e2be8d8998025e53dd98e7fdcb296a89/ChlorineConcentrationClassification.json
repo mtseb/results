@@ -1,0 +1,24 @@
+{
+  "task_name": "ChlorineConcentrationClassification",
+  "task_type": "Classification",
+  "dataset_name": "ChlorineConcentration",
+  "dataset_revision": "zenodo:11186229",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7184895833333333,
+  "scores": {
+    "accuracy": 0.7184895833333333,
+    "f1_macro": 0.6615651957354888
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.937077586997475,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:37:29+00:00"
+}

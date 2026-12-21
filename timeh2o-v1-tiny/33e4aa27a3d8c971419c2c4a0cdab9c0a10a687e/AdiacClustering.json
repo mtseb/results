@@ -1,0 +1,48 @@
+{
+  "task_name": "AdiacClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "timeh2o-v1-tiny",
+  "model_revision": "33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6631729319375202,
+  "scores": {
+    "v_measure": 0.6631729319375202,
+    "ari": 0.2842604076697577,
+    "v_measure_per_seed": [
+      0.6697777921677801,
+      0.6816023576957551,
+      0.6728291142053326,
+      0.6605716392088921,
+      0.6637942615000434,
+      0.6596660756571385,
+      0.6527632150172009,
+      0.6609761557972245,
+      0.6606155643674839,
+      0.6491331437583507
+    ],
+    "ari_per_seed": [
+      0.3045517673853822,
+      0.303073434777375,
+      0.3059536378441725,
+      0.2770089582495732,
+      0.2696115078498143,
+      0.28193410412423753,
+      0.26964754988204304,
+      0.2831448128413763,
+      0.28106223787461176,
+      0.26661606586899056
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.9733949259989458,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:32:21+00:00"
+}

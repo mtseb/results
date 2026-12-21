@@ -1,0 +1,25 @@
+{
+  "task_name": "WaveDataTensionRegression",
+  "task_type": "Regression",
+  "dataset_name": "WaveDataTension",
+  "dataset_revision": "zenodo:11236774",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.29106076463852515,
+  "scores": {
+    "r2": 0.29106076463852515,
+    "rmse": 15.71859962845483,
+    "alpha": 100.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.1306383839983027,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T22:59:52+00:00"
+}

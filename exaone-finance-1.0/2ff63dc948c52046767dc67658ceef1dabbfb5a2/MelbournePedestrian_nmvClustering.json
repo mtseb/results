@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.41419640300525706,
+  "scores": {
+    "v_measure": 0.41419640300525706,
+    "ari": 0.3012805225213797,
+    "v_measure_per_seed": [
+      0.38172273213311675,
+      0.41771429677951327,
+      0.42643011594256475,
+      0.4035706409666257,
+      0.4195807972956938,
+      0.4208805153472232,
+      0.41038143174602504,
+      0.41653670288963474,
+      0.43105003176443385,
+      0.41409676518773986
+    ],
+    "ari_per_seed": [
+      0.266256253408325,
+      0.2977381850471335,
+      0.3061838469442088,
+      0.29695549783992853,
+      0.2960988226229938,
+      0.30102052873441065,
+      0.30455301874472424,
+      0.30867053844126585,
+      0.32718737861363606,
+      0.30814115481717047
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 5.269361766986549,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:43:56+00:00"
+}

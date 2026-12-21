@@ -1,0 +1,48 @@
+{
+  "task_name": "EthanolLevelClustering",
+  "task_type": "Clustering",
+  "dataset_name": "EthanolLevel",
+  "dataset_revision": "zenodo:11190985",
+  "model_name": "timestral-123m",
+  "model_revision": "5a147287addda85f6acd8da3fb8858fe9af7e8f7",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.04927443775062268,
+  "scores": {
+    "v_measure": 0.04927443775062268,
+    "ari": 0.02779222424009964,
+    "v_measure_per_seed": [
+      0.050539420849762554,
+      0.048560797517608396,
+      0.04345443683912205,
+      0.04729383384136007,
+      0.05547462704957777,
+      0.047020725684039345,
+      0.041476131436345945,
+      0.05297173617731746,
+      0.05571340209805194,
+      0.05023926601304129
+    ],
+    "ari_per_seed": [
+      0.028754452054244185,
+      0.02725013669905759,
+      0.024782447621241002,
+      0.0275877231916445,
+      0.02944943402969399,
+      0.028139393073245436,
+      0.019700408471761483,
+      0.03179597319967901,
+      0.03399299411204061,
+      0.026469279948388602
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.6449760850082384,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T20:34:50+00:00"
+}

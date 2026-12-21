@@ -1,0 +1,24 @@
+{
+  "task_name": "ERingClassification",
+  "task_type": "Classification",
+  "dataset_name": "ERing",
+  "dataset_revision": "zenodo:11206210",
+  "model_name": "timesfm-1.0",
+  "model_revision": "0581e2c56cb06feb51cfd98fc2b4005b74f7187b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.9518518518518518,
+  "scores": {
+    "accuracy": 0.9518518518518518,
+    "f1_macro": 0.9519581211889082
+  },
+  "leakage": "unseen",
+  "evaluation_time": 10.63696245700703,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T13:24:15+00:00"
+}

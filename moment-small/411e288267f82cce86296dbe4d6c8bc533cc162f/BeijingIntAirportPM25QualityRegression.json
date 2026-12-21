@@ -1,0 +1,25 @@
+{
+  "task_name": "BeijingIntAirportPM25QualityRegression",
+  "task_type": "Regression",
+  "dataset_name": "BeijingIntAirportPM25Quality",
+  "dataset_revision": "zenodo:11235409",
+  "model_name": "moment-small",
+  "model_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3650573605489664,
+  "scores": {
+    "r2": 0.3650573605489664,
+    "rmse": 59.93234222876952,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 5.41038233099971,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T09:57:46+00:00"
+}

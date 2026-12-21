@@ -1,0 +1,48 @@
+{
+  "task_name": "ECG5000Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "ECG5000",
+  "dataset_revision": "zenodo:11186692",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.4376311911649619,
+  "scores": {
+    "v_measure": 0.4376311911649619,
+    "ari": 0.3653181979193253,
+    "v_measure_per_seed": [
+      0.438462693530052,
+      0.43906565753847393,
+      0.37610686528104165,
+      0.4394913280625104,
+      0.4380323985921465,
+      0.455464090385787,
+      0.4378740951192668,
+      0.4392541351483826,
+      0.4734949904534845,
+      0.43906565753847393
+    ],
+    "ari_per_seed": [
+      0.36203381893018677,
+      0.36516639671194373,
+      0.29069355992114343,
+      0.3648271022516296,
+      0.3640501447638812,
+      0.39314498940381276,
+      0.3642705862380259,
+      0.3645425869316883,
+      0.41928639732899814,
+      0.36516639671194373
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.7714735939989623,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:43:29+00:00"
+}

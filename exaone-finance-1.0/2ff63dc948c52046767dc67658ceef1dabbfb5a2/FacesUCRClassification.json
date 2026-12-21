@@ -1,0 +1,24 @@
+{
+  "task_name": "FacesUCRClassification",
+  "task_type": "Classification",
+  "dataset_name": "FacesUCR",
+  "dataset_revision": "zenodo:11191065",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8156097560975609,
+  "scores": {
+    "accuracy": 0.8156097560975609,
+    "f1_macro": 0.7875277108471093
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.616466325009242,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T09:39:49+00:00"
+}

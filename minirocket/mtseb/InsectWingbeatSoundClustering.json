@@ -1,0 +1,48 @@
+{
+  "task_name": "InsectWingbeatSoundClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InsectWingbeatSound",
+  "dataset_revision": "zenodo:11197635",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.5124431445525506,
+  "scores": {
+    "v_measure": 0.5124431445525506,
+    "ari": 0.33703236546662263,
+    "v_measure_per_seed": [
+      0.5073221054956831,
+      0.5098920939003632,
+      0.522408309392672,
+      0.5159562411578827,
+      0.5072817219208604,
+      0.5141725250617586,
+      0.5175247339611961,
+      0.5115774370460096,
+      0.5144663606881625,
+      0.5038299169009174
+    ],
+    "ari_per_seed": [
+      0.3259596775360838,
+      0.33834512635142044,
+      0.34624007158120906,
+      0.34269546585630345,
+      0.33560831875929076,
+      0.34201900385828865,
+      0.3431604160256295,
+      0.3335866842263346,
+      0.3489592986541878,
+      0.31374959181747825
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.941268103997572,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T15:34:46+00:00"
+}

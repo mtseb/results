@@ -1,0 +1,48 @@
+{
+  "task_name": "LargeKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LargeKitchenAppliances",
+  "dataset_revision": "zenodo:11197689",
+  "model_name": "chronos-bolt-base",
+  "model_revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.04849196153216255,
+  "scores": {
+    "v_measure": 0.04849196153216255,
+    "ari": 0.04750820701479279,
+    "v_measure_per_seed": [
+      0.03814463418046532,
+      0.03060731914815904,
+      0.053156313900866455,
+      0.053261087020435416,
+      0.054321125378246786,
+      0.0543211253782468,
+      0.05432112537824679,
+      0.05432112537824679,
+      0.03814463418046532,
+      0.05432112537824679
+    ],
+    "ari_per_seed": [
+      0.03683690175321476,
+      0.02793530848044026,
+      0.05227240069677569,
+      0.05228212279476197,
+      0.0537836869339041,
+      0.0537836869339041,
+      0.0537836869339041,
+      0.0537836869339041,
+      0.03683690175321476,
+      0.0537836869339041
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.9577467810013331,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T15:36:09+00:00"
+}

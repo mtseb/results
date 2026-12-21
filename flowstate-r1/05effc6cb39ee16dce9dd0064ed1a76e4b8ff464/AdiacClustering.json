@@ -1,0 +1,48 @@
+{
+  "task_name": "AdiacClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.5194730372983909,
+  "scores": {
+    "v_measure": 0.5194730372983909,
+    "ari": 0.13420268740473743,
+    "v_measure_per_seed": [
+      0.5186487214422494,
+      0.5136647078216399,
+      0.5170002902844801,
+      0.548481853203135,
+      0.5089438133269993,
+      0.5167114159730151,
+      0.5199575223822143,
+      0.5184129824717788,
+      0.5216518526571988,
+      0.5112572134211986
+    ],
+    "ari_per_seed": [
+      0.13096096268754648,
+      0.12449050045289782,
+      0.13578075382349614,
+      0.16589147189851325,
+      0.12197652679562206,
+      0.12584139941813138,
+      0.14155082648000025,
+      0.1384361575080256,
+      0.13382871838989363,
+      0.12326955659324766
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.28573891099949833,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T15:44:44+00:00"
+}

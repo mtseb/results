@@ -1,0 +1,48 @@
+{
+  "task_name": "LSSTClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LSST",
+  "dataset_revision": "zenodo:11206243",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.1281045207037183,
+  "scores": {
+    "v_measure": 0.1281045207037183,
+    "ari": 0.03190778960737306,
+    "v_measure_per_seed": [
+      0.1386561595790991,
+      0.11725142684936461,
+      0.13978270408868043,
+      0.12155354320785673,
+      0.11831426893853526,
+      0.13094447888398633,
+      0.1182473410770715,
+      0.14466340116787813,
+      0.12416761801251243,
+      0.12746426523219875
+    ],
+    "ari_per_seed": [
+      0.03549591480015669,
+      0.0287940726963886,
+      0.03594128137453821,
+      0.028142635838730334,
+      0.030320556183846274,
+      0.034578785389102515,
+      0.027273629698705195,
+      0.036366692043853,
+      0.03209112569660636,
+      0.03007320235180339
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.84164507999958,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T20:52:38+00:00"
+}

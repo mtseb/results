@@ -1,0 +1,48 @@
+{
+  "task_name": "ShapesAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5906382516621042,
+  "scores": {
+    "v_measure": 0.5906382516621042,
+    "ari": 0.14612007968153232,
+    "v_measure_per_seed": [
+      0.5926800316591574,
+      0.5965546582432726,
+      0.5941489304775561,
+      0.5902358864121221,
+      0.5844233462647668,
+      0.5905490324396805,
+      0.5919839406691912,
+      0.5775176333177159,
+      0.5881360979194745,
+      0.6001529592181043
+    ],
+    "ari_per_seed": [
+      0.14205299432247417,
+      0.1491214086015109,
+      0.1537515875421586,
+      0.15012543261138914,
+      0.1350599608735991,
+      0.1387543779785224,
+      0.14839876088148882,
+      0.1368639374232165,
+      0.14233969102429325,
+      0.16473264555667028
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.8070424429897685,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T22:57:13+00:00"
+}

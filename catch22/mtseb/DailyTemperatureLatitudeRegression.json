@@ -1,0 +1,25 @@
+{
+  "task_name": "DailyTemperatureLatitudeRegression",
+  "task_type": "Regression",
+  "dataset_name": "DailyTemperatureLatitude",
+  "dataset_revision": "zenodo:11235506",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.6077590513518638,
+  "scores": {
+    "r2": 0.6077590513518638,
+    "rmse": 13.220026051622613,
+    "alpha": 1.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 22.70382746498217,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:46:39+00:00"
+}

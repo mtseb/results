@@ -1,0 +1,25 @@
+{
+  "task_name": "OccupancyDetectionLightRegression",
+  "task_type": "Regression",
+  "dataset_name": "OccupancyDetectionLight",
+  "dataset_revision": "zenodo:11236697",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.4873004434473611,
+  "scores": {
+    "r2": 0.4873004434473611,
+    "rmse": 143.43926786418774,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.2831626950064674,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T17:36:25+00:00"
+}

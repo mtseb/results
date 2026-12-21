@@ -1,0 +1,24 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClassification",
+  "task_type": "Classification",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8205128205128205,
+  "scores": {
+    "accuracy": 0.8205128205128205,
+    "f1_macro": 0.8047198756185083
+  },
+  "leakage": "unseen",
+  "evaluation_time": 6.926165395008866,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T19:57:37+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "CropClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Crop",
+  "dataset_revision": "zenodo:11186344",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.456403095792732,
+  "scores": {
+    "v_measure": 0.456403095792732,
+    "ari": 0.2516192171822508,
+    "v_measure_per_seed": [
+      0.46340252917833735,
+      0.4486748579870087,
+      0.4628990710355533,
+      0.45610439952128173,
+      0.4690813424492178,
+      0.44709688236127376,
+      0.4440612653519004,
+      0.45659030081847074,
+      0.45252015273474777,
+      0.46360015648952885
+    ],
+    "ari_per_seed": [
+      0.25411865801582795,
+      0.23916721405957392,
+      0.2611894099181118,
+      0.2543980130986235,
+      0.26574303731781296,
+      0.23936626457267193,
+      0.23413088564124424,
+      0.2546394876003785,
+      0.25021777267183715,
+      0.2632214289264262
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 10.769640315003926,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:46:30+00:00"
+}

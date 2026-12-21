@@ -1,0 +1,48 @@
+{
+  "task_name": "KeplerLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "KeplerLightCurves",
+  "dataset_revision": "zenodo:11218015",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7011649614402042,
+  "scores": {
+    "v_measure": 0.7011649614402042,
+    "ari": 0.6319196023812101,
+    "v_measure_per_seed": [
+      0.6956830492479703,
+      0.7127736910097153,
+      0.6748365747770123,
+      0.7156855470912039,
+      0.6948434167365494,
+      0.6995114860983952,
+      0.7039233834339887,
+      0.7052726010925521,
+      0.7176049413488323,
+      0.6915149235658237
+    ],
+    "ari_per_seed": [
+      0.5882167753717346,
+      0.5950791850932962,
+      0.6198371382417183,
+      0.6255829180174045,
+      0.6510229497903828,
+      0.6136599571740561,
+      0.657930159503766,
+      0.6510650543330043,
+      0.6609546384650838,
+      0.6558472478216556
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.4477259340001183,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:01:50+00:00"
+}

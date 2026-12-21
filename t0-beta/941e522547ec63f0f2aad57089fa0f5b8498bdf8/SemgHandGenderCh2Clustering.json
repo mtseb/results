@@ -1,0 +1,48 @@
+{
+  "task_name": "SemgHandGenderCh2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SemgHandGenderCh2",
+  "dataset_revision": "zenodo:11198193",
+  "model_name": "t0-beta",
+  "model_revision": "941e522547ec63f0f2aad57089fa0f5b8498bdf8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.10568906734477246,
+  "scores": {
+    "v_measure": 0.10568906734477246,
+    "ari": 0.07299459555089267,
+    "v_measure_per_seed": [
+      0.10757853361289565,
+      0.10757853361289565,
+      0.10757853361289565,
+      0.10128031271915162,
+      0.10757853361289565,
+      0.10757853361289565,
+      0.10757853361289565,
+      0.10128031271915162,
+      0.10757853361289565,
+      0.10128031271915162
+    ],
+    "ari_per_seed": [
+      0.07592227084501774,
+      0.07592227084501774,
+      0.07592227084501774,
+      0.06616335319793419,
+      0.07592227084501774,
+      0.07592227084501774,
+      0.07592227084501774,
+      0.06616335319793419,
+      0.07592227084501774,
+      0.06616335319793419
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 4.042744002013933,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T12:09:00+00:00"
+}

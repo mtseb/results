@@ -1,0 +1,24 @@
+{
+  "task_name": "LibrasClassification",
+  "task_type": "Classification",
+  "dataset_name": "Libras",
+  "dataset_revision": "zenodo:11206239",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "20492d7816530733102aadb87837e6f9124db0e3",
+  "is_code_modified": true,
+  "main_score": 0.65,
+  "scores": {
+    "accuracy": 0.65,
+    "f1_macro": 0.642575055305984
+  },
+  "leakage": "unseen",
+  "evaluation_time": 93.45416453899816,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T23:37:39+00:00"
+}

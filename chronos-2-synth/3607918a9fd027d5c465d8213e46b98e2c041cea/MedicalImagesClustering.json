@@ -1,0 +1,48 @@
+{
+  "task_name": "MedicalImagesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "chronos-2-synth",
+  "model_revision": "3607918a9fd027d5c465d8213e46b98e2c041cea",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.23580694580774147,
+  "scores": {
+    "v_measure": 0.23580694580774147,
+    "ari": 0.06675553996328203,
+    "v_measure_per_seed": [
+      0.2533719564634439,
+      0.24309180556941243,
+      0.2318245155037873,
+      0.2265983090729779,
+      0.22489824834331415,
+      0.22946050352360828,
+      0.23118177111478752,
+      0.22755413111564735,
+      0.25212020170873073,
+      0.2379680156617054
+    ],
+    "ari_per_seed": [
+      0.06948016601221704,
+      0.08023028526311635,
+      0.06471425008601428,
+      0.05199161053933549,
+      0.061502064561770424,
+      0.06810685397124962,
+      0.07202981181406752,
+      0.04911565363416518,
+      0.08097083414134554,
+      0.0694138696095389
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3630272269947454,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T17:12:50+00:00"
+}

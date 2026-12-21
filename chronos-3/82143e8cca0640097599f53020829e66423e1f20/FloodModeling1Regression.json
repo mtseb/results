@@ -1,0 +1,25 @@
+{
+  "task_name": "FloodModeling1Regression",
+  "task_type": "Regression",
+  "dataset_name": "FloodModeling1",
+  "dataset_revision": "zenodo:18484910",
+  "model_name": "chronos-3",
+  "model_revision": "82143e8cca0640097599f53020829e66423e1f20",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6961850150557796,
+  "scores": {
+    "r2": 0.6961850150557796,
+    "rmse": 0.010389011216883976,
+    "alpha": 100.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.3959579250076786,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T06:39:03+00:00"
+}

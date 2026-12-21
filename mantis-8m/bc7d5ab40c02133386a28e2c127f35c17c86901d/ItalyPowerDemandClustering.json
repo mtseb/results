@@ -1,0 +1,48 @@
+{
+  "task_name": "ItalyPowerDemandClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ItalyPowerDemand",
+  "dataset_revision": "zenodo:11197656",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 7.623779614673492e-05,
+  "scores": {
+    "v_measure": 7.623779614673492e-05,
+    "ari": -0.0007204842847257641,
+    "v_measure_per_seed": [
+      8.226038419097573e-05,
+      5.2147443969771646e-05,
+      8.226038419097573e-05,
+      8.226038419097573e-05,
+      8.226038419097573e-05,
+      8.226038419097573e-05,
+      8.226038419097573e-05,
+      8.226038419097573e-05,
+      5.2147443969771646e-05,
+      8.226038419097573e-05
+    ],
+    "ari_per_seed": [
+      -0.00071263073085492,
+      -0.0007518985002091403,
+      -0.00071263073085492,
+      -0.00071263073085492,
+      -0.00071263073085492,
+      -0.00071263073085492,
+      -0.00071263073085492,
+      -0.00071263073085492,
+      -0.0007518985002091403,
+      -0.00071263073085492
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.11433011799999804,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:50:40+00:00"
+}

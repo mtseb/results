@@ -1,0 +1,48 @@
+{
+  "task_name": "AconityMINIPrinterLarge_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AconityMINIPrinterLarge_eq",
+  "dataset_revision": "zenodo:24305012",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "59be58f770ac9bb6ccd3e40a0aad228e0b510923",
+  "is_code_modified": false,
+  "main_score": 0.06080311904949078,
+  "scores": {
+    "v_measure": 0.06080311904949078,
+    "ari": 0.08914274064781742,
+    "v_measure_per_seed": [
+      0.06075096916436291,
+      0.06121216801518824,
+      0.061126865734513446,
+      0.06121216801518824,
+      0.06029355975196944,
+      0.06075096916436291,
+      0.06206637066336758,
+      0.06075096916436291,
+      0.06075096916436291,
+      0.059116181657229164
+    ],
+    "ari_per_seed": [
+      0.08958860928590955,
+      0.08965707056795555,
+      0.08873527422504511,
+      0.08965707056795555,
+      0.08951803072481447,
+      0.08958860928590955,
+      0.08885964380794971,
+      0.08958860928590955,
+      0.08958860928590955,
+      0.08664587944081573
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.8980697840161156,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T22:53:51+00:00"
+}

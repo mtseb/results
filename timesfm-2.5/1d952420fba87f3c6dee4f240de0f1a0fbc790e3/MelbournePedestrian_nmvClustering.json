@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "timesfm-2.5",
+  "model_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.36225175425584666,
+  "scores": {
+    "v_measure": 0.36225175425584666,
+    "ari": 0.25377031503263214,
+    "v_measure_per_seed": [
+      0.35243990242377915,
+      0.3447721488778177,
+      0.3587490024741532,
+      0.36873831329870144,
+      0.3782529487115716,
+      0.3798519139018458,
+      0.3579606025092172,
+      0.3780596636122476,
+      0.34591085152010764,
+      0.35778219522902516
+    ],
+    "ari_per_seed": [
+      0.24989429125574705,
+      0.22249068567933447,
+      0.2572236221546654,
+      0.25821018029261034,
+      0.26820156464610595,
+      0.26578861493384026,
+      0.25244829636635274,
+      0.2640475217753575,
+      0.24614348605174705,
+      0.25325488717056077
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.935634708002908,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T02:51:20+00:00"
+}

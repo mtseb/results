@@ -1,0 +1,48 @@
+{
+  "task_name": "InlineSkateClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InlineSkate",
+  "dataset_revision": "zenodo:11197575",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.06207200615541554,
+  "scores": {
+    "v_measure": 0.06207200615541554,
+    "ari": 0.01783312595647952,
+    "v_measure_per_seed": [
+      0.0671573778676766,
+      0.06380844659432844,
+      0.06175754026770381,
+      0.06721100968584441,
+      0.061662592080038686,
+      0.06443542010958145,
+      0.05569783309495855,
+      0.049747541793704976,
+      0.07510175203862857,
+      0.05414054802168984
+    ],
+    "ari_per_seed": [
+      0.02271557578293122,
+      0.018106447207659797,
+      0.022314141931108845,
+      0.024685998166922768,
+      0.018719661309771617,
+      0.02312652881458126,
+      0.009871816712892851,
+      0.010472963127790716,
+      0.015964654108545764,
+      0.01235347240259033
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.4974467000001823,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T09:58:17+00:00"
+}

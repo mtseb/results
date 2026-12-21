@@ -1,0 +1,48 @@
+{
+  "task_name": "SmallKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SmallKitchenAppliances",
+  "dataset_revision": "zenodo:11198251",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.40178908741148867,
+  "scores": {
+    "v_measure": 0.40178908741148867,
+    "ari": 0.41724398067351787,
+    "v_measure_per_seed": [
+      0.41546425488286076,
+      0.41546425488286076,
+      0.27199267738789,
+      0.41546425488286076,
+      0.41546425488286076,
+      0.4188242062734856,
+      0.4188242062734856,
+      0.41546425488286076,
+      0.41546425488286076,
+      0.41546425488286076
+    ],
+    "ari_per_seed": [
+      0.4414371208457226,
+      0.4414371208457226,
+      0.18959547403988244,
+      0.4414371208457226,
+      0.4414371208457226,
+      0.44639224338761935,
+      0.44639224338761935,
+      0.4414371208457226,
+      0.4414371208457226,
+      0.4414371208457226
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.2811020080007438,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T14:55:10+00:00"
+}

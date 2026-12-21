@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDeviceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDeviceDetection",
+  "dataset_revision": "zenodo:11218007",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.17674960297799874,
+  "scores": {
+    "v_measure": 0.17674960297799874,
+    "ari": 0.335847987668722,
+    "v_measure_per_seed": [
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874,
+      0.17674960297799874
+    ],
+    "ari_per_seed": [
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219,
+      0.3358479876687219
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.1055101370002376,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:11:29+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "BeijingPM10Quality_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "BeijingPM10Quality_nmv",
+  "dataset_revision": "zenodo:18485104",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.17146618504606337,
+  "scores": {
+    "r2": 0.17146618504606337,
+    "rmse": 123.0455703550738,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unseen",
+  "evaluation_time": 371.4842799359758,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T18:51:35+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "SymbolsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Symbols",
+  "dataset_revision": "zenodo:11198322",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8529257874351892,
+  "scores": {
+    "v_measure": 0.8529257874351892,
+    "ari": 0.7427912599156384,
+    "v_measure_per_seed": [
+      0.8743649844339062,
+      0.7908849943871324,
+      0.8647141920739645,
+      0.8743649844339062,
+      0.8569445973504644,
+      0.8781306119653529,
+      0.8648812179746856,
+      0.8659830746697764,
+      0.8781306119653526,
+      0.7808586050973506
+    ],
+    "ari_per_seed": [
+      0.8290333694985931,
+      0.6684702065543859,
+      0.744439487612698,
+      0.8290333694985931,
+      0.7443098173331769,
+      0.7532252306130387,
+      0.7448576084426882,
+      0.7475782575464155,
+      0.7532252306130387,
+      0.6137400214437567
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.2974782770033926,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:54:37+00:00"
+}

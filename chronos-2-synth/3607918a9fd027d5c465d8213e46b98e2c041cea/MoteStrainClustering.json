@@ -1,0 +1,48 @@
+{
+  "task_name": "MoteStrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MoteStrain",
+  "dataset_revision": "zenodo:11197817",
+  "model_name": "chronos-2-synth",
+  "model_revision": "3607918a9fd027d5c465d8213e46b98e2c041cea",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.19284335354931936,
+  "scores": {
+    "v_measure": 0.19284335354931936,
+    "ari": 0.15841444089553103,
+    "v_measure_per_seed": [
+      0.21135757667473745,
+      0.21135757667473745,
+      0.21135757667473745,
+      0.018517492237605293,
+      0.21392352773572115,
+      0.21392352773572115,
+      0.21135757667473745,
+      0.21135757667473745,
+      0.21392352773572115,
+      0.21135757667473745
+    ],
+    "ari_per_seed": [
+      0.1724604945101631,
+      0.1724604945101631,
+      0.1724604945101631,
+      0.028006550030889598,
+      0.17379163062114736,
+      0.17379163062114736,
+      0.1724604945101631,
+      0.1724604945101631,
+      0.17379163062114736,
+      0.1724604945101631
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3649436249979772,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T17:13:13+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "MixedShapesRegularTrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MixedShapesRegularTrain",
+  "dataset_revision": "zenodo:11197803",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.29399220199582643,
+  "scores": {
+    "v_measure": 0.29399220199582643,
+    "ari": 0.25915667518594954,
+    "v_measure_per_seed": [
+      0.2980046791526791,
+      0.291738667590045,
+      0.2842976121742712,
+      0.29795480236341904,
+      0.2968199623785906,
+      0.291738667590045,
+      0.2946270746778883,
+      0.2949972072886021,
+      0.2980046791526791,
+      0.291738667590045
+    ],
+    "ari_per_seed": [
+      0.2533130179670716,
+      0.26294519005741485,
+      0.2612206621543499,
+      0.2652036473938268,
+      0.25227952140946974,
+      0.26294519005741485,
+      0.26540440632650814,
+      0.25199690846895273,
+      0.2533130179670716,
+      0.26294519005741485
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.6376373799998873,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:26:20+00:00"
+}

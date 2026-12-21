@@ -1,0 +1,24 @@
+{
+  "task_name": "SymbolsClassification",
+  "task_type": "Classification",
+  "dataset_name": "Symbols",
+  "dataset_revision": "zenodo:11198322",
+  "model_name": "timesfm-2.5",
+  "model_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.9125628140703518,
+  "scores": {
+    "accuracy": 0.9125628140703518,
+    "f1_macro": 0.9118769869929472
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.1779397770005744,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T03:59:20+00:00"
+}

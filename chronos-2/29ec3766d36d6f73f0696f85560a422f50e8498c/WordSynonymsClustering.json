@@ -1,0 +1,48 @@
+{
+  "task_name": "WordSynonymsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "WordSynonyms",
+  "dataset_revision": "zenodo:11198396",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.34802656336104726,
+  "scores": {
+    "v_measure": 0.34802656336104726,
+    "ari": 0.08727657890779462,
+    "v_measure_per_seed": [
+      0.3396037862390483,
+      0.33742459754305876,
+      0.34781639819757854,
+      0.3503210437626411,
+      0.35278376980728166,
+      0.36384325285847047,
+      0.34684168196625015,
+      0.3371307545569881,
+      0.3473765417437237,
+      0.35712380693543166
+    ],
+    "ari_per_seed": [
+      0.07780441314045104,
+      0.07712555784491519,
+      0.08607071252051794,
+      0.08475697292868456,
+      0.09483240428113793,
+      0.1036304595260582,
+      0.08881307702006741,
+      0.08114808940376753,
+      0.0792236223230115,
+      0.09936048008933483
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.271627781999996,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T20:23:20+00:00"
+}

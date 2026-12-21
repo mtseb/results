@@ -1,0 +1,35 @@
+{
+  "task_name": "GECCO-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "GECCO-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "timestral-209m",
+  "model_revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.041604961921745814,
+  "scores": {
+    "vus_pr": 0.041604961921745814,
+    "auc_pr": 0.06500262438615838,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "173_GECCO_id_1_Sensor_tr_16165_1st_16265.csv": {
+        "vus_pr": 0.041604961921745814,
+        "auc_pr": 0.06500262438615838,
+        "period": 57.0,
+        "window": 114.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 33.97470649599563,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T17:09:24+00:00"
+}

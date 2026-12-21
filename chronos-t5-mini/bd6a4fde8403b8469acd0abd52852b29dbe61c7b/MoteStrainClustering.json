@@ -1,0 +1,48 @@
+{
+  "task_name": "MoteStrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MoteStrain",
+  "dataset_revision": "zenodo:11197817",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.4556809250865336,
+  "scores": {
+    "v_measure": 0.4556809250865336,
+    "ari": 0.42600253314295644,
+    "v_measure_per_seed": [
+      0.4558199812036906,
+      0.4558199812036906,
+      0.4544294200321201,
+      0.4558199812036906,
+      0.4558199812036906,
+      0.4558199812036906,
+      0.4558199812036906,
+      0.4558199812036906,
+      0.4558199812036906,
+      0.4558199812036906
+    ],
+    "ari_per_seed": [
+      0.42621151279578257,
+      0.42621151279578257,
+      0.42412171626752154,
+      0.42621151279578257,
+      0.42621151279578257,
+      0.42621151279578257,
+      0.42621151279578257,
+      0.42621151279578257,
+      0.42621151279578257,
+      0.42621151279578257
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.21182735900219996,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T02:40:40+00:00"
+}

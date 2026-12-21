@@ -1,0 +1,25 @@
+{
+  "task_name": "PhosphorusConcentrationRegression",
+  "task_type": "Regression",
+  "dataset_name": "PhosphorusConcentration",
+  "dataset_revision": "zenodo:11236716",
+  "model_name": "timesfm-3.0",
+  "model_revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.1726975278511782,
+  "scores": {
+    "r2": 0.1726975278511782,
+    "rmse": 23.60073215324811,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 31.412192892981693,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-11T04:29:50+00:00"
+}

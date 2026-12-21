@@ -1,0 +1,48 @@
+{
+  "task_name": "FaceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FaceDetection",
+  "dataset_revision": "zenodo:11206216",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 8.994340476937727e-05,
+  "scores": {
+    "v_measure": 8.994340476937727e-05,
+    "ari": -8.663075711555856e-05,
+    "v_measure_per_seed": [
+      5.20087982725759e-07,
+      5.20087982725759e-07,
+      0.00022013473516787076,
+      5.20087982725759e-07,
+      0.00023592395852567533,
+      5.20087982725759e-07,
+      0.00022013473516787076,
+      5.20087982725759e-07,
+      0.00022013473516787076,
+      5.054437508562687e-07
+    ],
+    "ari_per_seed": [
+      -0.00015429815710239653,
+      -0.00015429815710239653,
+      1.0911933583017548e-05,
+      -0.00015429815710239653,
+      3.02018678868532e-05,
+      -0.00015429815710239653,
+      1.0911933583017548e-05,
+      -0.00015429815710239653,
+      1.0911933583017548e-05,
+      -0.00015775445427950886
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 26.519791603999693,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:03:01+00:00"
+}

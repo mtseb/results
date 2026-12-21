@@ -1,0 +1,48 @@
+{
+  "task_name": "FacesUCRClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FacesUCR",
+  "dataset_revision": "zenodo:11191065",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "62662671686399caaf0c3b655dbc503b4ce1c177",
+  "is_code_modified": false,
+  "main_score": 0.3957911348768117,
+  "scores": {
+    "v_measure": 0.3957911348768117,
+    "ari": 0.22166700941862078,
+    "v_measure_per_seed": [
+      0.3922375825004044,
+      0.3955648992760964,
+      0.38145377989872137,
+      0.4006516224828662,
+      0.4026268956108606,
+      0.3791058384070741,
+      0.3891781017165595,
+      0.4145803785460164,
+      0.40250785306772735,
+      0.400004397261791
+    ],
+    "ari_per_seed": [
+      0.22550761643417166,
+      0.23002693737647897,
+      0.1904805047478887,
+      0.22040412481919483,
+      0.22503363266688164,
+      0.19652793334659727,
+      0.2231443938492191,
+      0.23871668096761858,
+      0.23192632121215734,
+      0.23490194876599987
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.8222515559999977,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T09:29:02+00:00"
+}

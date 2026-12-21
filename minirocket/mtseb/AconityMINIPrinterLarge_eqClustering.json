@@ -1,0 +1,48 @@
+{
+  "task_name": "AconityMINIPrinterLarge_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AconityMINIPrinterLarge_eq",
+  "dataset_revision": "zenodo:24305012",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.020578938789905965,
+  "scores": {
+    "v_measure": 0.020578938789905965,
+    "ari": -0.015994367997119136,
+    "v_measure_per_seed": [
+      0.020358280540918858,
+      0.020358280540918858,
+      0.020358280540918858,
+      0.020358280540918858,
+      0.021093808037542537,
+      0.020358280540918858,
+      0.021093808037542537,
+      0.021093808037542537,
+      0.020358280540918858,
+      0.020358280540918858
+    ],
+    "ari_per_seed": [
+      -0.015968115822653076,
+      -0.015968115822653076,
+      -0.015968115822653076,
+      -0.015968115822653076,
+      -0.016055623070873274,
+      -0.015968115822653076,
+      -0.016055623070873274,
+      -0.016055623070873274,
+      -0.015968115822653076,
+      -0.015968115822653076
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 9.604796552999687,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:43:52+00:00"
+}

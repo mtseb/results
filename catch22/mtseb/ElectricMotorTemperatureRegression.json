@@ -1,0 +1,25 @@
+{
+  "task_name": "ElectricMotorTemperatureRegression",
+  "task_type": "Regression",
+  "dataset_name": "ElectricMotorTemperature",
+  "dataset_revision": "zenodo:11235562",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.3996945672058003,
+  "scores": {
+    "r2": 0.3996945672058003,
+    "rmse": 14.847568379402068,
+    "alpha": 10.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 159.6485257220047,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:50:19+00:00"
+}

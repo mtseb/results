@@ -1,0 +1,48 @@
+{
+  "task_name": "FacesUCRClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FacesUCR",
+  "dataset_revision": "zenodo:11191065",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.5201280678352822,
+  "scores": {
+    "v_measure": 0.5201280678352822,
+    "ari": 0.35869572905372776,
+    "v_measure_per_seed": [
+      0.5274951697516523,
+      0.5381880792261845,
+      0.5057151223219722,
+      0.5259390855727147,
+      0.5321559623784442,
+      0.495089601233544,
+      0.49564884791541675,
+      0.5364179921993741,
+      0.5343445727178494,
+      0.5102862450356691
+    ],
+    "ari_per_seed": [
+      0.34547344036950084,
+      0.3718579982126208,
+      0.3374583906224311,
+      0.3718609387893616,
+      0.38291238388382015,
+      0.3471398849694007,
+      0.31621461481585833,
+      0.3908497198443731,
+      0.3729641619662419,
+      0.3502257570636693
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 6.804749317001551,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T14:53:11+00:00"
+}

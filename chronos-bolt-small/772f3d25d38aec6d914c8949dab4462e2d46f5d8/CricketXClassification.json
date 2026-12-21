@@ -1,0 +1,24 @@
+{
+  "task_name": "CricketXClassification",
+  "task_type": "Classification",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "chronos-bolt-small",
+  "model_revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7282051282051282,
+  "scores": {
+    "accuracy": 0.7282051282051282,
+    "f1_macro": 0.7295779561548739
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.34403667699371,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T09:25:36+00:00"
+}

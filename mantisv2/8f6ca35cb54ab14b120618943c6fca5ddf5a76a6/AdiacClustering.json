@@ -1,0 +1,48 @@
+{
+  "task_name": "AdiacClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.721943528537748,
+  "scores": {
+    "v_measure": 0.721943528537748,
+    "ari": 0.3670253617510813,
+    "v_measure_per_seed": [
+      0.7099445837971201,
+      0.7330941450932572,
+      0.7076900987116418,
+      0.7339815903808712,
+      0.7368322783180543,
+      0.7151221378947883,
+      0.7132911312618463,
+      0.7275749946319067,
+      0.7186335588257119,
+      0.7232707664622827
+    ],
+    "ari_per_seed": [
+      0.3478034551328965,
+      0.38840100260777916,
+      0.3485286913100839,
+      0.3864334434077898,
+      0.3854626647773627,
+      0.3499889375307914,
+      0.3600551019190801,
+      0.38249271968930937,
+      0.35346360010632666,
+      0.3676240010293936
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.21780387800026801,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T10:50:01+00:00"
+}

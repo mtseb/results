@@ -1,0 +1,24 @@
+{
+  "task_name": "HeartbeatClassification",
+  "task_type": "Classification",
+  "dataset_name": "Heartbeat",
+  "dataset_revision": "zenodo:11206229",
+  "model_name": "timestral-123m",
+  "model_revision": "5a147287addda85f6acd8da3fb8858fe9af7e8f7",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.7365853658536585,
+  "scores": {
+    "accuracy": 0.7365853658536585,
+    "f1_macro": 0.6719416785206258
+  },
+  "leakage": "unknown",
+  "evaluation_time": 23.329180069995346,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:06:38+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeSpectraClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhonemeSpectra",
+  "dataset_revision": "zenodo:11206261",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.14759481118703505,
+  "scores": {
+    "v_measure": 0.14759481118703505,
+    "ari": 0.022522670475491943,
+    "v_measure_per_seed": [
+      0.1466138810024502,
+      0.14739490435571884,
+      0.1482849822271159,
+      0.14994690847661138,
+      0.14603528661744042,
+      0.14772130466384392,
+      0.14773899033625695,
+      0.14902657245280754,
+      0.14593122955284837,
+      0.14725405218525692
+    ],
+    "ari_per_seed": [
+      0.022248958111184682,
+      0.02284661528426409,
+      0.022374515712895924,
+      0.023310137699894044,
+      0.02335929995303773,
+      0.021516589836784287,
+      0.022338239847478777,
+      0.023160502934197944,
+      0.021186394215460584,
+      0.022885451159721373
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 21.83350670099935,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:03:46+00:00"
+}

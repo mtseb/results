@@ -1,0 +1,48 @@
+{
+  "task_name": "LargeKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LargeKitchenAppliances",
+  "dataset_revision": "zenodo:11197689",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.13927719824324447,
+  "scores": {
+    "v_measure": 0.13927719824324447,
+    "ari": 0.12051850596234832,
+    "v_measure_per_seed": [
+      0.15357368700506963,
+      0.16348744148123937,
+      0.11530438376260423,
+      0.13844575915119997,
+      0.14112510150498975,
+      0.1339569018513437,
+      0.14932412090341432,
+      0.11530438376260423,
+      0.14112510150498975,
+      0.14112510150498978
+    ],
+    "ari_per_seed": [
+      0.12291262170927506,
+      0.11644155133862744,
+      0.1061817021459546,
+      0.12957440277554835,
+      0.12832544945406354,
+      0.12490312131788942,
+      0.11401360982804311,
+      0.1061817021459546,
+      0.12832544945406354,
+      0.12832544945406354
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3357286069949623,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:30:13+00:00"
+}

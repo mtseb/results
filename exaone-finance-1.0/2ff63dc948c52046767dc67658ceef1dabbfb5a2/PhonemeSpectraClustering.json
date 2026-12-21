@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeSpectraClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhonemeSpectra",
+  "dataset_revision": "zenodo:11206261",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2199670279092205,
+  "scores": {
+    "v_measure": 0.2199670279092205,
+    "ari": 0.04073295326486216,
+    "v_measure_per_seed": [
+      0.220834533486921,
+      0.22240467412567505,
+      0.2187921633602603,
+      0.22227299963897965,
+      0.22080658087133562,
+      0.22072926759710115,
+      0.21538520579849735,
+      0.2198058811481322,
+      0.22260610121992744,
+      0.21603287184537526
+    ],
+    "ari_per_seed": [
+      0.041105493910187224,
+      0.04054303509312616,
+      0.04090858709046287,
+      0.04139178134476977,
+      0.04349641115718882,
+      0.039178895666875775,
+      0.04064567797040612,
+      0.03931281709706207,
+      0.04265077411449568,
+      0.03809605920404718
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 96.06659546800074,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:04:22+00:00"
+}

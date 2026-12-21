@@ -1,0 +1,48 @@
+{
+  "task_name": "HandOutlinesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "HandOutlines",
+  "dataset_revision": "zenodo:11197528",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.03647919314836544,
+  "scores": {
+    "v_measure": 0.03647919314836544,
+    "ari": 0.06480030668392459,
+    "v_measure_per_seed": [
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544,
+      0.03647919314836544
+    ],
+    "ari_per_seed": [
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459,
+      0.06480030668392459
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.58050462600022,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:17:36+00:00"
+}

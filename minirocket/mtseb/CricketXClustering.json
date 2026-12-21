@@ -1,0 +1,48 @@
+{
+  "task_name": "CricketXClustering",
+  "task_type": "Clustering",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.30140201475759143,
+  "scores": {
+    "v_measure": 0.30140201475759143,
+    "ari": 0.12076674348079555,
+    "v_measure_per_seed": [
+      0.322007777781883,
+      0.27736499321518165,
+      0.3174277787428859,
+      0.293665033195453,
+      0.2791613183435887,
+      0.3526873188442388,
+      0.3094802498495365,
+      0.2797980434550072,
+      0.28222931360681325,
+      0.3001983205413261
+    ],
+    "ari_per_seed": [
+      0.12893998706466422,
+      0.1020401041410764,
+      0.13573498257543923,
+      0.12388423038150127,
+      0.10339449081884418,
+      0.15819870691863858,
+      0.12826249688032862,
+      0.10224452398805403,
+      0.10764617492685208,
+      0.11732173711255668
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.4693012429997907,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:59:23+00:00"
+}

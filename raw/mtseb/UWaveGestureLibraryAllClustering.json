@@ -1,0 +1,48 @@
+{
+  "task_name": "UWaveGestureLibraryAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.6595185022169361,
+  "scores": {
+    "v_measure": 0.6595185022169361,
+    "ari": 0.555786283095555,
+    "v_measure_per_seed": [
+      0.6242775156988497,
+      0.6653234273379294,
+      0.6622833942310549,
+      0.6431356351396136,
+      0.6842109528317772,
+      0.6709491274541496,
+      0.6951388712057316,
+      0.633327583015905,
+      0.6586188494844649,
+      0.6579196657698838
+    ],
+    "ari_per_seed": [
+      0.5256715019178864,
+      0.565152647517522,
+      0.560317901806504,
+      0.5592331054584738,
+      0.5788798965356351,
+      0.5316828771318058,
+      0.6398229323574841,
+      0.49420163759636454,
+      0.5504048836901148,
+      0.5524954469437592
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3407525699876714,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:13:34+00:00"
+}

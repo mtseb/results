@@ -1,0 +1,735 @@
+{
+  "task_name": "TSSBSegmentation",
+  "task_type": "Segmentation",
+  "dataset_name": "TSSB",
+  "dataset_revision": "tssb:e0c7a1f",
+  "model_name": "chronos-t5-small",
+  "model_revision": "a971ba21945c4f1796b17a91fe69214b5f4ad472",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6008482955209046,
+  "scores": {
+    "covering": 0.6008482955209046,
+    "f1": 0.46538624338624346,
+    "per_series": {
+      "Adiac": {
+        "covering": 0.6760978740174254,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          387,
+          1015,
+          1311
+        ]
+      },
+      "ArrowHead": {
+        "covering": 0.5972963154854424,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          1115
+        ]
+      },
+      "Beef": {
+        "covering": 0.484222286991159,
+        "f1": 0.5,
+        "window": 50.0,
+        "predicted": [
+          1314
+        ]
+      },
+      "BeetleFly": {
+        "covering": 0.8199805580502939,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          1029
+        ]
+      },
+      "BirdChicken": {
+        "covering": 1.0,
+        "f1": 1.0,
+        "window": 20.0,
+        "predicted": [
+          1280
+        ]
+      },
+      "Car": {
+        "covering": 0.7208915209730921,
+        "f1": 0.5,
+        "window": 20.0,
+        "predicted": [
+          518,
+          1166,
+          1194
+        ]
+      },
+      "CBF": {
+        "covering": 0.5073899966346963,
+        "f1": 0.3333333333333333,
+        "window": 20.0,
+        "predicted": [
+          566,
+          832
+        ]
+      },
+      "Chinatown": {
+        "covering": 1.0,
+        "f1": 1.0,
+        "window": 10.0,
+        "predicted": []
+      },
+      "ChlorineConcentration": {
+        "covering": 0.8401810036974919,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          1706
+        ]
+      },
+      "CinCECGTorso": {
+        "covering": 0.48410799062495935,
+        "f1": 0.3333333333333333,
+        "window": 10.0,
+        "predicted": [
+          5628,
+          6765
+        ]
+      },
+      "Coffee": {
+        "covering": 0.5603707571801567,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          766
+        ]
+      },
+      "Computers": {
+        "covering": 0.49053873773829354,
+        "f1": 0.5,
+        "window": 50.0,
+        "predicted": [
+          10806
+        ]
+      },
+      "CricketX": {
+        "covering": 0.49874711250988224,
+        "f1": 0.20000000000000004,
+        "window": 10.0,
+        "predicted": [
+          195,
+          1150,
+          1220,
+          2104
+        ]
+      },
+      "CricketY": {
+        "covering": 0.38241756609418215,
+        "f1": 0.20000000000000004,
+        "window": 10.0,
+        "predicted": [
+          363,
+          420,
+          2610,
+          2799
+        ]
+      },
+      "CricketZ": {
+        "covering": 0.4617917339381232,
+        "f1": 0.20000000000000004,
+        "window": 10.0,
+        "predicted": [
+          119,
+          757,
+          788,
+          1790
+        ]
+      },
+      "Crop": {
+        "covering": 0.40450079972487873,
+        "f1": 0.4444444444444444,
+        "window": 10.0,
+        "predicted": [
+          5332,
+          6297,
+          6642,
+          7754,
+          8551,
+          15704,
+          16141,
+          16853
+        ]
+      },
+      "DiatomSizeReduction": {
+        "covering": 0.3626336225619511,
+        "f1": 0.3333333333333333,
+        "window": 20.0,
+        "predicted": [
+          1168,
+          1212
+        ]
+      },
+      "DistalPhalanxOutlineAgeGroup": {
+        "covering": 0.5558942338558761,
+        "f1": 0.5,
+        "window": 50.0,
+        "predicted": [
+          1212
+        ]
+      },
+      "DistalPhalanxTW": {
+        "covering": 0.5108891485432135,
+        "f1": 0.3333333333333333,
+        "window": 10.0,
+        "predicted": [
+          2468,
+          2488
+        ]
+      },
+      "DodgerLoopDay": {
+        "covering": 1.0,
+        "f1": 1.0,
+        "window": 20.0,
+        "predicted": []
+      },
+      "ECG200": {
+        "covering": 0.7835399449035814,
+        "f1": 0.5,
+        "window": 20.0,
+        "predicted": [
+          464
+        ]
+      },
+      "ECGFiveDays": {
+        "covering": 0.8124423234107628,
+        "f1": 0.5,
+        "window": 20.0,
+        "predicted": [
+          394
+        ]
+      },
+      "EOGHorizontalSignal": {
+        "covering": 0.6012743553657499,
+        "f1": 0.25,
+        "window": 20.0,
+        "predicted": [
+          1162,
+          1942,
+          3974
+        ]
+      },
+      "EOGVerticalSignal": {
+        "covering": 0.47322588648425107,
+        "f1": 0.16666666666666666,
+        "window": 20.0,
+        "predicted": [
+          454,
+          1866,
+          3520,
+          4208,
+          7062
+        ]
+      },
+      "FaceAll": {
+        "covering": 0.3606794553748703,
+        "f1": 0.2857142857142857,
+        "window": 10.0,
+        "predicted": [
+          283,
+          842,
+          2839,
+          3233,
+          3823,
+          3886
+        ]
+      },
+      "FaceFour": {
+        "covering": 0.511496433452725,
+        "f1": 0.25,
+        "window": 50.0,
+        "predicted": [
+          3132,
+          3222,
+          3840
+        ]
+      },
+      "FacesUCR": {
+        "covering": 0.3798971197212369,
+        "f1": 0.2857142857142857,
+        "window": 20.0,
+        "predicted": [
+          2092,
+          2156,
+          2250,
+          5650,
+          6234,
+          6368
+        ]
+      },
+      "FiftyWords": {
+        "covering": 0.6160441997935162,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          2240,
+          4546,
+          4599
+        ]
+      },
+      "Fish": {
+        "covering": 0.5488883217168017,
+        "f1": 0.5714285714285714,
+        "window": 10.0,
+        "predicted": [
+          1468,
+          2970,
+          3675,
+          3939,
+          5238,
+          5817
+        ]
+      },
+      "FreezerRegularTrain": {
+        "covering": 0.46458726261120764,
+        "f1": 0.25,
+        "window": 20.0,
+        "predicted": [
+          4318,
+          9960,
+          10640
+        ]
+      },
+      "Ham": {
+        "covering": 0.4556347861636166,
+        "f1": 0.25,
+        "window": 10.0,
+        "predicted": [
+          439,
+          3267,
+          3374
+        ]
+      },
+      "Herring": {
+        "covering": 1.0,
+        "f1": 1.0,
+        "window": 10.0,
+        "predicted": []
+      },
+      "GunPoint": {
+        "covering": 0.4978892873563218,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          1856
+        ]
+      },
+      "Haptics": {
+        "covering": 0.37215207682906587,
+        "f1": 0.3333333333333333,
+        "window": 10.0,
+        "predicted": [
+          4891,
+          5093
+        ]
+      },
+      "InlineSkate": {
+        "covering": 0.6480917590479922,
+        "f1": 0.6666666666666666,
+        "window": 10.0,
+        "predicted": [
+          1053,
+          3753
+        ]
+      },
+      "InsectWingbeatSound": {
+        "covering": 0.48454279792128324,
+        "f1": 0.25,
+        "window": 10.0,
+        "predicted": [
+          72,
+          446,
+          800
+        ]
+      },
+      "ItalyPowerDemand": {
+        "covering": 0.6904384610522704,
+        "f1": 0.5,
+        "window": 20.0,
+        "predicted": [
+          1102
+        ]
+      },
+      "LargeKitchenAppliances": {
+        "covering": 0.5630096130806843,
+        "f1": 0.3333333333333333,
+        "window": 100.0,
+        "predicted": [
+          3672,
+          3984
+        ]
+      },
+      "Lightning2": {
+        "covering": 0.9515098858779881,
+        "f1": 0.5,
+        "window": 20.0,
+        "predicted": [
+          428
+        ]
+      },
+      "Lightning7": {
+        "covering": 0.4856533364133507,
+        "f1": 0.4000000000000001,
+        "window": 50.0,
+        "predicted": [
+          2586,
+          3324,
+          3396,
+          4518
+        ]
+      },
+      "Mallat": {
+        "covering": 0.513271385733117,
+        "f1": 0.25,
+        "window": 10.0,
+        "predicted": [
+          1996,
+          2124,
+          3949
+        ]
+      },
+      "Meat": {
+        "covering": 0.6600444244173274,
+        "f1": 0.6666666666666666,
+        "window": 10.0,
+        "predicted": [
+          1127,
+          1183
+        ]
+      },
+      "MedicalImages": {
+        "covering": 0.7309710341830782,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          1328
+        ]
+      },
+      "MelbournePedestrian": {
+        "covering": 0.3651407627692082,
+        "f1": 0.2857142857142857,
+        "window": 10.0,
+        "predicted": [
+          939,
+          1143,
+          3807,
+          3843,
+          4269,
+          4779
+        ]
+      },
+      "MiddlePhalanxOutlineAgeGroup": {
+        "covering": 0.5307160954246343,
+        "f1": 0.4000000000000001,
+        "window": 10.0,
+        "predicted": [
+          2625,
+          4839,
+          5399,
+          5679
+        ]
+      },
+      "MiddlePhalanxOutlineCorrect": {
+        "covering": 0.5460031012538327,
+        "f1": 0.25,
+        "window": 10.0,
+        "predicted": [
+          4308,
+          7248,
+          7268
+        ]
+      },
+      "MiddlePhalanxTW": {
+        "covering": 1.0,
+        "f1": 1.0,
+        "window": 10.0,
+        "predicted": []
+      },
+      "MoteStrain": {
+        "covering": 0.924290444654683,
+        "f1": 0.5,
+        "window": 50.0,
+        "predicted": [
+          774
+        ]
+      },
+      "NonInvasiveFetalECGThorax1": {
+        "covering": 0.6627702740252487,
+        "f1": 0.3333333333333333,
+        "window": 20.0,
+        "predicted": [
+          1930,
+          6366,
+          8306,
+          10276,
+          11354
+        ]
+      },
+      "NonInvasiveFetalECGThorax2": {
+        "covering": 0.34765090141473914,
+        "f1": 0.2857142857142857,
+        "window": 20.0,
+        "predicted": [
+          2072,
+          2540,
+          3760,
+          4040,
+          13416,
+          13884
+        ]
+      },
+      "OliveOil": {
+        "covering": 0.5645970058746093,
+        "f1": 0.6666666666666666,
+        "window": 50.0,
+        "predicted": [
+          1452,
+          6582
+        ]
+      },
+      "OSULeaf": {
+        "covering": 0.46651962099409783,
+        "f1": 0.3333333333333333,
+        "window": 10.0,
+        "predicted": [
+          490,
+          503
+        ]
+      },
+      "Plane": {
+        "covering": 0.39748612488668267,
+        "f1": 0.42857142857142855,
+        "window": 10.0,
+        "predicted": [
+          381,
+          1070,
+          1107,
+          1142,
+          1280,
+          1358
+        ]
+      },
+      "ProximalPhalanxOutlineAgeGroup": {
+        "covering": 0.48365546218487393,
+        "f1": 0.3333333333333333,
+        "window": 10.0,
+        "predicted": [
+          2380,
+          3285
+        ]
+      },
+      "ProximalPhalanxOutlineCorrect": {
+        "covering": 0.4602165699966159,
+        "f1": 0.25,
+        "window": 10.0,
+        "predicted": [
+          3676,
+          5195,
+          5575
+        ]
+      },
+      "ProximalPhalanxTW": {
+        "covering": 0.4627161167166621,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          3667,
+          3688,
+          3848
+        ]
+      },
+      "ShapesAll": {
+        "covering": 0.4522943722943723,
+        "f1": 0.20000000000000004,
+        "window": 10.0,
+        "predicted": [
+          2816,
+          3071,
+          3583,
+          3712
+        ]
+      },
+      "ShapeletSim": {
+        "covering": 1.0,
+        "f1": 1.0,
+        "window": 50.0,
+        "predicted": []
+      },
+      "SonyAIBORobotSurface1": {
+        "covering": 0.4557685352622061,
+        "f1": 0.5,
+        "window": 20.0,
+        "predicted": [
+          948
+        ]
+      },
+      "SonyAIBORobotSurface2": {
+        "covering": 0.7110646319105534,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          431
+        ]
+      },
+      "Strawberry": {
+        "covering": 0.9949768807191343,
+        "f1": 1.0,
+        "window": 10.0,
+        "predicted": [
+          808,
+          2259,
+          3056
+        ]
+      },
+      "SwedishLeaf": {
+        "covering": 0.42890330407366684,
+        "f1": 0.25,
+        "window": 10.0,
+        "predicted": [
+          1443,
+          1536,
+          1730
+        ]
+      },
+      "Symbols": {
+        "covering": 0.5889969785613061,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          706,
+          791,
+          1004
+        ]
+      },
+      "SyntheticControl": {
+        "covering": 0.7544024827416872,
+        "f1": 0.8000000000000002,
+        "window": 10.0,
+        "predicted": [
+          1500,
+          2251,
+          3002,
+          3585
+        ]
+      },
+      "ToeSegmentation1": {
+        "covering": 0.8911096406726398,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          1226
+        ]
+      },
+      "ToeSegmentation2": {
+        "covering": 0.6680450412163444,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          2138
+        ]
+      },
+      "Trace": {
+        "covering": 0.5976547285329114,
+        "f1": 0.6666666666666666,
+        "window": 50.0,
+        "predicted": [
+          1446,
+          4344
+        ]
+      },
+      "TwoLeadECG": {
+        "covering": 0.5107599464598911,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          103
+        ]
+      },
+      "UMD": {
+        "covering": 1.0,
+        "f1": 1.0,
+        "window": 10.0,
+        "predicted": []
+      },
+      "UWaveGestureLibraryAll": {
+        "covering": 0.4222078540547415,
+        "f1": 0.20000000000000004,
+        "window": 10.0,
+        "predicted": [
+          2573,
+          7069,
+          7886,
+          7901
+        ]
+      },
+      "UWaveGestureLibraryX": {
+        "covering": 0.28363594461402314,
+        "f1": 0.20000000000000004,
+        "window": 10.0,
+        "predicted": [
+          1974,
+          2446,
+          2530,
+          2672
+        ]
+      },
+      "UWaveGestureLibraryY": {
+        "covering": 0.6668934584940359,
+        "f1": 0.4000000000000001,
+        "window": 10.0,
+        "predicted": [
+          1183,
+          1655,
+          2133,
+          2623
+        ]
+      },
+      "UWaveGestureLibraryZ": {
+        "covering": 0.49015450467905175,
+        "f1": 0.20000000000000004,
+        "window": 10.0,
+        "predicted": [
+          1270,
+          1308,
+          1323,
+          1984
+        ]
+      },
+      "WordSynonyms": {
+        "covering": 0.4040001963058457,
+        "f1": 0.3333333333333333,
+        "window": 10.0,
+        "predicted": [
+          1047,
+          1248
+        ]
+      },
+      "Yoga": {
+        "covering": 0.567755773747631,
+        "f1": 0.5,
+        "window": 10.0,
+        "predicted": [
+          11523
+        ]
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 48.47654241499549,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T09:20:15+00:00"
+}

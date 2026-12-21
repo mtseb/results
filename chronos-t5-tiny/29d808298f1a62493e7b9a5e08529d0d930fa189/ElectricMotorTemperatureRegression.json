@@ -1,0 +1,25 @@
+{
+  "task_name": "ElectricMotorTemperatureRegression",
+  "task_type": "Regression",
+  "dataset_name": "ElectricMotorTemperature",
+  "dataset_revision": "zenodo:11235562",
+  "model_name": "chronos-t5-tiny",
+  "model_revision": "29d808298f1a62493e7b9a5e08529d0d930fa189",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.49548507263964525,
+  "scores": {
+    "r2": 0.49548507263964525,
+    "rmse": 13.611506892772569,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unseen",
+  "evaluation_time": 25.026295521001884,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T15:04:00+00:00"
+}

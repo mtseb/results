@@ -1,0 +1,48 @@
+{
+  "task_name": "StrawberryClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Strawberry",
+  "dataset_revision": "zenodo:11198313",
+  "model_name": "chronos-t5-base",
+  "model_revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.013748416241018569,
+  "scores": {
+    "v_measure": 0.013748416241018569,
+    "ari": 0.023788463012054523,
+    "v_measure_per_seed": [
+      0.007875612514868888,
+      0.01970328014028264,
+      0.011198348632914187,
+      0.02514846278933345,
+      0.014147945390219165,
+      0.02514846278933345,
+      0.003286433069545152,
+      0.008952059178600705,
+      0.014147945390219165,
+      0.007875612514868888
+    ],
+    "ari_per_seed": [
+      0.0038157307017988966,
+      0.037208193191535004,
+      0.01423089278170292,
+      0.06071021679958037,
+      0.022957265350076108,
+      0.06071021679958037,
+      0.007905034363652539,
+      0.003574084080743998,
+      0.022957265350076108,
+      0.0038157307017988966
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.3525610849901568,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:13:14+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "UWaveGestureLibraryAllClassification",
+  "task_type": "Classification",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.9176437744276941,
+  "scores": {
+    "accuracy": 0.9176437744276941,
+    "f1_macro": 0.9169697765188938
+  },
+  "leakage": "unknown",
+  "evaluation_time": 838.6568426489976,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T01:58:12+00:00"
+}

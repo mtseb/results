@@ -1,0 +1,24 @@
+{
+  "task_name": "ScreenTypeClassification",
+  "task_type": "Classification",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.41333333333333333,
+  "scores": {
+    "accuracy": 0.41333333333333333,
+    "f1_macro": 0.41481103052720547
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0297965190002287,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:21:01+00:00"
+}

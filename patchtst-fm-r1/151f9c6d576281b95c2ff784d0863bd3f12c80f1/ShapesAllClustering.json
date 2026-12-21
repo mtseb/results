@@ -1,0 +1,48 @@
+{
+  "task_name": "ShapesAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.7169458210303135,
+  "scores": {
+    "v_measure": 0.7169458210303135,
+    "ari": 0.32923095956266496,
+    "v_measure_per_seed": [
+      0.7162138630475342,
+      0.7215541195530765,
+      0.7281104113973554,
+      0.7136281565494007,
+      0.7003031524085556,
+      0.7234048430794111,
+      0.7156670561206939,
+      0.7096218666646272,
+      0.7189550704052675,
+      0.7219996710772115
+    ],
+    "ari_per_seed": [
+      0.32841251916373204,
+      0.33795802244339224,
+      0.35064593843387987,
+      0.31125935430010926,
+      0.2924098229735126,
+      0.3391196193515181,
+      0.33983478752031177,
+      0.3231712995938597,
+      0.3375432011145003,
+      0.33195503073183374
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.8789060240378603,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T18:26:47+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "FloodModeling1Regression",
+  "task_type": "Regression",
+  "dataset_name": "FloodModeling1",
+  "dataset_revision": "zenodo:18484910",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.46095631705015205,
+  "scores": {
+    "r2": 0.46095631705015205,
+    "rmse": 0.013838263640508613,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.2689084090015967,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T14:53:15+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "ItalyPowerDemandClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ItalyPowerDemand",
+  "dataset_revision": "zenodo:11197656",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.07756235988819492,
+  "scores": {
+    "v_measure": 0.07756235988819492,
+    "ari": 0.08324334254669116,
+    "v_measure_per_seed": [
+      0.03623426236566708,
+      0.031333810421439075,
+      0.03623426236566708,
+      0.03623426236566708,
+      0.03623426236566708,
+      0.031333810421439075,
+      0.46421659342362936,
+      0.03623426236566708,
+      0.031333810421439075,
+      0.03623426236566708
+    ],
+    "ari_per_seed": [
+      0.03162415152883592,
+      0.02820530060449751,
+      0.03162415152883592,
+      0.03162415152883592,
+      0.03162415152883592,
+      0.02820530060449751,
+      0.5580726144804035,
+      0.03162415152883592,
+      0.02820530060449751,
+      0.03162415152883592
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.13280978400143795,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-06T23:55:10+00:00"
+}

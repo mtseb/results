@@ -1,0 +1,24 @@
+{
+  "task_name": "EigenWormsClassification",
+  "task_type": "Classification",
+  "dataset_name": "EigenWorms",
+  "dataset_revision": "zenodo:11206196",
+  "model_name": "t0-alpha",
+  "model_revision": "741927847fe02367624749bb9290b2f09f128e7d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.9236641221374046,
+  "scores": {
+    "accuracy": 0.9236641221374046,
+    "f1_macro": 0.8964892072856674
+  },
+  "leakage": "unknown",
+  "evaluation_time": 13.304769987997133,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T12:00:00+00:00"
+}

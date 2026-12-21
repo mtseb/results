@@ -1,0 +1,48 @@
+{
+  "task_name": "CropClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Crop",
+  "dataset_revision": "zenodo:11186344",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.4786752195278995,
+  "scores": {
+    "v_measure": 0.4786752195278995,
+    "ari": 0.27668304861674764,
+    "v_measure_per_seed": [
+      0.4776664573585173,
+      0.4692326487294426,
+      0.4858371184804009,
+      0.48682330845683547,
+      0.47288035832964065,
+      0.4769824772892898,
+      0.48585493192794527,
+      0.48019973194548615,
+      0.48100110548315794,
+      0.470274057278278
+    ],
+    "ari_per_seed": [
+      0.2752054252938936,
+      0.27074991146935734,
+      0.2821603034240601,
+      0.2777766158817053,
+      0.273684448994824,
+      0.2776055920878685,
+      0.2863985924810122,
+      0.2734674413061164,
+      0.27919619068574086,
+      0.27058596454289774
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 970.2663532099996,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T12:17:43+00:00"
+}

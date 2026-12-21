@@ -1,0 +1,48 @@
+{
+  "task_name": "ScreenTypeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.019159855506212176,
+  "scores": {
+    "v_measure": 0.019159855506212176,
+    "ari": 0.015534695924223171,
+    "v_measure_per_seed": [
+      0.0183956968894574,
+      0.019714079768864662,
+      0.019714079768864662,
+      0.020185347559561546,
+      0.020185347559561546,
+      0.017790073544312602,
+      0.019714079768864662,
+      0.0183956968894574,
+      0.019714079768864662,
+      0.017790073544312602
+    ],
+    "ari_per_seed": [
+      0.014814763023222481,
+      0.01618697751112491,
+      0.01618697751112491,
+      0.016930925034104122,
+      0.016930925034104122,
+      0.013553836541539426,
+      0.01618697751112491,
+      0.014814763023222481,
+      0.01618697751112491,
+      0.013553836541539426
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.1643148889997974,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T00:36:22+00:00"
+}

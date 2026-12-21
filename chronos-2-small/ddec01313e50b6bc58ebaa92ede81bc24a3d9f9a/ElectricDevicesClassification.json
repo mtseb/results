@@ -1,0 +1,24 @@
+{
+  "task_name": "ElectricDevicesClassification",
+  "task_type": "Classification",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.718324471534172,
+  "scores": {
+    "accuracy": 0.718324471534172,
+    "f1_macro": 0.6392328419572978
+  },
+  "leakage": "unseen",
+  "evaluation_time": 72.82174713200948,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T06:12:34+00:00"
+}

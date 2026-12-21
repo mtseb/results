@@ -1,0 +1,25 @@
+{
+  "task_name": "HotwaterPredictorRegression",
+  "task_type": "Regression",
+  "dataset_name": "HotwaterPredictor",
+  "dataset_revision": "zenodo:11236611",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.10052920451780467,
+  "scores": {
+    "r2": 0.10052920451780467,
+    "rmse": 1251.429072295823,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.6152305119999255,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T10:17:57+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "SmallKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SmallKitchenAppliances",
+  "dataset_revision": "zenodo:11198251",
+  "model_name": "timestral-28m",
+  "model_revision": "49b26409ac87b5935539a5d8ffe7f397b720db47",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.295836961515792,
+  "scores": {
+    "v_measure": 0.295836961515792,
+    "ari": 0.1861208044272327,
+    "v_measure_per_seed": [
+      0.2650144617254861,
+      0.2658317531755929,
+      0.2658317531755929,
+      0.27811343539126865,
+      0.32813802110270324,
+      0.27463543351808295,
+      0.3372766502876108,
+      0.32813802110270324,
+      0.3372766502876108,
+      0.27811343539126865
+    ],
+    "ari_per_seed": [
+      0.12715661050698138,
+      0.12360244211512943,
+      0.12360244211512943,
+      0.13693684967590952,
+      0.2638650308835299,
+      0.1312971587301521,
+      0.27697281484302777,
+      0.2638650308835299,
+      0.27697281484302777,
+      0.13693684967590952
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.3243467080028495,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T06:01:20+00:00"
+}

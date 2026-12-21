@@ -1,0 +1,24 @@
+{
+  "task_name": "NATOPSClassification",
+  "task_type": "Classification",
+  "dataset_name": "NATOPS",
+  "dataset_revision": "zenodo:11206248",
+  "model_name": "toto-2.0-313m",
+  "model_revision": "a7bab288f5e95f8606f8306f86659357e1c001ef",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.7111111111111111,
+  "scores": {
+    "accuracy": 0.7111111111111111,
+    "f1_macro": 0.7026898971426707
+  },
+  "leakage": "unseen",
+  "evaluation_time": 15.43246292398544,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T22:11:27+00:00"
+}

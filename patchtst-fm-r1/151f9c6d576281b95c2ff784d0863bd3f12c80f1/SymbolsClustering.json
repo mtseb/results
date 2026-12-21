@@ -1,0 +1,48 @@
+{
+  "task_name": "SymbolsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Symbols",
+  "dataset_revision": "zenodo:11198322",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8197594070237073,
+  "scores": {
+    "v_measure": 0.8197594070237073,
+    "ari": 0.7235020995154517,
+    "v_measure_per_seed": [
+      0.8234299980300819,
+      0.7686008321522978,
+      0.8492375555138204,
+      0.8184879771172939,
+      0.8252297976607821,
+      0.8238138762247916,
+      0.8204385636086039,
+      0.8237449066536567,
+      0.8211632360150536,
+      0.8234473272606909
+    ],
+    "ari_per_seed": [
+      0.7507658043290731,
+      0.6534670691515299,
+      0.7363921585846085,
+      0.7398257201509407,
+      0.6851874103992042,
+      0.6786420799347269,
+      0.7445316490663476,
+      0.7479768016068832,
+      0.7487816351788622,
+      0.749450666752341
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.3480295700137503,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T18:28:17+00:00"
+}

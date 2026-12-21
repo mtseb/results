@@ -1,0 +1,25 @@
+{
+  "task_name": "PrecipitationAndalusia_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "PrecipitationAndalusia_nmv",
+  "dataset_revision": "zenodo:11236733",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5450036171749633,
+  "scores": {
+    "r2": 0.5450036171749633,
+    "rmse": 0.44747468426528303,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.429400398978032,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T13:57:25+00:00"
+}

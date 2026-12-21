@@ -1,0 +1,25 @@
+{
+  "task_name": "PPGDalia_eqRegression",
+  "task_type": "Regression",
+  "dataset_name": "PPGDalia_eq",
+  "dataset_revision": "zenodo:18485135",
+  "model_name": "timesfm-1.0",
+  "model_revision": "0581e2c56cb06feb51cfd98fc2b4005b74f7187b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.640914634207979,
+  "scores": {
+    "r2": 0.640914634207979,
+    "rmse": 13.405799597035319,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 243.64100815998972,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T14:38:44+00:00"
+}

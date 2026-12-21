@@ -1,0 +1,48 @@
+{
+  "task_name": "FacesUCRClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FacesUCR",
+  "dataset_revision": "zenodo:11191065",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.5570825888592733,
+  "scores": {
+    "v_measure": 0.5570825888592733,
+    "ari": 0.3642433494467604,
+    "v_measure_per_seed": [
+      0.5798175742671285,
+      0.5300403389485743,
+      0.548315588626579,
+      0.552325326225621,
+      0.5640263215847856,
+      0.5616867604954313,
+      0.5634180611974645,
+      0.545170858534128,
+      0.5583876522125313,
+      0.5676374065004898
+    ],
+    "ari_per_seed": [
+      0.39042825243317925,
+      0.3307446555709804,
+      0.35387641152320526,
+      0.3569971188186531,
+      0.3675521440736327,
+      0.3723650747118504,
+      0.37214758168047657,
+      0.3525120118490552,
+      0.3674802482614842,
+      0.37832999554508717
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.4300439090002328,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:03:02+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "UWaveGestureLibraryAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.524137787184856,
+  "scores": {
+    "v_measure": 0.524137787184856,
+    "ari": 0.42274313463874014,
+    "v_measure_per_seed": [
+      0.5403456527642864,
+      0.4902388822776893,
+      0.49505516200588684,
+      0.5118351061374842,
+      0.5423342659907622,
+      0.48788576695371566,
+      0.5435466061186475,
+      0.5405463493628411,
+      0.5488182454022204,
+      0.540771834835027
+    ],
+    "ari_per_seed": [
+      0.45126790657816895,
+      0.3748557518262503,
+      0.38126603635080103,
+      0.40114118588653797,
+      0.453158414058326,
+      0.37498117600636766,
+      0.45621343801869085,
+      0.4371055629755786,
+      0.44512183755498486,
+      0.4523200371316949
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.525203890996636,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:30:59+00:00"
+}

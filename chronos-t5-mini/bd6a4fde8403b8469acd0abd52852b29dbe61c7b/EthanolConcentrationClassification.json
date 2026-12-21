@@ -1,0 +1,24 @@
+{
+  "task_name": "EthanolConcentrationClassification",
+  "task_type": "Classification",
+  "dataset_name": "EthanolConcentration",
+  "dataset_revision": "zenodo:11206212",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3840304182509506,
+  "scores": {
+    "accuracy": 0.3840304182509506,
+    "f1_macro": 0.38332048580776673
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.384212324002874,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T02:13:27+00:00"
+}

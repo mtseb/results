@@ -1,0 +1,48 @@
+{
+  "task_name": "HapticsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Haptics",
+  "dataset_revision": "zenodo:11197538",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.07632254781367842,
+  "scores": {
+    "v_measure": 0.07632254781367842,
+    "ari": 0.05043417978633956,
+    "v_measure_per_seed": [
+      0.09619995956949566,
+      0.0987529255438162,
+      0.06629633773493655,
+      0.06844773012606052,
+      0.08594753132133064,
+      0.0482368769142196,
+      0.07239158830872996,
+      0.07396319088572002,
+      0.06876881742793406,
+      0.08422052030454097
+    ],
+    "ari_per_seed": [
+      0.07152237647185966,
+      0.07281085369848711,
+      0.04352742236325756,
+      0.04485333717293001,
+      0.06099689072109804,
+      0.01678294768675851,
+      0.049944812642276154,
+      0.04144305840547987,
+      0.045136491179054695,
+      0.057323607522193974
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.5627801549853757,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T13:18:15+00:00"
+}

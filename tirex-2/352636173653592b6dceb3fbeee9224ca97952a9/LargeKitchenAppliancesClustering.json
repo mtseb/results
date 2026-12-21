@@ -1,0 +1,48 @@
+{
+  "task_name": "LargeKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LargeKitchenAppliances",
+  "dataset_revision": "zenodo:11197689",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.07109229016996108,
+  "scores": {
+    "v_measure": 0.07109229016996108,
+    "ari": 0.06205312207533954,
+    "v_measure_per_seed": [
+      0.06722434998037691,
+      0.07342607916060069,
+      0.07258011378643674,
+      0.07271580859378998,
+      0.06560423827673868,
+      0.068082631288069,
+      0.07217914471958115,
+      0.07271580859378998,
+      0.07206242146390537,
+      0.07433230583632225
+    ],
+    "ari_per_seed": [
+      0.061686763212379994,
+      0.06459568360420526,
+      0.05964033689961302,
+      0.06352642989316036,
+      0.05681347443820903,
+      0.06264396012860708,
+      0.064675528224004,
+      0.06352642989316036,
+      0.06254034750185593,
+      0.06088226695820047
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.5160730570205487,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T22:27:39+00:00"
+}

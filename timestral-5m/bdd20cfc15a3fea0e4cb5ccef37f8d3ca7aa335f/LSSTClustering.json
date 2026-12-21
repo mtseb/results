@@ -1,0 +1,48 @@
+{
+  "task_name": "LSSTClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LSST",
+  "dataset_revision": "zenodo:11206243",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.09586202659310503,
+  "scores": {
+    "v_measure": 0.09586202659310503,
+    "ari": 0.02341822670672823,
+    "v_measure_per_seed": [
+      0.09430030021679046,
+      0.10299156111755416,
+      0.0918782385657659,
+      0.09505831794667341,
+      0.07893266836960781,
+      0.10314632192297969,
+      0.1058438350946209,
+      0.09507688681832159,
+      0.08808138891428753,
+      0.10331074696444902
+    ],
+    "ari_per_seed": [
+      0.027838567000409632,
+      0.024302487383171603,
+      0.02421788437635033,
+      0.020571556682663958,
+      0.021091918211668885,
+      0.025684368744709224,
+      0.023672298817881975,
+      0.023599303677612714,
+      0.01975801536215921,
+      0.023445866810654734
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 26.118191917999866,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:03:31+00:00"
+}

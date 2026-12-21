@@ -1,0 +1,24 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClassification",
+  "task_type": "Classification",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.7004662004662005,
+  "scores": {
+    "accuracy": 0.7004662004662005,
+    "f1_macro": 0.6278524209186817
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.6436174860000392,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:03:22+00:00"
+}

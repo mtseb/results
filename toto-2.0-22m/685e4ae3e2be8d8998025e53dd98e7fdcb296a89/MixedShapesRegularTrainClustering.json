@@ -1,0 +1,48 @@
+{
+  "task_name": "MixedShapesRegularTrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MixedShapesRegularTrain",
+  "dataset_revision": "zenodo:11197803",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.24407885503415727,
+  "scores": {
+    "v_measure": 0.24407885503415727,
+    "ari": 0.18316914297469372,
+    "v_measure_per_seed": [
+      0.2323813932581772,
+      0.25960023046133607,
+      0.25345188441998406,
+      0.2548098382104078,
+      0.26468823279959086,
+      0.25818330814258006,
+      0.21293111151249314,
+      0.24952404745049064,
+      0.24310720260090735,
+      0.21211130148560545
+    ],
+    "ari_per_seed": [
+      0.16071828644605546,
+      0.19440498291665775,
+      0.2077884728715145,
+      0.18550150906143684,
+      0.19757671299752033,
+      0.19384084252276718,
+      0.16187925524901567,
+      0.1814734114555367,
+      0.18752952318695948,
+      0.1609784330394734
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.0193757810047828,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T04:35:49+00:00"
+}

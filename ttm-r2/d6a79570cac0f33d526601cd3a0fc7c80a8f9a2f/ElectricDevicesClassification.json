@@ -1,0 +1,24 @@
+{
+  "task_name": "ElectricDevicesClassification",
+  "task_type": "Classification",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "ttm-r2",
+  "model_revision": "d6a79570cac0f33d526601cd3a0fc7c80a8f9a2f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.5789132408247958,
+  "scores": {
+    "accuracy": 0.5789132408247958,
+    "f1_macro": 0.5091781348253407
+  },
+  "leakage": "unseen",
+  "evaluation_time": 17.923467332002474,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T00:43:07+00:00"
+}

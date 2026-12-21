@@ -1,0 +1,24 @@
+{
+  "task_name": "ShapesAllClassification",
+  "task_type": "Classification",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.8416666666666667,
+  "scores": {
+    "accuracy": 0.8416666666666667,
+    "f1_macro": 0.8387357495644948
+  },
+  "leakage": "unknown",
+  "evaluation_time": 49.104279368009884,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T00:39:21+00:00"
+}

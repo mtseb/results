@@ -1,0 +1,24 @@
+{
+  "task_name": "StarLightCurvesClassification",
+  "task_type": "Classification",
+  "dataset_name": "StarLightCurves",
+  "dataset_revision": "zenodo:11198308",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.9449975716367168,
+  "scores": {
+    "accuracy": 0.9449975716367168,
+    "f1_macro": 0.9250715627649346
+  },
+  "leakage": "unseen",
+  "evaluation_time": 10.024431484999695,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T10:43:14+00:00"
+}

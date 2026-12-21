@@ -1,0 +1,48 @@
+{
+  "task_name": "AllGestureWiimoteX_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AllGestureWiimoteX_eq",
+  "dataset_revision": "zenodo:11185036",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.1934454032062943,
+  "scores": {
+    "v_measure": 0.1934454032062943,
+    "ari": 0.07867791716313702,
+    "v_measure_per_seed": [
+      0.21193670591747754,
+      0.17258654981739513,
+      0.1949357262346643,
+      0.21287722301154832,
+      0.2173548402784867,
+      0.17688314010251005,
+      0.19591391231032573,
+      0.1818387026036256,
+      0.20441661910467104,
+      0.16571061268223872
+    ],
+    "ari_per_seed": [
+      0.09006935516015817,
+      0.07099701944415208,
+      0.08481249167111332,
+      0.08707563010069808,
+      0.09141052708331093,
+      0.06642137744933112,
+      0.08103259751270711,
+      0.07025525640138483,
+      0.08170711916256462,
+      0.06299779764595004
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.632696799002588,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T12:15:44+00:00"
+}

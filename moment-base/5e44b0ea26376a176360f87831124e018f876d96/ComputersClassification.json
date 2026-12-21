@@ -1,0 +1,24 @@
+{
+  "task_name": "ComputersClassification",
+  "task_type": "Classification",
+  "dataset_name": "Computers",
+  "dataset_revision": "zenodo:11186293",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.712,
+  "scores": {
+    "accuracy": 0.712,
+    "f1_macro": 0.7119262531207988
+  },
+  "leakage": "seen",
+  "evaluation_time": 1.4872116629849188,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T19:02:56+00:00"
+}

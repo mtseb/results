@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDevicesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f34e0888308df4c431dd58912c28e726a59a9f3c",
+  "is_code_modified": false,
+  "main_score": 0.24446278508917949,
+  "scores": {
+    "v_measure": 0.24446278508917949,
+    "ari": 0.2431346752087487,
+    "v_measure_per_seed": [
+      0.24724354752346295,
+      0.23878282550083538,
+      0.23898995013643248,
+      0.2471776900543098,
+      0.2436893693874849,
+      0.24717769005430987,
+      0.24717769005430995,
+      0.2436616573464355,
+      0.24354974077990443,
+      0.2471776900543098
+    ],
+    "ari_per_seed": [
+      0.2502134442946149,
+      0.22242933573372756,
+      0.22247207951626605,
+      0.25013139183278305,
+      0.24528666790676934,
+      0.25013139183278305,
+      0.25013139183278305,
+      0.24525318532673288,
+      0.24516647197824395,
+      0.25013139183278305
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0328784490120597,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T00:47:39+00:00"
+}

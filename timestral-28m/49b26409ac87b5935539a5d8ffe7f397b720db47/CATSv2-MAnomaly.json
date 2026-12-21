@@ -1,0 +1,59 @@
+{
+  "task_name": "CATSv2-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "CATSv2-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "timestral-28m",
+  "model_revision": "49b26409ac87b5935539a5d8ffe7f397b720db47",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.06636720910550033,
+  "scores": {
+    "vus_pr": 0.06636720910550033,
+    "auc_pr": 0.07850829022700098,
+    "n_series": 5,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "138_CATSv2_id_1_Sensor_tr_16568_1st_16668.csv": {
+        "vus_pr": 0.1108294767633147,
+        "auc_pr": 0.17138328616445112,
+        "period": 97.0,
+        "window": 194.0
+      },
+      "139_CATSv2_id_2_Sensor_tr_5592_1st_5692.csv": {
+        "vus_pr": 0.042668297672818746,
+        "auc_pr": 0.03912907152594867,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "141_CATSv2_id_4_Sensor_tr_41727_1st_41827.csv": {
+        "vus_pr": 0.06466183808879246,
+        "auc_pr": 0.07598369018225448,
+        "period": 73.0,
+        "window": 146.0
+      },
+      "142_CATSv2_id_5_Sensor_tr_30704_1st_30804.csv": {
+        "vus_pr": 0.05420321951126359,
+        "auc_pr": 0.05207820696969361,
+        "period": 296.0,
+        "window": 512.0
+      },
+      "143_CATSv2_id_6_Sensor_tr_50000_1st_60232.csv": {
+        "vus_pr": 0.059473213491312106,
+        "auc_pr": 0.053967196292656984,
+        "period": 189.0,
+        "window": 378.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 59.38471924299665,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T05:22:50+00:00"
+}

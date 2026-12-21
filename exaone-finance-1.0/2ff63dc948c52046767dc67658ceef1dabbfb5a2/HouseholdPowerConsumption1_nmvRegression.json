@@ -1,0 +1,25 @@
+{
+  "task_name": "HouseholdPowerConsumption1_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "HouseholdPowerConsumption1_nmv",
+  "dataset_revision": "zenodo:18484579",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.7869506158848931,
+  "scores": {
+    "r2": 0.7869506158848931,
+    "rmse": 238.35606711768415,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 11.388320547004696,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:25:48+00:00"
+}

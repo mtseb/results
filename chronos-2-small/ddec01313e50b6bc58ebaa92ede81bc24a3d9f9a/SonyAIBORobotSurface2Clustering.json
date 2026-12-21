@@ -1,0 +1,48 @@
+{
+  "task_name": "SonyAIBORobotSurface2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SonyAIBORobotSurface2",
+  "dataset_revision": "zenodo:11198290",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.07452294373044172,
+  "scores": {
+    "v_measure": 0.07452294373044172,
+    "ari": 0.12506245310130817,
+    "v_measure_per_seed": [
+      0.07200728162741597,
+      0.07269906383762591,
+      0.07632505268589138,
+      0.07632505268589138,
+      0.07632505268589138,
+      0.07200728162741597,
+      0.07440519982279793,
+      0.07440519982279793,
+      0.07440519982279793,
+      0.07632505268589138
+    ],
+    "ari_per_seed": [
+      0.12155766697384612,
+      0.12288569741515107,
+      0.12763476825818112,
+      0.12763476825818112,
+      0.12763476825818112,
+      0.12155766697384612,
+      0.12469480887250463,
+      0.12469480887250463,
+      0.12469480887250463,
+      0.12763476825818112
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.487440101991524,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T07:14:37+00:00"
+}

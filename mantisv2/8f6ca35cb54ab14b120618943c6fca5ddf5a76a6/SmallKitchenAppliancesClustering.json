@@ -1,0 +1,48 @@
+{
+  "task_name": "SmallKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SmallKitchenAppliances",
+  "dataset_revision": "zenodo:11198251",
+  "model_name": "mantisv2",
+  "model_revision": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.29793997206203265,
+  "scores": {
+    "v_measure": 0.29793997206203265,
+    "ari": 0.29170210945873876,
+    "v_measure_per_seed": [
+      0.4034588581760666,
+      0.2715602505335242,
+      0.2715602505335242,
+      0.2715602505335242,
+      0.2715602505335242,
+      0.2715602505335242,
+      0.4034588581760666,
+      0.2715602505335242,
+      0.27156025053352423,
+      0.2715602505335242
+    ],
+    "ari_per_seed": [
+      0.3702299536224533,
+      0.27207014841781013,
+      0.27207014841781013,
+      0.27207014841781013,
+      0.27207014841781013,
+      0.27207014841781013,
+      0.3702299536224533,
+      0.27207014841781013,
+      0.27207014841781013,
+      0.27207014841781013
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.19416754600024433,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:39:55+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "ElectricDevicesClassification",
+  "task_type": "Classification",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6691739074050058,
+  "scores": {
+    "accuracy": 0.6691739074050058,
+    "f1_macro": 0.600351192122733
+  },
+  "leakage": "unknown",
+  "evaluation_time": 47.19890749899787,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:55:11+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "ElectricMotorTemperatureRegression",
+  "task_type": "Regression",
+  "dataset_name": "ElectricMotorTemperature",
+  "dataset_revision": "zenodo:11235562",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5672657876378663,
+  "scores": {
+    "r2": 0.5672657876378663,
+    "rmse": 12.6060728719133,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 695.3072793459869,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-11T06:48:48+00:00"
+}

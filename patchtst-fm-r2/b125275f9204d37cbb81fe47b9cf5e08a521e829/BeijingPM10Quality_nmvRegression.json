@@ -1,0 +1,25 @@
+{
+  "task_name": "BeijingPM10Quality_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "BeijingPM10Quality_nmv",
+  "dataset_revision": "zenodo:18485104",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.15891589404024764,
+  "scores": {
+    "r2": 0.15891589404024764,
+    "rmse": 123.97398970108614,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 757.6604922499973,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-11T05:35:59+00:00"
+}

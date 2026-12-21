@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDeviceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDeviceDetection",
+  "dataset_revision": "zenodo:11218007",
+  "model_name": "timeh2o-v1",
+  "model_revision": "1310be782553943a4c520d2810a98ce8f56b2709",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.19660608855734302,
+  "scores": {
+    "v_measure": 0.19660608855734302,
+    "ari": 0.3853835709489879,
+    "v_measure_per_seed": [
+      0.19696135450274255,
+      0.19696135450274255,
+      0.19696135450274255,
+      0.19696135450274255,
+      0.19696135450274255,
+      0.195185024775745,
+      0.19696135450274255,
+      0.19696135450274255,
+      0.195185024775745,
+      0.19696135450274255
+    ],
+    "ari_per_seed": [
+      0.38578930359325764,
+      0.38578930359325764,
+      0.38578930359325764,
+      0.38578930359325764,
+      0.38578930359325764,
+      0.38376064037190916,
+      0.38578930359325764,
+      0.38578930359325764,
+      0.38376064037190916,
+      0.38578930359325764
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 5.239828577992739,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T13:38:18+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "SemgHandGenderCh2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SemgHandGenderCh2",
+  "dataset_revision": "zenodo:11198193",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.035846093165468156,
+  "scores": {
+    "v_measure": 0.035846093165468156,
+    "ari": 0.08050228729431162,
+    "v_measure_per_seed": [
+      0.051137842328470864,
+      0.027467143781879855,
+      0.027467143781879855,
+      0.027467143781879855,
+      0.027467143781879855,
+      0.027467143781879855,
+      0.051137842328470864,
+      0.051137842328470864,
+      0.04024454197798984,
+      0.027467143781879855
+    ],
+    "ari_per_seed": [
+      0.09894303448383013,
+      0.0702281411379306,
+      0.0702281411379306,
+      0.0702281411379306,
+      0.0702281411379306,
+      0.0702281411379306,
+      0.09894303448383013,
+      0.09894303448383013,
+      0.0868249226640422,
+      0.0702281411379306
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.935535494994838,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:53:23+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDevicesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.421471499539315,
+  "scores": {
+    "v_measure": 0.421471499539315,
+    "ari": 0.2989008103835376,
+    "v_measure_per_seed": [
+      0.42941610378139206,
+      0.41892568413167625,
+      0.4338581204377515,
+      0.4024400570778372,
+      0.4300932366407917,
+      0.4541197998213149,
+      0.43380771209228347,
+      0.39599569821112746,
+      0.4123660380245982,
+      0.40369254517437747
+    ],
+    "ari_per_seed": [
+      0.29581216434718977,
+      0.30960046025572363,
+      0.2803505354546909,
+      0.28075746426934917,
+      0.29826971337162567,
+      0.3436821140131909,
+      0.28046863377644593,
+      0.31487109598940743,
+      0.2996709998684848,
+      0.2855249224892677
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 4.957596188000025,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:32:57+00:00"
+}

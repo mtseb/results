@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeSpectraClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhonemeSpectra",
+  "dataset_revision": "zenodo:11206261",
+  "model_name": "chronos-bolt-base",
+  "model_revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.24742589398658477,
+  "scores": {
+    "v_measure": 0.24742589398658477,
+    "ari": 0.051103108361697444,
+    "v_measure_per_seed": [
+      0.2440373910837943,
+      0.25066424876952215,
+      0.25106673844098637,
+      0.24238787779556722,
+      0.24874939159022924,
+      0.2483451865255933,
+      0.249455076306452,
+      0.24624003795046054,
+      0.24388139542318352,
+      0.24943159598005904
+    ],
+    "ari_per_seed": [
+      0.049772803994845946,
+      0.05151949015905617,
+      0.05167718760285307,
+      0.05073680078896906,
+      0.05258249053211109,
+      0.04927977843492388,
+      0.05335304660576731,
+      0.049144883909107526,
+      0.04880919212100868,
+      0.05415540946833179
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 41.56111585898907,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T15:53:47+00:00"
+}

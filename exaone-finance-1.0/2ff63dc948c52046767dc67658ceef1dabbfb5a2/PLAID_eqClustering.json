@@ -1,0 +1,48 @@
+{
+  "task_name": "PLAID_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PLAID_eq",
+  "dataset_revision": "zenodo:11197936",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.43115917371219564,
+  "scores": {
+    "v_measure": 0.43115917371219564,
+    "ari": 0.29194163508713206,
+    "v_measure_per_seed": [
+      0.3974665819483802,
+      0.4417785818715963,
+      0.4283664588296832,
+      0.4461145681121067,
+      0.42327857849436407,
+      0.41895033742084686,
+      0.4489907156462308,
+      0.42444106147860794,
+      0.4320301294003932,
+      0.450174723919747
+    ],
+    "ari_per_seed": [
+      0.2341143805825375,
+      0.3240221769005576,
+      0.28049636003124967,
+      0.3016123666863356,
+      0.28648712272777743,
+      0.286815584102656,
+      0.3342659279532402,
+      0.2553606927275701,
+      0.2862868053051963,
+      0.3299549338542001
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.729586687986739,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T11:50:53+00:00"
+}

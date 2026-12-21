@@ -1,0 +1,48 @@
+{
+  "task_name": "HandwritingClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "tspulse-r1",
+  "model_revision": "2e64fcdc2a06d3565dfadaf0065c0ab5055f80f2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ef3ab532182eedd9be4507b591a73e232a0f0c35",
+  "is_code_modified": false,
+  "main_score": 0.29125726327958823,
+  "scores": {
+    "v_measure": 0.29125726327958823,
+    "ari": 0.05996683392010656,
+    "v_measure_per_seed": [
+      0.27781046453837366,
+      0.29175873550234593,
+      0.3002285602302638,
+      0.2893972976386648,
+      0.29197473757640086,
+      0.28630694708778875,
+      0.29158624307436065,
+      0.2947105958247497,
+      0.3052774275592794,
+      0.28352162376365486
+    ],
+    "ari_per_seed": [
+      0.052741881396781536,
+      0.06002580459982847,
+      0.06557215925105696,
+      0.05900900654869322,
+      0.060969549758343455,
+      0.055773928508761846,
+      0.06028230457396411,
+      0.05925391967330943,
+      0.06646574483943639,
+      0.05957404005089022
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.374847798000019,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T09:57:41+00:00"
+}

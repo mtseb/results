@@ -1,0 +1,48 @@
+{
+  "task_name": "NonInvasiveFetalECGThorax1Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "NonInvasiveFetalECGThorax1",
+  "dataset_revision": "zenodo:11197821",
+  "model_name": "chronos-bolt-small",
+  "model_revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7419168481204432,
+  "scores": {
+    "v_measure": 0.7419168481204432,
+    "ari": 0.4543847681348915,
+    "v_measure_per_seed": [
+      0.7480533919152352,
+      0.7274573188883723,
+      0.7442717203208494,
+      0.7241890753919361,
+      0.7475449460610875,
+      0.736683663029025,
+      0.7379409907550751,
+      0.7415808035844954,
+      0.7617735307912795,
+      0.7496730404670763
+    ],
+    "ari_per_seed": [
+      0.4730048454997536,
+      0.43286216195520005,
+      0.46169998518069655,
+      0.40689704514171726,
+      0.467057341742944,
+      0.45175898541747805,
+      0.4465177734726834,
+      0.4617142062948055,
+      0.4830245257904997,
+      0.4593108108531359
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.338122752000345,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T09:44:49+00:00"
+}

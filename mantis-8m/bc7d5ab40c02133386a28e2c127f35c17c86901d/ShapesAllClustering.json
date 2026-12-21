@@ -1,0 +1,48 @@
+{
+  "task_name": "ShapesAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7844369309501061,
+  "scores": {
+    "v_measure": 0.7844369309501061,
+    "ari": 0.4575247153010733,
+    "v_measure_per_seed": [
+      0.7781364558442165,
+      0.7778650455588794,
+      0.7911955187807751,
+      0.7902147298240708,
+      0.7784380483760721,
+      0.7834063750893772,
+      0.7884071800285428,
+      0.7806486420076876,
+      0.7845147775624678,
+      0.7915425364289725
+    ],
+    "ari_per_seed": [
+      0.44872683987753287,
+      0.4493148545640455,
+      0.4740488632229001,
+      0.4573043813297803,
+      0.43989437864286257,
+      0.4543080378791074,
+      0.46537429758697835,
+      0.4442758223063766,
+      0.46385935942060574,
+      0.4781403181805441
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.4309553450002568,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T14:55:08+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "PowerConsClassification",
+  "task_type": "Classification",
+  "dataset_name": "PowerCons",
+  "dataset_revision": "zenodo:11197948",
+  "model_name": "toto-2.0-313m",
+  "model_revision": "a7bab288f5e95f8606f8306f86659357e1c001ef",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8833333333333333,
+  "scores": {
+    "accuracy": 0.8833333333333333,
+    "f1_macro": 0.8828960004956783
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.8656512059969828,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T23:37:15+00:00"
+}

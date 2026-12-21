@@ -1,0 +1,48 @@
+{
+  "task_name": "AconityMINIPrinterLarge_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AconityMINIPrinterLarge_eq",
+  "dataset_revision": "zenodo:24305012",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.03291122657130449,
+  "scores": {
+    "v_measure": 0.03291122657130449,
+    "ari": -0.026031404752019344,
+    "v_measure_per_seed": [
+      0.038175764108615055,
+      0.038175764108615055,
+      0.038175764108615055,
+      0.038175764108615055,
+      0.01161871352506426,
+      0.038175764108615055,
+      0.038175764108615055,
+      0.03864448990261097,
+      0.038175764108615055,
+      0.01161871352506426
+    ],
+    "ari_per_seed": [
+      -0.033044548072733645,
+      -0.033044548072733645,
+      -0.033044548072733645,
+      -0.033044548072733645,
+      0.002291879950160474,
+      -0.033044548072733645,
+      -0.033044548072733645,
+      -0.033585970911378854,
+      -0.033044548072733645,
+      0.002291879950160474
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 14.190705966990208,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:25:31+00:00"
+}

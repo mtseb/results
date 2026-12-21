@@ -1,0 +1,48 @@
+{
+  "task_name": "HapticsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Haptics",
+  "dataset_revision": "zenodo:11197538",
+  "model_name": "timestral-123m",
+  "model_revision": "5a147287addda85f6acd8da3fb8858fe9af7e8f7",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.09319100864254408,
+  "scores": {
+    "v_measure": 0.09319100864254408,
+    "ari": 0.0626717366017759,
+    "v_measure_per_seed": [
+      0.07496822839238537,
+      0.0972315726321282,
+      0.11943322792813621,
+      0.11838853181012583,
+      0.09220369506083262,
+      0.08378831367247425,
+      0.08091967993389068,
+      0.09643015277268109,
+      0.07136833515440585,
+      0.09717834906838059
+    ],
+    "ari_per_seed": [
+      0.03875208507442408,
+      0.05711523625589224,
+      0.09583360696675819,
+      0.09943836443397315,
+      0.06928008010074153,
+      0.05004925196715102,
+      0.04649677694553176,
+      0.05327439340850032,
+      0.054109414016146384,
+      0.06236815684864033
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.1959088440053165,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T21:06:14+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "CricketXClustering",
+  "task_type": "Clustering",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "timestral-209m",
+  "model_revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.25118617683157973,
+  "scores": {
+    "v_measure": 0.25118617683157973,
+    "ari": 0.09615167647308023,
+    "v_measure_per_seed": [
+      0.2510634648524482,
+      0.27012017110620024,
+      0.24006658735460296,
+      0.22857300087266774,
+      0.23169107571132722,
+      0.25969274645806295,
+      0.2697394236297886,
+      0.2501044682569312,
+      0.25354860462610235,
+      0.25726222544766564
+    ],
+    "ari_per_seed": [
+      0.10199496411968689,
+      0.10746669537956156,
+      0.07965716427041021,
+      0.08183906877624525,
+      0.09033168027179353,
+      0.09835808939419993,
+      0.10873505714403188,
+      0.09462488894707398,
+      0.09521065820971639,
+      0.10329849821808268
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.6538965310028289,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T16:15:03+00:00"
+}

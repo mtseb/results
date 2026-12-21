@@ -1,0 +1,48 @@
+{
+  "task_name": "UWaveGestureLibraryAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.20366817601048887,
+  "scores": {
+    "v_measure": 0.20366817601048887,
+    "ari": 0.13634913703220214,
+    "v_measure_per_seed": [
+      0.22914996913102784,
+      0.1784192341559344,
+      0.18176461234690466,
+      0.22925653041109392,
+      0.20605564642118543,
+      0.2156729665662354,
+      0.216117756533188,
+      0.18672178822690189,
+      0.19918372633387954,
+      0.19433952997853773
+    ],
+    "ari_per_seed": [
+      0.15694145654808112,
+      0.11135746221568898,
+      0.11452957852182206,
+      0.1591509770622171,
+      0.13967707468866433,
+      0.15303234374860228,
+      0.1489689940342201,
+      0.11875421273777323,
+      0.13043337623326776,
+      0.13064589453168454
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 21.761974384000496,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:29:34+00:00"
+}

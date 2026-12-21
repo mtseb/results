@@ -1,0 +1,24 @@
+{
+  "task_name": "HandOutlinesClassification",
+  "task_type": "Classification",
+  "dataset_name": "HandOutlines",
+  "dataset_revision": "zenodo:11197528",
+  "model_name": "timesfm-2.5",
+  "model_revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8378378378378378,
+  "scores": {
+    "accuracy": 0.8378378378378378,
+    "f1_macro": 0.814188623656634
+  },
+  "leakage": "unknown",
+  "evaluation_time": 11.517208836012287,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T02:39:16+00:00"
+}

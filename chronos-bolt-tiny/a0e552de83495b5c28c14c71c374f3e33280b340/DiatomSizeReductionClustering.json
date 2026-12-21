@@ -1,0 +1,48 @@
+{
+  "task_name": "DiatomSizeReductionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "DiatomSizeReduction",
+  "dataset_revision": "zenodo:11186365",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.9150543628997332,
+  "scores": {
+    "v_measure": 0.9150543628997332,
+    "ari": 0.8858514123816359,
+    "v_measure_per_seed": [
+      0.8947211401802511,
+      0.8947211401802511,
+      0.9875835157765452,
+      0.8947211401802511,
+      0.9875835157765452,
+      0.9875835157765455,
+      0.8947211401802511,
+      0.8279978720825938,
+      0.8861895086838459,
+      0.8947211401802513
+    ],
+    "ari_per_seed": [
+      0.8562958904436617,
+      0.8562958904436617,
+      0.9932364962394025,
+      0.8562958904436617,
+      0.9932364962394025,
+      0.9932364962394025,
+      0.8562958904436617,
+      0.7513396737951578,
+      0.8459855090846862,
+      0.8562958904436617
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.11006807300145738,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-06T23:44:59+00:00"
+}

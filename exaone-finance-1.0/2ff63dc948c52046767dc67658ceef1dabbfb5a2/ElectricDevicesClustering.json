@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDevicesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.400627541712545,
+  "scores": {
+    "v_measure": 0.400627541712545,
+    "ari": 0.243576118058391,
+    "v_measure_per_seed": [
+      0.39472929863650363,
+      0.39345316751974196,
+      0.3851318566135141,
+      0.4280618327335799,
+      0.4112941051432074,
+      0.39495251306992746,
+      0.3989233818621449,
+      0.3923244407834029,
+      0.3950845187703735,
+      0.41232030199305475
+    ],
+    "ari_per_seed": [
+      0.22656586937845866,
+      0.2146177474813232,
+      0.21037576826087495,
+      0.3013789890752403,
+      0.27773962678602604,
+      0.22664937771169685,
+      0.263428958220944,
+      0.2145388155505417,
+      0.22657491626582893,
+      0.2738911118529758
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.4017101649951655,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:51:25+00:00"
+}

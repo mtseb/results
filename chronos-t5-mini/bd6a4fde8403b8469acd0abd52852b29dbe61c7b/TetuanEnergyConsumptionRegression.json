@@ -1,0 +1,25 @@
+{
+  "task_name": "TetuanEnergyConsumptionRegression",
+  "task_type": "Regression",
+  "dataset_name": "TetuanEnergyConsumption",
+  "dataset_revision": "zenodo:18734328",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.2692098910829934,
+  "scores": {
+    "r2": 0.2692098910829934,
+    "rmse": 1878.8732873387803,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0390936940020765,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:06:38+00:00"
+}

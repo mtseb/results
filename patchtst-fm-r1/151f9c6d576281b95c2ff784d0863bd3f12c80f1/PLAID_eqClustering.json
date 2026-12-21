@@ -1,0 +1,48 @@
+{
+  "task_name": "PLAID_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PLAID_eq",
+  "dataset_revision": "zenodo:11197936",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.4587372157049939,
+  "scores": {
+    "v_measure": 0.4587372157049939,
+    "ari": 0.28628765261744493,
+    "v_measure_per_seed": [
+      0.48259797125661114,
+      0.4621963275733437,
+      0.46098730397796106,
+      0.456134663393265,
+      0.46377787263927805,
+      0.4645569700990773,
+      0.4591276312808697,
+      0.44728654124047906,
+      0.4446634753545832,
+      0.4460434002344698
+    ],
+    "ari_per_seed": [
+      0.31643062393078963,
+      0.2928351920455954,
+      0.26438716258277,
+      0.28326953153842865,
+      0.28720133398847486,
+      0.30098526637705203,
+      0.3015977693419509,
+      0.27016256795738336,
+      0.2846616286123969,
+      0.2613454497996071
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 4.853597233013716,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T17:36:29+00:00"
+}

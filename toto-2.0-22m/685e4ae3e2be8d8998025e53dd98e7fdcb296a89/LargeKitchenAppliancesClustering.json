@@ -1,0 +1,48 @@
+{
+  "task_name": "LargeKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LargeKitchenAppliances",
+  "dataset_revision": "zenodo:11197689",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.0016016646401204205,
+  "scores": {
+    "v_measure": 0.0016016646401204205,
+    "ari": -0.0029113590134792347,
+    "v_measure_per_seed": [
+      0.001504043604885957,
+      0.0017480961929721153,
+      0.001504043604885957,
+      0.001504043604885957,
+      0.0017480961929721153,
+      0.0017480961929721153,
+      0.001504043604885957,
+      0.0017480961929721153,
+      0.001504043604885957,
+      0.001504043604885957
+    ],
+    "ari_per_seed": [
+      -0.003034741453367696,
+      -0.002726285353646544,
+      -0.003034741453367696,
+      -0.003034741453367696,
+      -0.002726285353646544,
+      -0.002726285353646544,
+      -0.003034741453367696,
+      -0.002726285353646544,
+      -0.003034741453367696,
+      -0.003034741453367696
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.34062930798972957,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T04:31:31+00:00"
+}

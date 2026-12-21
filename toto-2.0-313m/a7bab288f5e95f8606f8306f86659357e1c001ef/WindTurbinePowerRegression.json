@@ -1,0 +1,25 @@
+{
+  "task_name": "WindTurbinePowerRegression",
+  "task_type": "Regression",
+  "dataset_name": "WindTurbinePower",
+  "dataset_revision": "zenodo:11236780",
+  "model_name": "toto-2.0-313m",
+  "model_revision": "a7bab288f5e95f8606f8306f86659357e1c001ef",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.626963651336095,
+  "scores": {
+    "r2": 0.626963651336095,
+    "rmse": 554.0733067750313,
+    "alpha": 100.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.2878452399745584,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-11T00:46:40+00:00"
+}

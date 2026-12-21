@@ -1,0 +1,48 @@
+{
+  "task_name": "HandwritingClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2674673924340544,
+  "scores": {
+    "v_measure": 0.2674673924340544,
+    "ari": 0.05251807046467481,
+    "v_measure_per_seed": [
+      0.27650359177808986,
+      0.26788160879998474,
+      0.26673742779506415,
+      0.25393195640975336,
+      0.2687105148743189,
+      0.26186597623250657,
+      0.2675885013400643,
+      0.26443078484475285,
+      0.2773719330277929,
+      0.2696516292382162
+    ],
+    "ari_per_seed": [
+      0.059036630124321185,
+      0.05223421050536409,
+      0.05357724894907529,
+      0.04561557594922001,
+      0.054174159555242594,
+      0.04758979117167312,
+      0.05183154181505507,
+      0.05407996816273662,
+      0.05322442894731764,
+      0.053817149466742445
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.292209447012283,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:24:43+00:00"
+}

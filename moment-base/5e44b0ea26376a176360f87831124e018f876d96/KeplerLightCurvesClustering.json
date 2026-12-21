@@ -1,0 +1,48 @@
+{
+  "task_name": "KeplerLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "KeplerLightCurves",
+  "dataset_revision": "zenodo:11218015",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.39124045779391126,
+  "scores": {
+    "v_measure": 0.39124045779391126,
+    "ari": 0.269290950054112,
+    "v_measure_per_seed": [
+      0.37518790767427557,
+      0.38555421679847013,
+      0.3700253631187946,
+      0.3933863785799095,
+      0.3937395862992288,
+      0.3917769742227593,
+      0.4097936429599976,
+      0.39620048593528745,
+      0.3852283429563002,
+      0.41151167939408945
+    ],
+    "ari_per_seed": [
+      0.25507741567793607,
+      0.2677167997549366,
+      0.2301764619275206,
+      0.278698482349196,
+      0.2763705156683192,
+      0.2634163445358636,
+      0.2911031378185415,
+      0.2647621863060677,
+      0.2771138050146,
+      0.2884743514881392
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.7614145450061187,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T22:04:50+00:00"
+}

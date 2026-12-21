@@ -1,0 +1,48 @@
+{
+  "task_name": "SonyAIBORobotSurface1Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SonyAIBORobotSurface1",
+  "dataset_revision": "zenodo:11198277",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6297382083099106,
+  "scores": {
+    "v_measure": 0.6297382083099106,
+    "ari": 0.7323229681439296,
+    "v_measure_per_seed": [
+      0.6040396241100855,
+      0.6557984466044184,
+      0.6557984466044183,
+      0.6557984466044184,
+      0.5963413980076613,
+      0.6353880945106645,
+      0.5963413980076613,
+      0.6557984466044183,
+      0.5862793354409414,
+      0.6557984466044184
+    ],
+    "ari_per_seed": [
+      0.6996630573765734,
+      0.7625958894036432,
+      0.7625958894036432,
+      0.7625958894036432,
+      0.6940977846424312,
+      0.7393936367398894,
+      0.6940977846424312,
+      0.7625958894036432,
+      0.6829979710197535,
+      0.7625958894036432
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.8968865339993499,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T12:53:53+00:00"
+}

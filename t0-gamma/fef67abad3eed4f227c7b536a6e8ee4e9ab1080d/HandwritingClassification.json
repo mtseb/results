@@ -1,0 +1,24 @@
+{
+  "task_name": "HandwritingClassification",
+  "task_type": "Classification",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.27647058823529413,
+  "scores": {
+    "accuracy": 0.27647058823529413,
+    "f1_macro": 0.24890853363387302
+  },
+  "leakage": "unknown",
+  "evaluation_time": 6.279946967959404,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T13:18:11+00:00"
+}

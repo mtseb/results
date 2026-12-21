@@ -1,0 +1,48 @@
+{
+  "task_name": "ScreenTypeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.011587532630839325,
+  "scores": {
+    "v_measure": 0.011587532630839325,
+    "ari": 0.005816878681818244,
+    "v_measure_per_seed": [
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325,
+      0.011587532630839325
+    ],
+    "ari_per_seed": [
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244,
+      0.005816878681818244
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.16799242599518038,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T07:14:02+00:00"
+}

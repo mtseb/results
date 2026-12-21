@@ -1,0 +1,48 @@
+{
+  "task_name": "EthanolLevelClustering",
+  "task_type": "Clustering",
+  "dataset_name": "EthanolLevel",
+  "dataset_revision": "zenodo:11190985",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.008038678712674297,
+  "scores": {
+    "v_measure": 0.008038678712674297,
+    "ari": 0.0010966349033150412,
+    "v_measure_per_seed": [
+      0.006325257716481633,
+      0.008508955253803728,
+      0.006528490671742212,
+      0.011675358125304394,
+      0.00961204623744317,
+      0.007914146327377478,
+      0.0056811050276859894,
+      0.007914146327377478,
+      0.006332782846037278,
+      0.00989449859348961
+    ],
+    "ari_per_seed": [
+      -0.0006117285580437976,
+      0.0011533226403096185,
+      -4.0199145908998716e-05,
+      0.004265196516983187,
+      0.0035573677532884556,
+      0.0005027736053571815,
+      -0.0016667074788239507,
+      0.0005027736053571815,
+      1.2503857669619933e-06,
+      0.003302299708864572
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.1214387429936323,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T06:13:38+00:00"
+}

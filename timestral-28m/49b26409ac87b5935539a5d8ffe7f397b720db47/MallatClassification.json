@@ -1,0 +1,24 @@
+{
+  "task_name": "MallatClassification",
+  "task_type": "Classification",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "timestral-28m",
+  "model_revision": "49b26409ac87b5935539a5d8ffe7f397b720db47",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.8601279317697228,
+  "scores": {
+    "accuracy": 0.8601279317697228,
+    "f1_macro": 0.8485001800803503
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.58475035300944,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T05:46:00+00:00"
+}

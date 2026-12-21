@@ -1,0 +1,24 @@
+{
+  "task_name": "OSULeafClassification",
+  "task_type": "Classification",
+  "dataset_name": "OSULeaf",
+  "dataset_revision": "zenodo:11197848",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.8347107438016529,
+  "scores": {
+    "accuracy": 0.8347107438016529,
+    "f1_macro": 0.8313361428157431
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.3261666529942886,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:26:01+00:00"
+}

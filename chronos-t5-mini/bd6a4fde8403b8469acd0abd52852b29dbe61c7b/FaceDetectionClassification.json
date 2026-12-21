@@ -1,0 +1,24 @@
+{
+  "task_name": "FaceDetectionClassification",
+  "task_type": "Classification",
+  "dataset_name": "FaceDetection",
+  "dataset_revision": "zenodo:11206216",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6126560726447219,
+  "scores": {
+    "accuracy": 0.6126560726447219,
+    "f1_macro": 0.6102479636961955
+  },
+  "leakage": "unseen",
+  "evaluation_time": 284.8665928289993,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T02:25:49+00:00"
+}

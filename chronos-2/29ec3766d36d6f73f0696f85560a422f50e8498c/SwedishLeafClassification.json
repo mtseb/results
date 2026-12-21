@@ -1,0 +1,24 @@
+{
+  "task_name": "SwedishLeafClassification",
+  "task_type": "Classification",
+  "dataset_name": "SwedishLeaf",
+  "dataset_revision": "zenodo:11198315",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.8832,
+  "scores": {
+    "accuracy": 0.8832,
+    "f1_macro": 0.8832842111519553
+  },
+  "leakage": "unseen",
+  "evaluation_time": 10.89276299199264,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T20:18:48+00:00"
+}

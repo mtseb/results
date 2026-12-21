@@ -1,0 +1,48 @@
+{
+  "task_name": "MedicalImagesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2968424270117124,
+  "scores": {
+    "v_measure": 0.2968424270117124,
+    "ari": 0.08621773001372966,
+    "v_measure_per_seed": [
+      0.2936466769117561,
+      0.2939257239730455,
+      0.30570412024564975,
+      0.304575133089158,
+      0.29984045994067926,
+      0.29659256217702035,
+      0.2945116096548174,
+      0.28678075684735227,
+      0.2934676719073198,
+      0.2993795553703254
+    ],
+    "ari_per_seed": [
+      0.07376299345079558,
+      0.09461900990193056,
+      0.09900360780874666,
+      0.10202028811545011,
+      0.0928334804725149,
+      0.09338981342976442,
+      0.07433481846903474,
+      0.056207152901144,
+      0.08777420289897997,
+      0.08823193268893569
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.47026829299284145,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T22:30:32+00:00"
+}

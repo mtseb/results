@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDeviceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDeviceDetection",
+  "dataset_revision": "zenodo:11218007",
+  "model_name": "chronos-t5-tiny",
+  "model_revision": "29d808298f1a62493e7b9a5e08529d0d930fa189",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.10456456527521045,
+  "scores": {
+    "v_measure": 0.10456456527521045,
+    "ari": 0.22066267009328774,
+    "v_measure_per_seed": [
+      0.10465522591999189,
+      0.1044285743080383,
+      0.10465522591999189,
+      0.1044285743080383,
+      0.10465522591999189,
+      0.1044285743080383,
+      0.10465522591999189,
+      0.10465522591999189,
+      0.1044285743080383,
+      0.10465522591999189
+    ],
+    "ari_per_seed": [
+      0.22084166678625625,
+      0.22039417505383502,
+      0.22084166678625625,
+      0.22039417505383502,
+      0.22084166678625625,
+      0.22039417505383502,
+      0.22084166678625625,
+      0.22084166678625625,
+      0.22039417505383502,
+      0.22084166678625625
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.7227582899977278,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T15:02:01+00:00"
+}

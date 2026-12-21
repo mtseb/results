@@ -1,0 +1,24 @@
+{
+  "task_name": "LSSTClassification",
+  "task_type": "Classification",
+  "dataset_name": "LSST",
+  "dataset_revision": "zenodo:11206243",
+  "model_name": "moment-base",
+  "model_revision": "5e44b0ea26376a176360f87831124e018f876d96",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6046228710462287,
+  "scores": {
+    "accuracy": 0.6046228710462287,
+    "f1_macro": 0.44874700710120247
+  },
+  "leakage": "seen",
+  "evaluation_time": 127.00447712800815,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T22:07:03+00:00"
+}

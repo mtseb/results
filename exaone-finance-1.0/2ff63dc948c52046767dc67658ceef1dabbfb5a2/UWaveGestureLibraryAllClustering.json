@@ -1,0 +1,48 @@
+{
+  "task_name": "UWaveGestureLibraryAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.3628277696493156,
+  "scores": {
+    "v_measure": 0.3628277696493156,
+    "ari": 0.269080955395426,
+    "v_measure_per_seed": [
+      0.3737202729577824,
+      0.3691448440074181,
+      0.36460097731664615,
+      0.3528997623003001,
+      0.3414483569982973,
+      0.37949438718126727,
+      0.34152314976779724,
+      0.3664595310602258,
+      0.3832427316485469,
+      0.35574368325487465
+    ],
+    "ari_per_seed": [
+      0.28205596259833354,
+      0.27112541977112514,
+      0.2675813145779598,
+      0.2610721779313662,
+      0.23634176384706038,
+      0.2918420756825231,
+      0.22682908191896006,
+      0.2785349778889062,
+      0.29717933654044565,
+      0.27824744319758
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.919324096001219,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T13:03:08+00:00"
+}

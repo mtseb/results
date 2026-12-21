@@ -1,0 +1,48 @@
+{
+  "task_name": "EOGHorizontalSignalClustering",
+  "task_type": "Clustering",
+  "dataset_name": "EOGHorizontalSignal",
+  "dataset_revision": "zenodo:11190930",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3662172792448343,
+  "scores": {
+    "v_measure": 0.3662172792448343,
+    "ari": 0.1713831339337096,
+    "v_measure_per_seed": [
+      0.35236208796927143,
+      0.37289176626661447,
+      0.376450148824101,
+      0.372528722238406,
+      0.34021002316395005,
+      0.37476148554008787,
+      0.3573417866360869,
+      0.38403913314050236,
+      0.3686146483860628,
+      0.3629729902832605
+    ],
+    "ari_per_seed": [
+      0.15297794957223293,
+      0.17407277312922126,
+      0.19097308785709988,
+      0.17846773991198242,
+      0.14060910262497456,
+      0.17262661726509307,
+      0.1635729172964619,
+      0.19474018824900535,
+      0.17429943904998563,
+      0.1714915243810392
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.9440329319986631,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T02:11:03+00:00"
+}

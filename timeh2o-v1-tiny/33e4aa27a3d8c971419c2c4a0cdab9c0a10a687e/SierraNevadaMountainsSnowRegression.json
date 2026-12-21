@@ -1,0 +1,25 @@
+{
+  "task_name": "SierraNevadaMountainsSnowRegression",
+  "task_type": "Regression",
+  "dataset_name": "SierraNevadaMountainsSnow",
+  "dataset_revision": "zenodo:11236739",
+  "model_name": "timeh2o-v1-tiny",
+  "model_revision": "33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.4820775789097623,
+  "scores": {
+    "r2": 0.4820775789097623,
+    "rmse": 65.01417438782921,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.9517703350011288,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:26:26+00:00"
+}

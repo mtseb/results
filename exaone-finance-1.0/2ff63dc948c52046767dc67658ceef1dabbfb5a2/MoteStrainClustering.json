@@ -1,0 +1,48 @@
+{
+  "task_name": "MoteStrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MoteStrain",
+  "dataset_revision": "zenodo:11197817",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.018372913164936104,
+  "scores": {
+    "v_measure": 0.018372913164936104,
+    "ari": 0.025772854905448016,
+    "v_measure_per_seed": [
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361,
+      0.0183729131649361
+    ],
+    "ari_per_seed": [
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016,
+      0.025772854905448016
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3983235659834463,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:44:12+00:00"
+}

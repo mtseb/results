@@ -1,0 +1,48 @@
+{
+  "task_name": "SemgHandGenderCh2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SemgHandGenderCh2",
+  "dataset_revision": "zenodo:11198193",
+  "model_name": "tirex-2",
+  "model_revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.04172026325213433,
+  "scores": {
+    "v_measure": 0.04172026325213433,
+    "ari": 0.06763481657723322,
+    "v_measure_per_seed": [
+      0.04370094352614262,
+      0.04370094352614262,
+      0.04370094352614262,
+      0.04370094352614262,
+      0.04370094352614262,
+      0.04370094352614262,
+      0.03379754215610114,
+      0.04370094352614262,
+      0.04370094352614262,
+      0.03379754215610114
+    ],
+    "ari_per_seed": [
+      0.07208305710674423,
+      0.07208305710674423,
+      0.07208305710674423,
+      0.07208305710674423,
+      0.07208305710674423,
+      0.07208305710674423,
+      0.049841854459189164,
+      0.07208305710674423,
+      0.07208305710674423,
+      0.049841854459189164
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.0970417200005613,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T22:56:25+00:00"
+}

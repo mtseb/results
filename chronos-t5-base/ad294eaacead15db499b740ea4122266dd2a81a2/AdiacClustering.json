@@ -1,0 +1,48 @@
+{
+  "task_name": "AdiacClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "chronos-t5-base",
+  "model_revision": "ad294eaacead15db499b740ea4122266dd2a81a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.5267487617684494,
+  "scores": {
+    "v_measure": 0.5267487617684494,
+    "ari": 0.13560793852486733,
+    "v_measure_per_seed": [
+      0.5337753115834195,
+      0.5282239390909056,
+      0.5202855582117126,
+      0.5355811583897248,
+      0.5200132054156593,
+      0.5182141005807183,
+      0.5220799702055046,
+      0.5353386593667734,
+      0.5258076735912923,
+      0.5281680412487835
+    ],
+    "ari_per_seed": [
+      0.1344870290773319,
+      0.13462275051043826,
+      0.12961427127976435,
+      0.1421507965226997,
+      0.13150891631982997,
+      0.13467993373617368,
+      0.13527867772865287,
+      0.15043323336836928,
+      0.1335730892182505,
+      0.12973068748716268
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.5882676810142584,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T23:02:01+00:00"
+}

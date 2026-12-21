@@ -1,0 +1,48 @@
+{
+  "task_name": "SymbolsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Symbols",
+  "dataset_revision": "zenodo:11198322",
+  "model_name": "timeh2o-v1-tiny",
+  "model_revision": "33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7954809887567207,
+  "scores": {
+    "v_measure": 0.7954809887567207,
+    "ari": 0.6545918208553925,
+    "v_measure_per_seed": [
+      0.8770505340417875,
+      0.7595996200506612,
+      0.7605774412374601,
+      0.7625113601949849,
+      0.8770505340417876,
+      0.7611250436270912,
+      0.7796102322318703,
+      0.8549410889273739,
+      0.7594901444884562,
+      0.7628538887257348
+    ],
+    "ari_per_seed": [
+      0.7551158155793909,
+      0.5971499699452202,
+      0.6344856598829022,
+      0.5992909995468705,
+      0.7551158155793909,
+      0.634669075261787,
+      0.5775400228445294,
+      0.7958128325639087,
+      0.5968142040041241,
+      0.5999238133458012
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.23717255799965642,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:26:43+00:00"
+}

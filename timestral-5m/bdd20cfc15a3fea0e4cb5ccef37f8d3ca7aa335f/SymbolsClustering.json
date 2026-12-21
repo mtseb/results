@@ -1,0 +1,48 @@
+{
+  "task_name": "SymbolsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Symbols",
+  "dataset_revision": "zenodo:11198322",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7927082551971423,
+  "scores": {
+    "v_measure": 0.7927082551971423,
+    "ari": 0.6877578645143353,
+    "v_measure_per_seed": [
+      0.7993896982772203,
+      0.7753256443109257,
+      0.8299898109201727,
+      0.8112797550378585,
+      0.8028333372024836,
+      0.7837752262324781,
+      0.7843106194694395,
+      0.7740760489201379,
+      0.7918556496427003,
+      0.7742467619580056
+    ],
+    "ari_per_seed": [
+      0.7385253375746471,
+      0.6370994966090848,
+      0.7135448377896799,
+      0.7478325679650827,
+      0.6734067934450175,
+      0.6954527070255655,
+      0.7082099856307439,
+      0.6506179673339347,
+      0.6633402946774595,
+      0.6495486570921375
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.1596524300002784,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:28:03+00:00"
+}

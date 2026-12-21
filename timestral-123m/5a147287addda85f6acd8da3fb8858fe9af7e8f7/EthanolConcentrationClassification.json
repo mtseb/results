@@ -1,0 +1,24 @@
+{
+  "task_name": "EthanolConcentrationClassification",
+  "task_type": "Classification",
+  "dataset_name": "EthanolConcentration",
+  "dataset_revision": "zenodo:11206212",
+  "model_name": "timestral-123m",
+  "model_revision": "5a147287addda85f6acd8da3fb8858fe9af7e8f7",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.39923954372623577,
+  "scores": {
+    "accuracy": 0.39923954372623577,
+    "f1_macro": 0.40081083351637725
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.8525333709985716,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T20:34:49+00:00"
+}

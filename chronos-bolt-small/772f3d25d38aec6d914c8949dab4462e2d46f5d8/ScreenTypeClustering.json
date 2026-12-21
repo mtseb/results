@@ -1,0 +1,48 @@
+{
+  "task_name": "ScreenTypeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "chronos-bolt-small",
+  "model_revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.02205099465228978,
+  "scores": {
+    "v_measure": 0.02205099465228978,
+    "ari": 0.016967362178375255,
+    "v_measure_per_seed": [
+      0.023795561505682024,
+      0.029410789791853444,
+      0.007880625856618272,
+      0.023795561505682024,
+      0.023795561505682024,
+      0.023795561505682024,
+      0.02499898584916845,
+      0.02499898584916845,
+      0.023795561505682024,
+      0.014242751647679061
+    ],
+    "ari_per_seed": [
+      0.018817528680299705,
+      0.02614438263605548,
+      0.0014313342309891168,
+      0.018817528680299705,
+      0.018817528680299705,
+      0.018817528680299705,
+      0.020314768993214882,
+      0.020314768993214882,
+      0.018817528680299705,
+      0.007380723528779671
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.1914284719969146,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T09:53:09+00:00"
+}

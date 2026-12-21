@@ -1,0 +1,48 @@
+{
+  "task_name": "HandOutlinesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "HandOutlines",
+  "dataset_revision": "zenodo:11197528",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.014824447287437332,
+  "scores": {
+    "v_measure": 0.014824447287437332,
+    "ari": 0.02520345012203911,
+    "v_measure_per_seed": [
+      0.015662013608073955,
+      0.015662013608073955,
+      0.015029145080223837,
+      0.013302429206676635,
+      0.015662013608073955,
+      0.015029145080223837,
+      0.013904124788052705,
+      0.015662013608073955,
+      0.015029145080223837,
+      0.013302429206676635
+    ],
+    "ari_per_seed": [
+      0.02633802700420729,
+      0.02633802700420729,
+      0.026128252851754515,
+      0.02270156772130984,
+      0.02633802700420729,
+      0.026128252851754515,
+      0.02289449920567873,
+      0.02633802700420729,
+      0.026128252851754515,
+      0.02270156772130984
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.765159632999712,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:00:29+00:00"
+}

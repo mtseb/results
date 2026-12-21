@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6965150558376988,
+  "scores": {
+    "v_measure": 0.6965150558376988,
+    "ari": 0.5552200517979071,
+    "v_measure_per_seed": [
+      0.6718016210501632,
+      0.677925117705024,
+      0.6937020438919882,
+      0.6650429254697319,
+      0.7532766493353735,
+      0.6557953252184336,
+      0.7464623522110558,
+      0.6800423786820896,
+      0.7457592331617711,
+      0.6753429116513558
+    ],
+    "ari_per_seed": [
+      0.5236647694081679,
+      0.5262123770126708,
+      0.5648665203299835,
+      0.5164567303531914,
+      0.6309499542665027,
+      0.5017721065687553,
+      0.6231923820059722,
+      0.5171029909823938,
+      0.6223316830014101,
+      0.5256510040500242
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.007107372977771,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T16:50:48+00:00"
+}

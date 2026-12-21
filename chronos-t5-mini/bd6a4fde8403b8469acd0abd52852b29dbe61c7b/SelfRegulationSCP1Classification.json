@@ -1,0 +1,24 @@
+{
+  "task_name": "SelfRegulationSCP1Classification",
+  "task_type": "Classification",
+  "dataset_name": "SelfRegulationSCP1",
+  "dataset_revision": "zenodo:11206265",
+  "model_name": "chronos-t5-mini",
+  "model_revision": "bd6a4fde8403b8469acd0abd52852b29dbe61c7b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.825938566552901,
+  "scores": {
+    "accuracy": 0.825938566552901,
+    "f1_macro": 0.8258655448475173
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.318653329006338,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:04:56+00:00"
+}

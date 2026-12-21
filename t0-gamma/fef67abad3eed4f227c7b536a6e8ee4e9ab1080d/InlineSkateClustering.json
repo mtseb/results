@@ -1,0 +1,48 @@
+{
+  "task_name": "InlineSkateClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InlineSkate",
+  "dataset_revision": "zenodo:11197575",
+  "model_name": "t0-gamma",
+  "model_revision": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.07987886133811921,
+  "scores": {
+    "v_measure": 0.07987886133811921,
+    "ari": 0.026473765117063508,
+    "v_measure_per_seed": [
+      0.08698508899647485,
+      0.08200322852599243,
+      0.07430441461543766,
+      0.07602460427663381,
+      0.08776538655660465,
+      0.0745798169494765,
+      0.08920706998041895,
+      0.07441868363450935,
+      0.07652686599171453,
+      0.07697345385392941
+    ],
+    "ari_per_seed": [
+      0.029664034249565523,
+      0.02778823765283538,
+      0.021736737002113697,
+      0.025662322693562167,
+      0.03408718400886034,
+      0.021850313881910607,
+      0.02991396431836497,
+      0.024511677685440065,
+      0.02465420037760185,
+      0.024868979300380453
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.2057125180144794,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T13:19:34+00:00"
+}

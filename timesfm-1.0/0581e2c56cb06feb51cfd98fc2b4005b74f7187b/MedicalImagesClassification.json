@@ -1,0 +1,24 @@
+{
+  "task_name": "MedicalImagesClassification",
+  "task_type": "Classification",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "timesfm-1.0",
+  "model_revision": "0581e2c56cb06feb51cfd98fc2b4005b74f7187b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6973684210526315,
+  "scores": {
+    "accuracy": 0.6973684210526315,
+    "f1_macro": 0.6401522449528101
+  },
+  "leakage": "unseen",
+  "evaluation_time": 28.745193982991623,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T14:17:13+00:00"
+}

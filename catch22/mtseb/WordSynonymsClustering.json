@@ -1,0 +1,48 @@
+{
+  "task_name": "WordSynonymsClustering",
+  "task_type": "Clustering",
+  "dataset_name": "WordSynonyms",
+  "dataset_revision": "zenodo:11198396",
+  "model_name": "catch22",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.23361671450355587,
+  "scores": {
+    "v_measure": 0.23361671450355587,
+    "ari": 0.03159293538838385,
+    "v_measure_per_seed": [
+      0.23398516903532735,
+      0.23416581325976535,
+      0.23606194244550302,
+      0.2303025403453135,
+      0.22622266155347168,
+      0.23993440359277615,
+      0.2353976613051796,
+      0.22829457688262844,
+      0.23755345735894737,
+      0.23424891925664657
+    ],
+    "ari_per_seed": [
+      0.034265815405689626,
+      0.03136741603433082,
+      0.033550827155976404,
+      0.02692532712716422,
+      0.03137998881997668,
+      0.0307293669007437,
+      0.03205211355489627,
+      0.03398799991755499,
+      0.03256050064955973,
+      0.029109998317946008
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.1729297210004006,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T11:43:37+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDeviceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDeviceDetection",
+  "dataset_revision": "zenodo:11218007",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.12770538913464347,
+  "scores": {
+    "v_measure": 0.12770538913464347,
+    "ari": 0.21622949761609153,
+    "v_measure_per_seed": [
+      0.18727505510249184,
+      0.000190674613445227,
+      0.18727505510249184,
+      0.11611141376864495,
+      0.11836495135534186,
+      0.18727505510249184,
+      0.1809014983612589,
+      0.11836495135534186,
+      0.1809014983612589,
+      0.00039373822366742386
+    ],
+    "ari_per_seed": [
+      0.37551205255123804,
+      0.0015221805017391788,
+      0.37551205255123804,
+      0.11354213164563509,
+      0.09149548302982699,
+      0.37551205255123804,
+      0.3675775120862179,
+      0.09149548302982699,
+      0.3675775120862179,
+      0.0025485161277376076
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.4356878450053046,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:41:33+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "ChinatownClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Chinatown",
+  "dataset_revision": "zenodo:11186207",
+  "model_name": "toto-2.0-22m",
+  "model_revision": "685e4ae3e2be8d8998025e53dd98e7fdcb296a89",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6082102605078145,
+  "scores": {
+    "v_measure": 0.6082102605078145,
+    "ari": 0.7468033833095771,
+    "v_measure_per_seed": [
+      0.6123465493535819,
+      0.6123465493535818,
+      0.6123465493535818,
+      0.6123465493535818,
+      0.5849179264303996,
+      0.6123465493535819,
+      0.6123465493535818,
+      0.6123465493535819,
+      0.598412283819091,
+      0.6123465493535819
+    ],
+    "ari_per_seed": [
+      0.7500459504033701,
+      0.7500459504033701,
+      0.7500459504033701,
+      0.7500459504033701,
+      0.7284435394888011,
+      0.7500459504033701,
+      0.7500459504033701,
+      0.7500459504033701,
+      0.7392226903800081,
+      0.7500459504033701
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.06822571300290292,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:37:26+00:00"
+}

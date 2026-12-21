@@ -1,0 +1,48 @@
+{
+  "task_name": "KeplerLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "KeplerLightCurves",
+  "dataset_revision": "zenodo:11218015",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.46270046614344873,
+  "scores": {
+    "v_measure": 0.46270046614344873,
+    "ari": 0.32945183508928044,
+    "v_measure_per_seed": [
+      0.46929982264051806,
+      0.42764126759024534,
+      0.4616779571063153,
+      0.4534146048340177,
+      0.457981913062512,
+      0.46176298079059647,
+      0.46850120764701847,
+      0.48227430573137503,
+      0.45133804483581114,
+      0.49311255719607755
+    ],
+    "ari_per_seed": [
+      0.3313765831042743,
+      0.30752262108041306,
+      0.3247375598314297,
+      0.31669866368533117,
+      0.3237102576182812,
+      0.3327328323509032,
+      0.3290003058010547,
+      0.3518264974057718,
+      0.3089316039225011,
+      0.36798142609284445
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.54849172901595,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T10:26:20+00:00"
+}

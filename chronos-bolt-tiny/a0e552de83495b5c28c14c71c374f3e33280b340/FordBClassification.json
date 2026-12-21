@@ -1,0 +1,24 @@
+{
+  "task_name": "FordBClassification",
+  "task_type": "Classification",
+  "dataset_name": "FordB",
+  "dataset_revision": "zenodo:11191172",
+  "model_name": "chronos-bolt-tiny",
+  "model_revision": "a0e552de83495b5c28c14c71c374f3e33280b340",
+  "mtseb_version": "0.1.0",
+  "code_commit": "ee41524d23dc61f9a48d6c165b7a85a2123896e7",
+  "is_code_modified": false,
+  "main_score": 0.782716049382716,
+  "scores": {
+    "accuracy": 0.782716049382716,
+    "f1_macro": 0.7822367777886401
+  },
+  "leakage": "unknown",
+  "evaluation_time": 5.490265002998058,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-06T23:52:45+00:00"
+}

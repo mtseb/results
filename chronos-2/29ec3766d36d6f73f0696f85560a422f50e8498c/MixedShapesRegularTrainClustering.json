@@ -1,0 +1,48 @@
+{
+  "task_name": "MixedShapesRegularTrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MixedShapesRegularTrain",
+  "dataset_revision": "zenodo:11197803",
+  "model_name": "chronos-2",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.4800932131005925,
+  "scores": {
+    "v_measure": 0.4800932131005925,
+    "ari": 0.47017375902605585,
+    "v_measure_per_seed": [
+      0.4985211240372312,
+      0.4769459712108946,
+      0.47674483916347127,
+      0.47674483916347127,
+      0.4858918570268541,
+      0.49852112403723126,
+      0.47674483916347127,
+      0.4767448391634713,
+      0.43555157400259675,
+      0.49852112403723126
+    ],
+    "ari_per_seed": [
+      0.5000811938293596,
+      0.4646678858453776,
+      0.4644478455137726,
+      0.4644478455137726,
+      0.4797030207269402,
+      0.5000811938293596,
+      0.4644478455137726,
+      0.4644478455137726,
+      0.39933172014507157,
+      0.5000811938293596
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 8.34313358500367,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T19:29:04+00:00"
+}

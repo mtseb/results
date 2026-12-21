@@ -1,0 +1,48 @@
+{
+  "task_name": "CricketXClustering",
+  "task_type": "Clustering",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3364060419974465,
+  "scores": {
+    "v_measure": 0.3364060419974465,
+    "ari": 0.13411519409732658,
+    "v_measure_per_seed": [
+      0.3356947372612065,
+      0.3565823323078474,
+      0.31322574935525693,
+      0.32469125718430486,
+      0.34792677442096975,
+      0.38610006800850377,
+      0.3429060653294727,
+      0.3403240668116439,
+      0.3083559986110264,
+      0.3082533706842331
+    ],
+    "ari_per_seed": [
+      0.13749762404458987,
+      0.15814234480644912,
+      0.12617502939768815,
+      0.12126932800140414,
+      0.13377796644410775,
+      0.16722371805796504,
+      0.13002836051107533,
+      0.13600935740776762,
+      0.11012801294236639,
+      0.12090019935985244
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.1927714030025527,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:10:10+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "PLAID_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PLAID_eq",
+  "dataset_revision": "zenodo:11197936",
+  "model_name": "timestral-209m",
+  "model_revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.40310440643700873,
+  "scores": {
+    "v_measure": 0.40310440643700873,
+    "ari": 0.24758557555441,
+    "v_measure_per_seed": [
+      0.4017067618605052,
+      0.3981004330234287,
+      0.421178112894606,
+      0.3979276894334763,
+      0.4365484253688916,
+      0.3847582545133497,
+      0.4033494922211463,
+      0.38780083847312447,
+      0.4028631264987418,
+      0.3968109300828173
+    ],
+    "ari_per_seed": [
+      0.24277414585707507,
+      0.25401776324926223,
+      0.2894998468251241,
+      0.22547803246392228,
+      0.2915546928717236,
+      0.23111857719120502,
+      0.24380236638415587,
+      0.21995222746355397,
+      0.23507458308202342,
+      0.24258352015605403
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.282348505978007,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T18:06:15+00:00"
+}

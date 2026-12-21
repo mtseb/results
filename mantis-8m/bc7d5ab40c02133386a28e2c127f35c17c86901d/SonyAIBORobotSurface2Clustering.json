@@ -1,0 +1,48 @@
+{
+  "task_name": "SonyAIBORobotSurface2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SonyAIBORobotSurface2",
+  "dataset_revision": "zenodo:11198290",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.028693114698050925,
+  "scores": {
+    "v_measure": 0.028693114698050925,
+    "ari": 0.02978441398235216,
+    "v_measure_per_seed": [
+      0.0302057482045059,
+      0.061490204163393375,
+      2.6175811677023086e-06,
+      0.11468868377519527,
+      0.001073932604254853,
+      0.001073932604254853,
+      0.03648917583177207,
+      0.001073932604254853,
+      0.003193698607371395,
+      0.03763922100433899
+    ],
+    "ari_per_seed": [
+      0.02225711905845352,
+      0.054717225233955426,
+      -0.0009616144842194643,
+      0.16841698034617233,
+      -0.0007284845053433895,
+      -0.0007284845053433895,
+      0.0260040063758896,
+      -0.0007284845053433895,
+      0.0012347751861255302,
+      0.028361101623174772
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.31275728000036906,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T14:55:11+00:00"
+}

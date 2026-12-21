@@ -1,0 +1,48 @@
+{
+  "task_name": "EOGHorizontalSignalClustering",
+  "task_type": "Clustering",
+  "dataset_name": "EOGHorizontalSignal",
+  "dataset_revision": "zenodo:11190930",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.44214173423637104,
+  "scores": {
+    "v_measure": 0.44214173423637104,
+    "ari": 0.24602686498234433,
+    "v_measure_per_seed": [
+      0.420678283727331,
+      0.4211508264235353,
+      0.4253591139461148,
+      0.4714529981410364,
+      0.4572862683788749,
+      0.44612964103806846,
+      0.4408334029491997,
+      0.4472406141447405,
+      0.4636255487569043,
+      0.4276606448579051
+    ],
+    "ari_per_seed": [
+      0.22343147646403924,
+      0.22723947625310334,
+      0.24136660724951237,
+      0.2775415605204928,
+      0.2639917945180842,
+      0.26738898026971736,
+      0.2232097923100894,
+      0.23735206541682988,
+      0.2692212657919397,
+      0.22952563102963444
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.0805304910009,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T12:27:14+00:00"
+}

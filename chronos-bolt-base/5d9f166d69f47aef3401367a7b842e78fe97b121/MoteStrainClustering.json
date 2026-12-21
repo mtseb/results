@@ -1,0 +1,48 @@
+{
+  "task_name": "MoteStrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MoteStrain",
+  "dataset_revision": "zenodo:11197817",
+  "model_name": "chronos-bolt-base",
+  "model_revision": "5d9f166d69f47aef3401367a7b842e78fe97b121",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.273577288638752,
+  "scores": {
+    "v_measure": 0.273577288638752,
+    "ari": 0.3408505695370308,
+    "v_measure_per_seed": [
+      0.2677077367157105,
+      0.26636764977583166,
+      0.2677077367157106,
+      0.2677077367157105,
+      0.2677077367157105,
+      0.2677077367157106,
+      0.2794897345747584,
+      0.2677077367157106,
+      0.31596134502695633,
+      0.2677077367157105
+    ],
+    "ari_per_seed": [
+      0.3357147673188833,
+      0.3338626058206274,
+      0.3357147673188833,
+      0.3357147673188833,
+      0.3357147673188833,
+      0.3357147673188833,
+      0.3469263388615051,
+      0.3357147673188833,
+      0.37771337945599215,
+      0.3357147673188833
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.4423240759933833,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T15:39:55+00:00"
+}

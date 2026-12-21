@@ -1,0 +1,25 @@
+{
+  "task_name": "NewsHeadlineSentimentRegression",
+  "task_type": "Regression",
+  "dataset_name": "NewsHeadlineSentiment",
+  "dataset_revision": "zenodo:18485036",
+  "model_name": "chronos-t5-small",
+  "model_revision": "a971ba21945c4f1796b17a91fe69214b5f4ad472",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": -0.004981930983426253,
+  "scores": {
+    "r2": -0.004981930983426253,
+    "rmse": 0.14259640711718133,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 259.4262849719962,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T08:34:20+00:00"
+}

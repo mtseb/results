@@ -1,0 +1,24 @@
+{
+  "task_name": "ToeSegmentation2Classification",
+  "task_type": "Classification",
+  "dataset_name": "ToeSegmentation2",
+  "dataset_revision": "zenodo:11198342",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.9692307692307692,
+  "scores": {
+    "accuracy": 0.9692307692307692,
+    "f1_macro": 0.9504761904761905
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.09954148700126098,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T14:56:09+00:00"
+}

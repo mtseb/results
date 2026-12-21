@@ -1,0 +1,48 @@
+{
+  "task_name": "HandwritingClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "59be58f770ac9bb6ccd3e40a0aad228e0b510923",
+  "is_code_modified": false,
+  "main_score": 0.2855220835610647,
+  "scores": {
+    "v_measure": 0.2855220835610647,
+    "ari": 0.05814783621714016,
+    "v_measure_per_seed": [
+      0.28538129147530367,
+      0.2860337821142104,
+      0.28428709608782926,
+      0.29238468753574653,
+      0.28121878878604933,
+      0.2842220414321991,
+      0.2876163925668312,
+      0.2925397914356584,
+      0.2852630405593637,
+      0.2762739236174556
+    ],
+    "ari_per_seed": [
+      0.058160449403437044,
+      0.05747781890508301,
+      0.056423169293776505,
+      0.0601162465649798,
+      0.056385700930360015,
+      0.05834478190492847,
+      0.05892664355544016,
+      0.06096382320706601,
+      0.05728965684192739,
+      0.05739007156440316
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.4141441189858597,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T23:06:50+00:00"
+}

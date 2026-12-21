@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDeviceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDeviceDetection",
+  "dataset_revision": "zenodo:11218007",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.010343074833165194,
+  "scores": {
+    "v_measure": 0.010343074833165194,
+    "ari": 0.03193389824680971,
+    "v_measure_per_seed": [
+      0.010435197681089088,
+      0.010204890561279356,
+      0.010204890561279356,
+      0.010435197681089088,
+      0.010435197681089088,
+      0.010435197681089088,
+      0.010204890561279356,
+      0.010204890561279356,
+      0.010435197681089088,
+      0.010435197681089088
+    ],
+    "ari_per_seed": [
+      0.032211482388867466,
+      0.03151752203372307,
+      0.03151752203372307,
+      0.032211482388867466,
+      0.032211482388867466,
+      0.032211482388867466,
+      0.03151752203372307,
+      0.03151752203372307,
+      0.032211482388867466,
+      0.032211482388867466
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.211313275998691,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:49:14+00:00"
+}

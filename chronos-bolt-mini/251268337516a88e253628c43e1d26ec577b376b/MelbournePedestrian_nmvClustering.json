@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.47723847800095615,
+  "scores": {
+    "v_measure": 0.47723847800095615,
+    "ari": 0.31094783258213327,
+    "v_measure_per_seed": [
+      0.462509261256248,
+      0.4674528166731837,
+      0.47973855693704526,
+      0.516863401271624,
+      0.47514967648238915,
+      0.47529244675544924,
+      0.47321291112699615,
+      0.49848335156081547,
+      0.463703886157914,
+      0.45997847178789614
+    ],
+    "ari_per_seed": [
+      0.28769246276003957,
+      0.31070929019382854,
+      0.33523920382458555,
+      0.37252350888428376,
+      0.30308262874510433,
+      0.29775051676541603,
+      0.29421567175883406,
+      0.3449253720016653,
+      0.27904917381973404,
+      0.28429049706784154
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.636119619004603,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:23:12+00:00"
+}

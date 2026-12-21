@@ -1,0 +1,24 @@
+{
+  "task_name": "UWaveGestureLibraryAllClassification",
+  "task_type": "Classification",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "chronos-2-synth",
+  "model_revision": "3607918a9fd027d5c465d8213e46b98e2c041cea",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.9355108877721943,
+  "scores": {
+    "accuracy": 0.9355108877721943,
+    "f1_macro": 0.9349265698064644
+  },
+  "leakage": "unseen",
+  "evaluation_time": 12.391557855997235,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T18:08:24+00:00"
+}

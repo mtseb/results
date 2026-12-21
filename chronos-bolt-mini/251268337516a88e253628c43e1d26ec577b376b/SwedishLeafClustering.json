@@ -1,0 +1,48 @@
+{
+  "task_name": "SwedishLeafClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SwedishLeaf",
+  "dataset_revision": "zenodo:11198315",
+  "model_name": "chronos-bolt-mini",
+  "model_revision": "251268337516a88e253628c43e1d26ec577b376b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.7090380226820586,
+  "scores": {
+    "v_measure": 0.7090380226820586,
+    "ari": 0.4585072866703424,
+    "v_measure_per_seed": [
+      0.7192379408261826,
+      0.7267283026334497,
+      0.6994191903238699,
+      0.7239334864063658,
+      0.7265754679516515,
+      0.7149247104516402,
+      0.7153810223367177,
+      0.6738682999889207,
+      0.6918845115550903,
+      0.6984272943466969
+    ],
+    "ari_per_seed": [
+      0.44061864876961726,
+      0.4968603758039844,
+      0.43911201493707885,
+      0.44442545695780794,
+      0.49304721278155333,
+      0.4820386533813212,
+      0.4520830800562772,
+      0.42367229301464215,
+      0.46453980620571117,
+      0.4486753247954306
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.2203005459959968,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T03:30:35+00:00"
+}

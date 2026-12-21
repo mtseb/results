@@ -1,0 +1,48 @@
+{
+  "task_name": "EOGHorizontalSignalClustering",
+  "task_type": "Clustering",
+  "dataset_name": "EOGHorizontalSignal",
+  "dataset_revision": "zenodo:11190930",
+  "model_name": "mantis-8m",
+  "model_revision": "bc7d5ab40c02133386a28e2c127f35c17c86901d",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.4754824711149184,
+  "scores": {
+    "v_measure": 0.4754824711149184,
+    "ari": 0.26655211720947036,
+    "v_measure_per_seed": [
+      0.4802345887561463,
+      0.466422583634192,
+      0.4611629423962599,
+      0.5108949403606301,
+      0.4543758407142428,
+      0.4345236094438378,
+      0.5090023789281426,
+      0.4921960180401195,
+      0.47338097568323484,
+      0.47263083319237814
+    ],
+    "ari_per_seed": [
+      0.2729013488033255,
+      0.24308936709444365,
+      0.2515917978713836,
+      0.2863127943051564,
+      0.24351863700318832,
+      0.21738794707289733,
+      0.2931373030710258,
+      0.3074218148509911,
+      0.274286038603558,
+      0.27587412341873374
+    ]
+  },
+  "leakage": "seen",
+  "evaluation_time": 0.29669194699999935,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T13:31:43+00:00"
+}

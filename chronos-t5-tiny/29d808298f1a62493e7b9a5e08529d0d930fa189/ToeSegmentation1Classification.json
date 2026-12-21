@@ -1,0 +1,24 @@
+{
+  "task_name": "ToeSegmentation1Classification",
+  "task_type": "Classification",
+  "dataset_name": "ToeSegmentation1",
+  "dataset_revision": "zenodo:11198338",
+  "model_name": "chronos-t5-tiny",
+  "model_revision": "29d808298f1a62493e7b9a5e08529d0d930fa189",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.8333333333333334,
+  "scores": {
+    "accuracy": 0.8333333333333334,
+    "f1_macro": 0.8317669902912621
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.21566040299876477,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T15:42:34+00:00"
+}

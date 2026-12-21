@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDeviceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDeviceDetection",
+  "dataset_revision": "zenodo:11218007",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.013358061960485088,
+  "scores": {
+    "v_measure": 0.013358061960485088,
+    "ari": 0.028057864943069204,
+    "v_measure_per_seed": [
+      0.013368143548151185,
+      0.013368143548151185,
+      0.013317735609820693,
+      0.013368143548151185,
+      0.013368143548151185,
+      0.013368143548151185,
+      0.013368143548151185,
+      0.013368143548151185,
+      0.013317735609820693,
+      0.013368143548151185
+    ],
+    "ari_per_seed": [
+      0.028083929033487453,
+      0.028083929033487453,
+      0.02795360858139621,
+      0.028083929033487453,
+      0.028083929033487453,
+      0.028083929033487453,
+      0.028083929033487453,
+      0.028083929033487453,
+      0.02795360858139621,
+      0.028083929033487453
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 20.2588382670001,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T12:27:57+00:00"
+}

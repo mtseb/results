@@ -1,0 +1,48 @@
+{
+  "task_name": "ItalyPowerDemandClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ItalyPowerDemand",
+  "dataset_revision": "zenodo:11197656",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.32724004279011903,
+  "scores": {
+    "v_measure": 0.32724004279011903,
+    "ari": 0.28558500659100433,
+    "v_measure_per_seed": [
+      0.49920734016114604,
+      0.11033491024865708,
+      0.11960367071560989,
+      0.4953904892784282,
+      0.4921494110926643,
+      0.11721131468233818,
+      0.4921494110926643,
+      0.33135972063564456,
+      0.4953904892784282,
+      0.11960367071560989
+    ],
+    "ari_per_seed": [
+      0.4932275513994484,
+      0.03777647654006886,
+      0.039316428336920534,
+      0.4877763233613412,
+      0.49049705548960904,
+      0.03778771108801255,
+      0.49049705548960904,
+      0.25187871250677213,
+      0.4877763233613412,
+      0.039316428336920534
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.5690412189997005,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T12:01:47+00:00"
+}

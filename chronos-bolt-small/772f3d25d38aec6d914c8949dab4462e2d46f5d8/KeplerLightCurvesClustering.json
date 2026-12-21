@@ -1,0 +1,48 @@
+{
+  "task_name": "KeplerLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "KeplerLightCurves",
+  "dataset_revision": "zenodo:11218015",
+  "model_name": "chronos-bolt-small",
+  "model_revision": "772f3d25d38aec6d914c8949dab4462e2d46f5d8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.6027424105147783,
+  "scores": {
+    "v_measure": 0.6027424105147783,
+    "ari": 0.4354388686847466,
+    "v_measure_per_seed": [
+      0.5706854480385396,
+      0.6285502753617431,
+      0.5780546549292958,
+      0.6220086053041954,
+      0.5488419973309214,
+      0.6322573792035402,
+      0.5591196384113055,
+      0.6443411730054508,
+      0.6286301100953405,
+      0.6149348234674514
+    ],
+    "ari_per_seed": [
+      0.3819136161046822,
+      0.45574517318007846,
+      0.3946866434945006,
+      0.4914377317372327,
+      0.37848388455585025,
+      0.4648094337126464,
+      0.3821521519745366,
+      0.4827936865455471,
+      0.4937091811729551,
+      0.4286571843694367
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1.843050191004295,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T09:40:35+00:00"
+}

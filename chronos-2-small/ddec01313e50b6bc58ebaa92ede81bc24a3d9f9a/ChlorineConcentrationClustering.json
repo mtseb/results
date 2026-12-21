@@ -1,0 +1,48 @@
+{
+  "task_name": "ChlorineConcentrationClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ChlorineConcentration",
+  "dataset_revision": "zenodo:11186229",
+  "model_name": "chronos-2-small",
+  "model_revision": "ddec01313e50b6bc58ebaa92ede81bc24a3d9f9a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.00751300947540149,
+  "scores": {
+    "v_measure": 0.00751300947540149,
+    "ari": 0.0032777174543514483,
+    "v_measure_per_seed": [
+      0.0013043258823373564,
+      0.03267717847487382,
+      0.0013043258823373564,
+      0.0006599520887379831,
+      0.03267717847487382,
+      0.0012550834221792381,
+      0.0011950075160731609,
+      0.0012550834221792381,
+      0.0013794254172946395,
+      0.001422534173128282
+    ],
+    "ari_per_seed": [
+      0.0023264514160527766,
+      0.014207125192507764,
+      0.0023264514160527766,
+      -0.002356245401662772,
+      0.014207125192507764,
+      -0.0009683559474779011,
+      -0.0010143625404887846,
+      -0.0009683559474779011,
+      0.002456642440450758,
+      0.0025606987230500024
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.6483878049912164,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T06:08:20+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "SonyAIBORobotSurface2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SonyAIBORobotSurface2",
+  "dataset_revision": "zenodo:11198290",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.16235872746653843,
+  "scores": {
+    "v_measure": 0.16235872746653843,
+    "ari": 0.13489572405015227,
+    "v_measure_per_seed": [
+      0.1636725758581279,
+      0.16050720738698407,
+      0.1636725758581279,
+      0.15495406440724152,
+      0.16621064233233962,
+      0.1636725758581279,
+      0.16050720738698407,
+      0.1636725758581279,
+      0.16050720738698407,
+      0.16621064233233962
+    ],
+    "ari_per_seed": [
+      0.13911420276624706,
+      0.12933159344761289,
+      0.13911420276624706,
+      0.12317586956380557,
+      0.14066488976494512,
+      0.13911420276624706,
+      0.12933159344761289,
+      0.13911420276624706,
+      0.12933159344761289,
+      0.14066488976494512
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.341576080012601,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T18:27:02+00:00"
+}

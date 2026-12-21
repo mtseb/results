@@ -1,0 +1,25 @@
+{
+  "task_name": "LiveFuelMoistureContentRegression",
+  "task_type": "Regression",
+  "dataset_name": "LiveFuelMoistureContent",
+  "dataset_revision": "zenodo:18484619",
+  "model_name": "timesfm-1.0",
+  "model_revision": "0581e2c56cb06feb51cfd98fc2b4005b74f7187b",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": -0.49193603013777776,
+  "scores": {
+    "r2": -0.49193603013777776,
+    "rmse": 50.2359048479348,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 31.2893749900104,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T14:12:21+00:00"
+}

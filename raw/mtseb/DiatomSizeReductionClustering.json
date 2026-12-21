@@ -1,0 +1,48 @@
+{
+  "task_name": "DiatomSizeReductionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "DiatomSizeReduction",
+  "dataset_revision": "zenodo:11186365",
+  "model_name": "raw",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "59be58f770ac9bb6ccd3e40a0aad228e0b510923",
+  "is_code_modified": false,
+  "main_score": 0.7003803272462952,
+  "scores": {
+    "v_measure": 0.7003803272462952,
+    "ari": 0.6480212365904323,
+    "v_measure_per_seed": [
+      0.8357464646479854,
+      0.06311082360575428,
+      0.8357464646479853,
+      0.8357464646479854,
+      0.6500203182078941,
+      0.8357464646479853,
+      0.8357464646479853,
+      0.6261730245534978,
+      0.6500203182078941,
+      0.8357464646479853
+    ],
+    "ari_per_seed": [
+      0.8250434069568244,
+      0.019668298651189863,
+      0.8250434069568244,
+      0.8250434069568244,
+      0.5274368704366562,
+      0.8250434069568244,
+      0.8250434069568244,
+      0.455409884638875,
+      0.5274368704366562,
+      0.8250434069568244
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.11826645501423627,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-06T23:02:22+00:00"
+}

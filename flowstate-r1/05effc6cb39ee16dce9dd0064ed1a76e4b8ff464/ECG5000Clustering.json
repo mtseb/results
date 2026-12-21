@@ -1,0 +1,48 @@
+{
+  "task_name": "ECG5000Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "ECG5000",
+  "dataset_revision": "zenodo:11186692",
+  "model_name": "flowstate-r1",
+  "model_revision": "05effc6cb39ee16dce9dd0064ed1a76e4b8ff464",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3248393453473692,
+  "scores": {
+    "v_measure": 0.3248393453473692,
+    "ari": 0.26104295959391904,
+    "v_measure_per_seed": [
+      0.2811282245826328,
+      0.3888708203215073,
+      0.2670269647343026,
+      0.4059481827168668,
+      0.2654864260375249,
+      0.2692261759712053,
+      0.26784533453995957,
+      0.4057405118524397,
+      0.29151422480312855,
+      0.4056065879141245
+    ],
+    "ari_per_seed": [
+      0.21286721157283853,
+      0.32648860949977304,
+      0.21511915281450647,
+      0.34165726486649983,
+      0.21479198967001714,
+      0.20586168347950198,
+      0.2065055261051345,
+      0.34212748812160637,
+      0.20280535344829254,
+      0.3422053163610198
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.7639667069997813,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T17:16:43+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "AdiacClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "exaone-finance-1.0",
+  "model_revision": "2ff63dc948c52046767dc67658ceef1dabbfb5a2",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.6821416071600638,
+  "scores": {
+    "v_measure": 0.6821416071600638,
+    "ari": 0.3219637793030244,
+    "v_measure_per_seed": [
+      0.6720210433952583,
+      0.6813197562724682,
+      0.6843590950189363,
+      0.6722269084211644,
+      0.6908948725096159,
+      0.6958539717303734,
+      0.689273808864631,
+      0.6871849715379105,
+      0.6681341563121478,
+      0.6801474875381324
+    ],
+    "ari_per_seed": [
+      0.28772054780415074,
+      0.31153471811742267,
+      0.3188055059627504,
+      0.3134191006330832,
+      0.3390093137877053,
+      0.3461958844423631,
+      0.35072311500860154,
+      0.33374490130237655,
+      0.3020461958121234,
+      0.3164385101596672
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.682852748024743,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T07:27:14+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "PLAID_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PLAID_eq",
+  "dataset_revision": "zenodo:11197936",
+  "model_name": "chronos-2-synth",
+  "model_revision": "3607918a9fd027d5c465d8213e46b98e2c041cea",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.3551232440082538,
+  "scores": {
+    "v_measure": 0.3551232440082538,
+    "ari": 0.18561439988096287,
+    "v_measure_per_seed": [
+      0.3671773202780074,
+      0.3677910259941472,
+      0.3604210395387771,
+      0.375225394722432,
+      0.36176126854064733,
+      0.3625101566033656,
+      0.3529264482103393,
+      0.33032382367433244,
+      0.3348602676542142,
+      0.3382356948662758
+    ],
+    "ari_per_seed": [
+      0.18827052163398056,
+      0.18912626850649947,
+      0.1921806287918023,
+      0.1980934711233565,
+      0.19405978520890446,
+      0.19313571244862873,
+      0.18602006235508778,
+      0.1640666430845253,
+      0.1777706785789269,
+      0.17342022707791685
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.461405611000373,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-08T17:35:35+00:00"
+}

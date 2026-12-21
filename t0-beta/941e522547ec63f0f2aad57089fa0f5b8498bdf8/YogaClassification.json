@@ -1,0 +1,24 @@
+{
+  "task_name": "YogaClassification",
+  "task_type": "Classification",
+  "dataset_name": "Yoga",
+  "dataset_revision": "zenodo:11198408",
+  "model_name": "t0-beta",
+  "model_revision": "941e522547ec63f0f2aad57089fa0f5b8498bdf8",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.806,
+  "scores": {
+    "accuracy": 0.806,
+    "f1_macro": 0.8047081225314481
+  },
+  "leakage": "unknown",
+  "evaluation_time": 4.609466903959401,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T12:14:28+00:00"
+}

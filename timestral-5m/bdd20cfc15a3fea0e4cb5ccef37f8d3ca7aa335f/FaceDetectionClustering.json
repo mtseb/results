@@ -1,0 +1,48 @@
+{
+  "task_name": "FaceDetectionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "FaceDetection",
+  "dataset_revision": "zenodo:11206216",
+  "model_name": "timestral-5m",
+  "model_revision": "bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 2.6411557286376316e-05,
+  "scores": {
+    "v_measure": 2.6411557286376316e-05,
+    "ari": -0.00024653732709326265,
+    "v_measure_per_seed": [
+      1.4938175692181498e-05,
+      5.9924390505433346e-05,
+      2.838227869583075e-05,
+      3.374738991891773e-05,
+      2.3358359687384988e-05,
+      1.4885139057472242e-05,
+      3.9379794582341415e-05,
+      1.487034531031767e-05,
+      3.369960151115679e-05,
+      9.300979027267485e-07
+    ],
+    "ari_per_seed": [
+      -0.0002623577241137309,
+      -0.0001999031865630769,
+      -0.00024296795488420805,
+      -0.00023574138171356628,
+      -0.0002506037671390576,
+      -0.0002630986891118433,
+      -0.00022887938567149995,
+      -0.0002633061595080352,
+      -0.00023603556405393542,
+      -0.00028247945817367313
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 24.67296952200013,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-07T11:55:48+00:00"
+}

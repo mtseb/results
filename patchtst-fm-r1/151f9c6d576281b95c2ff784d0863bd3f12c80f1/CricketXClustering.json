@@ -1,0 +1,48 @@
+{
+  "task_name": "CricketXClustering",
+  "task_type": "Clustering",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "patchtst-fm-r1",
+  "model_revision": "151f9c6d576281b95c2ff784d0863bd3f12c80f1",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.2801968081173869,
+  "scores": {
+    "v_measure": 0.2801968081173869,
+    "ari": 0.10390292607961711,
+    "v_measure_per_seed": [
+      0.271797086704609,
+      0.2976217239382106,
+      0.2818865212408153,
+      0.2791608315021721,
+      0.2795710369083431,
+      0.27045580490658555,
+      0.270918658905833,
+      0.2766634212497966,
+      0.2773186378836139,
+      0.29657435793389025
+    ],
+    "ari_per_seed": [
+      0.1036060720601897,
+      0.12032076013003741,
+      0.10092985794195602,
+      0.09474700808931945,
+      0.09482881390638737,
+      0.1028357521798609,
+      0.10589283566556937,
+      0.09984196484358407,
+      0.09731289896351555,
+      0.11871329701575128
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 0.6359713029814884,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-10T14:40:24+00:00"
+}

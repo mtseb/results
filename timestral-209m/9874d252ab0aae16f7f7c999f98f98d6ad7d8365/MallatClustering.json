@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "timestral-209m",
+  "model_revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": true,
+  "main_score": 0.788131030321989,
+  "scores": {
+    "v_measure": 0.788131030321989,
+    "ari": 0.6599904420218929,
+    "v_measure_per_seed": [
+      0.7942444551772586,
+      0.8100384463588728,
+      0.818445162531372,
+      0.7740147452406646,
+      0.8192986084622891,
+      0.7935532281849762,
+      0.7934286256835497,
+      0.7946816795471521,
+      0.710609418948558,
+      0.7729959330851953
+    ],
+    "ari_per_seed": [
+      0.6594238640223846,
+      0.6904798973111143,
+      0.6883079419711394,
+      0.6755231564545088,
+      0.676162851171376,
+      0.664155859808848,
+      0.6589533339900946,
+      0.6672265803666879,
+      0.545282310726429,
+      0.6743886243963465
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.2428486490098294,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-09T17:37:24+00:00"
+}

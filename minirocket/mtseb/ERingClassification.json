@@ -1,0 +1,24 @@
+{
+  "task_name": "ERingClassification",
+  "task_type": "Classification",
+  "dataset_name": "ERing",
+  "dataset_revision": "zenodo:11206210",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "e18cdae7d72cd6def010b36cee5539210ca72d9c",
+  "is_code_modified": false,
+  "main_score": 0.9629629629629629,
+  "scores": {
+    "accuracy": 0.9629629629629629,
+    "f1_macro": 0.9630432743389132
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.84468168300009,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.10",
+    "device": "cpu"
+  },
+  "date": "2026-12-07T12:27:17+00:00"
+}
