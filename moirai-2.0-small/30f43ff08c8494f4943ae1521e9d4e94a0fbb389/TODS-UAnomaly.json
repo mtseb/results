@@ -1,0 +1,103 @@
+{
+  "task_name": "TODS-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "TODS-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.5392407719773192,
+  "scores": {
+    "vus_pr": 0.5392407719773192,
+    "auc_pr": 0.24639321067294637,
+    "n_series": 13,
+    "n_series_skipped": 1,
+    "skipped_series": [
+      "294_TODS_id_8_Synthetic_tr_500_1st_200.csv"
+    ],
+    "per_series": {
+      "287_TODS_id_1_Synthetic_tr_500_1st_11.csv": {
+        "vus_pr": 0.8320352067972898,
+        "auc_pr": 0.08315089497371067,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "288_TODS_id_2_Synthetic_tr_500_1st_65.csv": {
+        "vus_pr": 0.6342023264882573,
+        "auc_pr": 0.6268970729917814,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "289_TODS_id_3_Synthetic_tr_500_1st_26.csv": {
+        "vus_pr": 0.6617406081767281,
+        "auc_pr": 0.0776865975753129,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "290_TODS_id_4_Synthetic_tr_500_1st_26.csv": {
+        "vus_pr": 0.6361405634902451,
+        "auc_pr": 0.46396270760962954,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "292_TODS_id_6_Synthetic_tr_500_1st_11.csv": {
+        "vus_pr": 0.8149739796141745,
+        "auc_pr": 0.0801769490129756,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "293_TODS_id_7_Synthetic_tr_500_1st_7.csv": {
+        "vus_pr": 0.38801019227868416,
+        "auc_pr": 0.1255860803365026,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "295_TODS_id_9_Synthetic_tr_1250_1st_2046.csv": {
+        "vus_pr": 0.4262521808539967,
+        "auc_pr": 0.2472634932117691,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "296_TODS_id_10_Synthetic_tr_500_1st_26.csv": {
+        "vus_pr": 0.691801276393696,
+        "auc_pr": 0.06945647640434725,
+        "period": 100.0,
+        "window": 200.0
+      },
+      "297_TODS_id_11_Synthetic_tr_500_1st_7.csv": {
+        "vus_pr": 0.39641723238704507,
+        "auc_pr": 0.15045537498811906,
+        "period": 101.0,
+        "window": 202.0
+      },
+      "298_TODS_id_12_Synthetic_tr_500_1st_0.csv": {
+        "vus_pr": 0.4747750052713591,
+        "auc_pr": 0.6451655173088227,
+        "period": 98.0,
+        "window": 196.0
+      },
+      "299_TODS_id_13_Synthetic_tr_500_1st_65.csv": {
+        "vus_pr": 0.14790262938390536,
+        "auc_pr": 0.09224119366932752,
+        "period": 6.0,
+        "window": 32.0
+      },
+      "301_TODS_id_15_Synthetic_tr_500_1st_245.csv": {
+        "vus_pr": 0.36663806259244935,
+        "auc_pr": 0.29467616999305785,
+        "period": 98.0,
+        "window": 196.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.322818286000256,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T00:21:05+00:00"
+}

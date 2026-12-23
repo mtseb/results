@@ -1,0 +1,24 @@
+{
+  "task_name": "CricketXClassification",
+  "task_type": "Classification",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.6743589743589744,
+  "scores": {
+    "accuracy": 0.6743589743589744,
+    "f1_macro": 0.6835469657635077
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.7411923199997545,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T23:57:42+00:00"
+}

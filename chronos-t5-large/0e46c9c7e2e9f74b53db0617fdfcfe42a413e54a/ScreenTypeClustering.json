@@ -1,0 +1,48 @@
+{
+  "task_name": "ScreenTypeClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "chronos-t5-large",
+  "model_revision": "0e46c9c7e2e9f74b53db0617fdfcfe42a413e54a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.04245223640383042,
+  "scores": {
+    "v_measure": 0.04245223640383042,
+    "ari": 0.02807781324694582,
+    "v_measure_per_seed": [
+      0.007508192804915802,
+      0.06003463888280708,
+      0.05997296770681152,
+      0.06003463888280708,
+      0.06003463888280708,
+      0.05997296770681152,
+      0.05997296770681152,
+      0.007508192804915802,
+      0.026031954536116394,
+      0.023451204123500363
+    ],
+    "ari_per_seed": [
+      0.00388162803316415,
+      0.03811677963831907,
+      0.03754772553044321,
+      0.03811677963831907,
+      0.03811677963831907,
+      0.03754772553044321,
+      0.03754772553044321,
+      0.00388162803316415,
+      0.024488623299255684,
+      0.021532737597587375
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 28.44361485700938,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T06:58:54+00:00"
+}

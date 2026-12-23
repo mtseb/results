@@ -1,0 +1,48 @@
+{
+  "task_name": "MoteStrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MoteStrain",
+  "dataset_revision": "zenodo:11197817",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6836499272045847,
+  "scores": {
+    "v_measure": 0.6836499272045847,
+    "ari": 0.7411506080184707,
+    "v_measure_per_seed": [
+      0.6864372199153648,
+      0.6829531040268896,
+      0.6829531040268896,
+      0.6864372199153648,
+      0.6829531040268896,
+      0.6829531040268896,
+      0.6829531040268896,
+      0.6829531040268896,
+      0.6829531040268896,
+      0.6829531040268896
+    ],
+    "ari_per_seed": [
+      0.7411502583229418,
+      0.741150695442353,
+      0.741150695442353,
+      0.7411502583229418,
+      0.741150695442353,
+      0.741150695442353,
+      0.741150695442353,
+      0.741150695442353,
+      0.741150695442353,
+      0.741150695442353
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.797641092998674,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:11:10+00:00"
+}

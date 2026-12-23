@@ -1,0 +1,35 @@
+{
+  "task_name": "Genesis-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "Genesis-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.05026525491698261,
+  "scores": {
+    "vus_pr": 0.05026525491698261,
+    "auc_pr": 0.04790648559091182,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "001_Genesis_id_1_Sensor_tr_4055_1st_15538.csv": {
+        "vus_pr": 0.05026525491698261,
+        "auc_pr": 0.04790648559091182,
+        "period": 12.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 19.990588179999577,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T00:22:48+00:00"
+}

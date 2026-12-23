@@ -1,0 +1,24 @@
+{
+  "task_name": "ShapesAllClassification",
+  "task_type": "Classification",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.8866666666666667,
+  "scores": {
+    "accuracy": 0.8866666666666667,
+    "f1_macro": 0.8827448388658846
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.458381634001853,
+  "hardware": {
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:08:49+00:00"
+}

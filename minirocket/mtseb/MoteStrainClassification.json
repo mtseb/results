@@ -1,0 +1,24 @@
+{
+  "task_name": "MoteStrainClassification",
+  "task_type": "Classification",
+  "dataset_name": "MoteStrain",
+  "dataset_revision": "zenodo:11197817",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.9241214057507987,
+  "scores": {
+    "accuracy": 0.9241214057507987,
+    "f1_macro": 0.9235202545295312
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.5157963260135148,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:11:06+00:00"
+}

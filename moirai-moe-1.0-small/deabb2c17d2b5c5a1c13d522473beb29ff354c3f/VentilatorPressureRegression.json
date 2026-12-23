@@ -1,0 +1,25 @@
+{
+  "task_name": "VentilatorPressureRegression",
+  "task_type": "Regression",
+  "dataset_name": "VentilatorPressure",
+  "dataset_revision": "zenodo:11236769",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.7647737218248674,
+  "scores": {
+    "r2": 0.7647737218248674,
+    "rmse": 1.5216781486932138,
+    "alpha": 10.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 559.8956746310068,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T08:17:54+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "LargeKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "LargeKitchenAppliances",
+  "dataset_revision": "zenodo:11197689",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.11439359762259346,
+  "scores": {
+    "v_measure": 0.11439359762259346,
+    "ari": 0.08332185477666601,
+    "v_measure_per_seed": [
+      0.12461789177500185,
+      0.06259409093992375,
+      0.1165740636372007,
+      0.12461789177500182,
+      0.11657406363720071,
+      0.1165740636372007,
+      0.12461789177500185,
+      0.11657406363720071,
+      0.1165740636372007,
+      0.12461789177500185
+    ],
+    "ari_per_seed": [
+      0.0902055130621719,
+      0.04899796650077594,
+      0.0846797058034393,
+      0.0902055130621719,
+      0.0846797058034393,
+      0.0846797058034393,
+      0.0902055130621719,
+      0.0846797058034393,
+      0.0846797058034393,
+      0.0902055130621719
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.45488512300016737,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T00:04:44+00:00"
+}

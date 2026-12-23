@@ -1,0 +1,35 @@
+{
+  "task_name": "CATSv2-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "CATSv2-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "chronos-t5-large",
+  "model_revision": "0e46c9c7e2e9f74b53db0617fdfcfe42a413e54a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.1506728646689661,
+  "scores": {
+    "vus_pr": 0.1506728646689661,
+    "auc_pr": 0.3542409675520311,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "286_CATSv2_id_1_Sensor_tr_17792_1st_17892.csv": {
+        "vus_pr": 0.1506728646689661,
+        "auc_pr": 0.3542409675520311,
+        "period": 134.0,
+        "window": 268.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 167.9143702260335,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T07:16:35+00:00"
+}

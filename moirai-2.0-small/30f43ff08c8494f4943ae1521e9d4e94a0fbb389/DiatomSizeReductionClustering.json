@@ -1,0 +1,48 @@
+{
+  "task_name": "DiatomSizeReductionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "DiatomSizeReduction",
+  "dataset_revision": "zenodo:11186365",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.7713450935266342,
+  "scores": {
+    "v_measure": 0.7713450935266342,
+    "ari": 0.7760110344318873,
+    "v_measure_per_seed": [
+      0.7816734607290305,
+      0.7930099002425403,
+      0.7244685063137456,
+      0.8089503656560555,
+      0.7816734607290305,
+      0.7322820783227496,
+      0.7865895665566643,
+      0.7250910007508504,
+      0.7924798684191835,
+      0.7872327275464908
+    ],
+    "ari_per_seed": [
+      0.7906428629688785,
+      0.7961225410685879,
+      0.7347233301089916,
+      0.8021800472268702,
+      0.7906428629688785,
+      0.7437485318158291,
+      0.7918183946868976,
+      0.7222368951035926,
+      0.7931035651876144,
+      0.7948913131827331
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.18340981400024248,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T23:57:43+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "SemgHandGenderCh2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SemgHandGenderCh2",
+  "dataset_revision": "zenodo:11198193",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.03720739018043841,
+  "scores": {
+    "v_measure": 0.03720739018043841,
+    "ari": 0.07446012262390539,
+    "v_measure_per_seed": [
+      0.041767794698404796,
+      0.041767794698404796,
+      0.041767794698404796,
+      0.02871136853771071,
+      0.041767794698404796,
+      0.041767794698404796,
+      0.02871136853771071,
+      0.02871136853771071,
+      0.03533302800082318,
+      0.041767794698404796
+    ],
+    "ari_per_seed": [
+      0.07657708332571277,
+      0.07657708332571277,
+      0.07657708332571277,
+      0.06883558813111156,
+      0.07657708332571277,
+      0.07657708332571277,
+      0.06883558813111156,
+      0.06883558813111156,
+      0.07863196189144256,
+      0.07657708332571277
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.858379128971137,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:11:12+00:00"
+}

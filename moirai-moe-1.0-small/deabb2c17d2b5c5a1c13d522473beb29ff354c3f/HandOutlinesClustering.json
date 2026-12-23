@@ -1,0 +1,48 @@
+{
+  "task_name": "HandOutlinesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "HandOutlines",
+  "dataset_revision": "zenodo:11197528",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.07069159733183383,
+  "scores": {
+    "v_measure": 0.07069159733183383,
+    "ari": 0.12196566763581784,
+    "v_measure_per_seed": [
+      0.07531574919132654,
+      0.07531574919132654,
+      0.06606744547234113,
+      0.07531574919132654,
+      0.06606744547234113,
+      0.07531574919132654,
+      0.07531574919132654,
+      0.06606744547234113,
+      0.06606744547234113,
+      0.06606744547234113
+    ],
+    "ari_per_seed": [
+      0.13084622254325118,
+      0.13084622254325118,
+      0.1130851127283845,
+      0.13084622254325118,
+      0.1130851127283845,
+      0.13084622254325118,
+      0.13084622254325118,
+      0.1130851127283845,
+      0.1130851127283845,
+      0.1130851127283845
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.32429807796143,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:11:38+00:00"
+}

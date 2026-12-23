@@ -1,0 +1,25 @@
+{
+  "task_name": "VentilatorPressureRegression",
+  "task_type": "Regression",
+  "dataset_name": "VentilatorPressure",
+  "dataset_revision": "zenodo:11236769",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.9166252905205521,
+  "scores": {
+    "r2": 0.9166252905205521,
+    "rmse": 0.9059350289781671,
+    "alpha": 100.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 5076.532878956001,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.14.11",
+    "device": "cpu"
+  },
+  "date": "2026-12-23T00:47:10+00:00"
+}

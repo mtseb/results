@@ -1,3 +1,10 @@
 # MTSEB results
 
-This snapshot contains 38 models with all 159 tasks and two partial runs. MiniRocket has 88 of 159 tasks and patchtst-fm-r2 has 84 of 159. Exclude partial runs from full benchmark rankings.
+40 models have results for all 159 tasks. Four more have partial results and are excluded from full benchmark rankings.
+
+| Model | Completed tasks |
+| --- | ---: |
+| chronos-t5-large | 157/159 |
+| minirocket | 156/159 |
+| moirai-moe-1.0-small | 141/159 |
+| patchtst-fm-r2 | 84/159 |

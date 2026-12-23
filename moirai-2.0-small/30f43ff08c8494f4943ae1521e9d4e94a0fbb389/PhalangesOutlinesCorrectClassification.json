@@ -1,0 +1,24 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClassification",
+  "task_type": "Classification",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.7867132867132867,
+  "scores": {
+    "accuracy": 0.7867132867132867,
+    "f1_macro": 0.7622941264633882
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.408860065999761,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T23:46:19+00:00"
+}

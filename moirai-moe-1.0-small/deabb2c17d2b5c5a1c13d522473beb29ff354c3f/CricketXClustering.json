@@ -1,0 +1,48 @@
+{
+  "task_name": "CricketXClustering",
+  "task_type": "Clustering",
+  "dataset_name": "CricketX",
+  "dataset_revision": "zenodo:11186304",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.3062186454143757,
+  "scores": {
+    "v_measure": 0.3062186454143757,
+    "ari": 0.1228942371533009,
+    "v_measure_per_seed": [
+      0.32404535656901484,
+      0.32508310335784385,
+      0.34524235658401514,
+      0.3621635084476472,
+      0.27100783140256157,
+      0.28484147010908784,
+      0.2863670349218893,
+      0.2803790855551375,
+      0.2821860469604239,
+      0.30087066023613573
+    ],
+    "ari_per_seed": [
+      0.13497256499523946,
+      0.13080914999289514,
+      0.14753358276186548,
+      0.16811563623691503,
+      0.0987144734185376,
+      0.09951816367421266,
+      0.12018571974435661,
+      0.10721675386516782,
+      0.10026020583276843,
+      0.12161612101105096
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0849578740308061,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:04:08+00:00"
+}

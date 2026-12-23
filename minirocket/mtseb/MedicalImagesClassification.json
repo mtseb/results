@@ -1,0 +1,24 @@
+{
+  "task_name": "MedicalImagesClassification",
+  "task_type": "Classification",
+  "dataset_name": "MedicalImages",
+  "dataset_revision": "zenodo:11197752",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.8039473684210526,
+  "scores": {
+    "accuracy": 0.8039473684210526,
+    "f1_macro": 0.7532593779109468
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.948718515981454,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:11:18+00:00"
+}

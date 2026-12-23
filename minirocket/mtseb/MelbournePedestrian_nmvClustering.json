@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.4837118103164452,
+  "scores": {
+    "v_measure": 0.4837118103164452,
+    "ari": 0.3644718032793561,
+    "v_measure_per_seed": [
+      0.47154349791173067,
+      0.48778384536673974,
+      0.4827093980136167,
+      0.5040114224222205,
+      0.4868537012791209,
+      0.4898103691840151,
+      0.49210517492426215,
+      0.4649302970997428,
+      0.4546353100400076,
+      0.502735086922996
+    ],
+    "ari_per_seed": [
+      0.36432493766291496,
+      0.3681112281888455,
+      0.36427412000605824,
+      0.39303955981963373,
+      0.367822783232448,
+      0.372541191376236,
+      0.3743213613046021,
+      0.3225764113389938,
+      0.32499958861255174,
+      0.392706851251277
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 17.772525740991114,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:08:19+00:00"
+}

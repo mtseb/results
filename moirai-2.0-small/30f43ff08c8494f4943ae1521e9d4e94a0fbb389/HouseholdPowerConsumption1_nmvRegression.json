@@ -1,0 +1,25 @@
+{
+  "task_name": "HouseholdPowerConsumption1_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "HouseholdPowerConsumption1_nmv",
+  "dataset_revision": "zenodo:18484579",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.8364192003510735,
+  "scores": {
+    "r2": 0.8364192003510735,
+    "rmse": 208.85853761404468,
+    "alpha": 316.22776601683796
+  },
+  "leakage": "unseen",
+  "evaluation_time": 7.739180339000086,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T00:05:40+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "DiatomSizeReductionClustering",
+  "task_type": "Clustering",
+  "dataset_name": "DiatomSizeReduction",
+  "dataset_revision": "zenodo:11186365",
+  "model_name": "chronos-t5-large",
+  "model_revision": "0e46c9c7e2e9f74b53db0617fdfcfe42a413e54a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.20624614785453949,
+  "scores": {
+    "v_measure": 0.20624614785453949,
+    "ari": 0.1382130565991644,
+    "v_measure_per_seed": [
+      0.21655771538362537,
+      0.19805377587872167,
+      0.24342381134687016,
+      0.19842147823314854,
+      0.2086762156559721,
+      0.19687332202963315,
+      0.23925685922316045,
+      0.19484103861952184,
+      0.12293345082787135,
+      0.24342381134687022
+    ],
+    "ari_per_seed": [
+      0.15378263830297248,
+      0.11836879414099599,
+      0.18449478571552508,
+      0.12811879128963355,
+      0.14774499585119738,
+      0.1258851045944011,
+      0.14698487121396256,
+      0.11804839114041125,
+      0.07420740802701994,
+      0.18449478571552508
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 14.058974296000088,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T05:01:34+00:00"
+}

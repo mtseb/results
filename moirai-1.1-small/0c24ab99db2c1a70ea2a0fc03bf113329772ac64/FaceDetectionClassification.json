@@ -1,0 +1,24 @@
+{
+  "task_name": "FaceDetectionClassification",
+  "task_type": "Classification",
+  "dataset_name": "FaceDetection",
+  "dataset_revision": "zenodo:11206216",
+  "model_name": "moirai-1.1-small",
+  "model_revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.5621452894438138,
+  "scores": {
+    "accuracy": 0.5621452894438138,
+    "f1_macro": 0.5614231085066317
+  },
+  "leakage": "unseen",
+  "evaluation_time": 538.0860661350307,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T00:58:31+00:00"
+}

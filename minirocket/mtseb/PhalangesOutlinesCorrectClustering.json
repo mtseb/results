@@ -1,0 +1,48 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.02060080202556658,
+  "scores": {
+    "v_measure": 0.02060080202556658,
+    "ari": 0.0454447596785577,
+    "v_measure_per_seed": [
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658,
+      0.02060080202556658
+    ],
+    "ari_per_seed": [
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769,
+      0.04544475967855769
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.1852231489901897,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:09:17+00:00"
+}

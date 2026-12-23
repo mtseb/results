@@ -1,0 +1,24 @@
+{
+  "task_name": "LibrasClassification",
+  "task_type": "Classification",
+  "dataset_name": "Libras",
+  "dataset_revision": "zenodo:11206239",
+  "model_name": "chronos-t5-large",
+  "model_revision": "0e46c9c7e2e9f74b53db0617fdfcfe42a413e54a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.8777777777777778,
+  "scores": {
+    "accuracy": 0.8777777777777778,
+    "f1_macro": 0.8773285213801798
+  },
+  "leakage": "unseen",
+  "evaluation_time": 12.11803608899936,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T04:08:15+00:00"
+}

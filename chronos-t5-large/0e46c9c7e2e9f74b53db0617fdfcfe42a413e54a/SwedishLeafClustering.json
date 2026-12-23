@@ -1,0 +1,48 @@
+{
+  "task_name": "SwedishLeafClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SwedishLeaf",
+  "dataset_revision": "zenodo:11198315",
+  "model_name": "chronos-t5-large",
+  "model_revision": "0e46c9c7e2e9f74b53db0617fdfcfe42a413e54a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6649995008037372,
+  "scores": {
+    "v_measure": 0.6649995008037372,
+    "ari": 0.4561374624132178,
+    "v_measure_per_seed": [
+      0.6586712081175986,
+      0.6779432568697015,
+      0.6644133338331532,
+      0.6584905185678539,
+      0.6318985311839735,
+      0.6529118458752156,
+      0.6948735437791197,
+      0.6424557819671,
+      0.6586886136086942,
+      0.7096483742349617
+    ],
+    "ari_per_seed": [
+      0.445923984746932,
+      0.48694365235148157,
+      0.45267412403442703,
+      0.4531648109705065,
+      0.39638466694245716,
+      0.40758605000688314,
+      0.515584435437817,
+      0.41720383123535476,
+      0.4302142369379661,
+      0.5556948314683527
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 10.009893960988848,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T00:11:37+00:00"
+}

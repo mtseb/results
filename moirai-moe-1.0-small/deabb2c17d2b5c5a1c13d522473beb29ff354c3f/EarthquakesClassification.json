@@ -1,0 +1,24 @@
+{
+  "task_name": "EarthquakesClassification",
+  "task_type": "Classification",
+  "dataset_name": "Earthquakes",
+  "dataset_revision": "zenodo:11186659",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.7122302158273381,
+  "scores": {
+    "accuracy": 0.7122302158273381,
+    "f1_macro": 0.512280701754386
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0975482609937899,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:08:55+00:00"
+}

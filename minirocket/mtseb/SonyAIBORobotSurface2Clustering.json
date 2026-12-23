@@ -1,0 +1,48 @@
+{
+  "task_name": "SonyAIBORobotSurface2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SonyAIBORobotSurface2",
+  "dataset_revision": "zenodo:11198290",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.25685961625054815,
+  "scores": {
+    "v_measure": 0.25685961625054815,
+    "ari": 0.3372711713633744,
+    "v_measure_per_seed": [
+      0.2549362099867673,
+      0.2549362099867673,
+      0.2549362099867673,
+      0.2549362099867673,
+      0.26078556628452976,
+      0.2549362099867673,
+      0.2624715600290507,
+      0.2549362099867673,
+      0.2549362099867673,
+      0.26078556628452976
+    ],
+    "ari_per_seed": [
+      0.3355366157797378,
+      0.3355366157797378,
+      0.3355366157797378,
+      0.3355366157797378,
+      0.340503512361808,
+      0.3355366157797378,
+      0.3429483784519636,
+      0.3355366157797378,
+      0.3355366157797378,
+      0.340503512361808
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.5036949010100216,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:09:06+00:00"
+}

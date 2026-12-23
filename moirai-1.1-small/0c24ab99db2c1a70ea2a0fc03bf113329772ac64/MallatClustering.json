@@ -1,0 +1,48 @@
+{
+  "task_name": "MallatClustering",
+  "task_type": "Clustering",
+  "dataset_name": "Mallat",
+  "dataset_revision": "zenodo:11197731",
+  "model_name": "moirai-1.1-small",
+  "model_revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6904676521854595,
+  "scores": {
+    "v_measure": 0.6904676521854595,
+    "ari": 0.5656102429627221,
+    "v_measure_per_seed": [
+      0.7215340228023128,
+      0.6651644027341013,
+      0.7225282336719556,
+      0.6935698322146385,
+      0.6947054613383987,
+      0.670491079576595,
+      0.6472057927295679,
+      0.725287329242331,
+      0.6956934128792346,
+      0.668496954665459
+    ],
+    "ari_per_seed": [
+      0.6285092098915122,
+      0.5155654277203721,
+      0.6315515549995201,
+      0.5592878235101584,
+      0.5607011574259043,
+      0.5223327219332534,
+      0.5087448480356183,
+      0.6374699322491288,
+      0.571188768957267,
+      0.5207509849044867
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.8782814239966683,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T23:49:59+00:00"
+}

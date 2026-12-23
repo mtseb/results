@@ -1,0 +1,24 @@
+{
+  "task_name": "ShapesAllClassification",
+  "task_type": "Classification",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.8166666666666667,
+  "scores": {
+    "accuracy": 0.8166666666666667,
+    "f1_macro": 0.8131909225354843
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.8020021530001031,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T00:04:42+00:00"
+}

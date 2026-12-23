@@ -1,0 +1,24 @@
+{
+  "task_name": "InlineSkateClassification",
+  "task_type": "Classification",
+  "dataset_name": "InlineSkate",
+  "dataset_revision": "zenodo:11197575",
+  "model_name": "moirai-1.1-small",
+  "model_revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.37636363636363634,
+  "scores": {
+    "accuracy": 0.37636363636363634,
+    "f1_macro": 0.3823827659355583
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.2668676130124368,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T23:50:45+00:00"
+}

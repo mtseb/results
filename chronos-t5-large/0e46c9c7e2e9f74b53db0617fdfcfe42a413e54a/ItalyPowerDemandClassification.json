@@ -1,0 +1,24 @@
+{
+  "task_name": "ItalyPowerDemandClassification",
+  "task_type": "Classification",
+  "dataset_name": "ItalyPowerDemand",
+  "dataset_revision": "zenodo:11197656",
+  "model_name": "chronos-t5-large",
+  "model_revision": "0e46c9c7e2e9f74b53db0617fdfcfe42a413e54a",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.8882410106899903,
+  "scores": {
+    "accuracy": 0.8882410106899903,
+    "f1_macro": 0.8882068025360008
+  },
+  "leakage": "unseen",
+  "evaluation_time": 11.928947500011418,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T04:04:56+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "InlineSkateClustering",
+  "task_type": "Clustering",
+  "dataset_name": "InlineSkate",
+  "dataset_revision": "zenodo:11197575",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.07932114318435589,
+  "scores": {
+    "v_measure": 0.07932114318435589,
+    "ari": 0.033305091372108436,
+    "v_measure_per_seed": [
+      0.0828658876220915,
+      0.06627042533893156,
+      0.08361364775995425,
+      0.08601410920961908,
+      0.10017033559459475,
+      0.08801622643313797,
+      0.08013841826268966,
+      0.05993046799848165,
+      0.07036602259968323,
+      0.07582589102437524
+    ],
+    "ari_per_seed": [
+      0.031875767904377586,
+      0.029535095425649527,
+      0.03392374957068636,
+      0.03578632199873166,
+      0.04258044875076244,
+      0.039080114669192714,
+      0.03340571488936706,
+      0.02446396028123031,
+      0.030268587262023795,
+      0.032131152969062896
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.101510506006889,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:11:25+00:00"
+}

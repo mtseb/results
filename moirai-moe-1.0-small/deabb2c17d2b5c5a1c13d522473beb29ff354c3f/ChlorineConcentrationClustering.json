@@ -1,0 +1,48 @@
+{
+  "task_name": "ChlorineConcentrationClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ChlorineConcentration",
+  "dataset_revision": "zenodo:11186229",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.0037697961188454974,
+  "scores": {
+    "v_measure": 0.0037697961188454974,
+    "ari": 0.0029632785556752755,
+    "v_measure_per_seed": [
+      0.004912432626731061,
+      0.004912432626731061,
+      0.004902292397860814,
+      0.0011480934273834739,
+      0.004858438266971183,
+      0.004902292397860814,
+      0.004902292397860814,
+      0.0011480934273834739,
+      0.0011480934273834739,
+      0.004863500192288808
+    ],
+    "ari_per_seed": [
+      0.0034289055409263,
+      0.0034289055409263,
+      0.0034912923444434477,
+      0.0017873810600469895,
+      0.003476042095248308,
+      0.0034912923444434477,
+      0.0034912923444434477,
+      0.0017873810600469895,
+      0.0017873810600469895,
+      0.0034629121661805384
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 13.557703559999936,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T08:59:38+00:00"
+}

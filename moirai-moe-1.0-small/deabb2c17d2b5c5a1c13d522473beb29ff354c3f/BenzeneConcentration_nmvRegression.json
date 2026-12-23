@@ -1,0 +1,25 @@
+{
+  "task_name": "BenzeneConcentration_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "BenzeneConcentration_nmv",
+  "dataset_revision": "zenodo:21871727",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.25000712961170957,
+  "scores": {
+    "r2": 0.25000712961170957,
+    "rmse": 6.940896028048885,
+    "alpha": 100.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 298.3451086040004,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T09:09:19+00:00"
+}

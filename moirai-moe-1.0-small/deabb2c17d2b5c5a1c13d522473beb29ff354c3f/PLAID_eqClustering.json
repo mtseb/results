@@ -1,0 +1,48 @@
+{
+  "task_name": "PLAID_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PLAID_eq",
+  "dataset_revision": "zenodo:11197936",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.41888953857313493,
+  "scores": {
+    "v_measure": 0.41888953857313493,
+    "ari": 0.25574829539302113,
+    "v_measure_per_seed": [
+      0.41891677183858395,
+      0.4125940105729554,
+      0.4164270854242822,
+      0.41075807147968474,
+      0.4417225904792514,
+      0.40837070417284405,
+      0.4351663555676936,
+      0.4133485215338708,
+      0.41439227460914413,
+      0.4171990000530388
+    ],
+    "ari_per_seed": [
+      0.258605985862582,
+      0.2616768737434517,
+      0.2526236992153622,
+      0.2505957666921268,
+      0.26882207387383616,
+      0.2563428319750209,
+      0.24600981185586002,
+      0.252697495644371,
+      0.24982542387469783,
+      0.2602829911929022
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.1385901390458457,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:10:51+00:00"
+}

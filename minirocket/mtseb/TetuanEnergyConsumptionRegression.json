@@ -1,0 +1,25 @@
+{
+  "task_name": "TetuanEnergyConsumptionRegression",
+  "task_type": "Regression",
+  "dataset_name": "TetuanEnergyConsumption",
+  "dataset_revision": "zenodo:18734328",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.20782487320408927,
+  "scores": {
+    "r2": 0.20782487320408927,
+    "rmse": 1956.1932798475107,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.5718003869988024,
+  "hardware": {
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T02:43:37+00:00"
+}

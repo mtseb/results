@@ -1,0 +1,48 @@
+{
+  "task_name": "KeplerLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "KeplerLightCurves",
+  "dataset_revision": "zenodo:11218015",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.46820158573832116,
+  "scores": {
+    "v_measure": 0.46820158573832116,
+    "ari": 0.32796864011762156,
+    "v_measure_per_seed": [
+      0.45721403404766836,
+      0.46181135681713165,
+      0.4752424321455679,
+      0.47770392472955825,
+      0.4556516680750807,
+      0.48192064906340915,
+      0.47363704062312434,
+      0.4760193281911691,
+      0.4786411869916938,
+      0.44417423669880873
+    ],
+    "ari_per_seed": [
+      0.304139442029509,
+      0.3225221845998898,
+      0.33058403546561926,
+      0.33754597721070134,
+      0.29894232787575703,
+      0.34956261583812887,
+      0.34912520789613916,
+      0.33061049191012226,
+      0.35394737280669336,
+      0.30270674554365573
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.14400069299154,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:11:53+00:00"
+}

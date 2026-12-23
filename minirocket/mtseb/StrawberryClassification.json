@@ -1,0 +1,24 @@
+{
+  "task_name": "StrawberryClassification",
+  "task_type": "Classification",
+  "dataset_name": "Strawberry",
+  "dataset_revision": "zenodo:11198313",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.981081081081081,
+  "scores": {
+    "accuracy": 0.981081081081081,
+    "f1_macro": 0.9794918086007713
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.9079155300059938,
+  "hardware": {
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:36:25+00:00"
+}

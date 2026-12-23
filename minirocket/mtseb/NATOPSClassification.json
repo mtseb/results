@@ -1,0 +1,24 @@
+{
+  "task_name": "NATOPSClassification",
+  "task_type": "Classification",
+  "dataset_name": "NATOPS",
+  "dataset_revision": "zenodo:11206248",
+  "model_name": "minirocket",
+  "model_revision": "mtseb",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.8666666666666667,
+  "scores": {
+    "accuracy": 0.8666666666666667,
+    "f1_macro": 0.8629860113962011
+  },
+  "leakage": "unseen",
+  "evaluation_time": 21.668608836014755,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cpu"
+  },
+  "date": "2026-12-22T00:08:48+00:00"
+}

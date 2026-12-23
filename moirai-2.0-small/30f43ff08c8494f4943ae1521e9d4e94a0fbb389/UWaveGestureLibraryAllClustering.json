@@ -1,0 +1,48 @@
+{
+  "task_name": "UWaveGestureLibraryAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "moirai-2.0-small",
+  "model_revision": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "mtseb_version": "0.1.0",
+  "code_commit": "f57359e908cf8a793a8662675c6123d132659e7d",
+  "is_code_modified": false,
+  "main_score": 0.34186862558980224,
+  "scores": {
+    "v_measure": 0.34186862558980224,
+    "ari": 0.2512379488230823,
+    "v_measure_per_seed": [
+      0.34010246855890314,
+      0.32342667316151374,
+      0.3855369791832212,
+      0.3437782285163629,
+      0.3274918614480544,
+      0.34149906965945326,
+      0.3641607929492286,
+      0.3244558355502145,
+      0.3481166646004809,
+      0.32011768227058973
+    ],
+    "ari_per_seed": [
+      0.253053194131737,
+      0.21931973791835158,
+      0.3044392838482401,
+      0.25871573539147147,
+      0.24571875172705918,
+      0.2558589217071982,
+      0.28351090486005165,
+      0.22226842787183324,
+      0.2555402021075766,
+      0.2139543286673039
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.816019031999531,
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T00:05:00+00:00"
+}

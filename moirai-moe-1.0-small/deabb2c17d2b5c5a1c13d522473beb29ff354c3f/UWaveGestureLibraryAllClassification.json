@@ -1,0 +1,24 @@
+{
+  "task_name": "UWaveGestureLibraryAllClassification",
+  "task_type": "Classification",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "moirai-moe-1.0-small",
+  "model_revision": "deabb2c17d2b5c5a1c13d522473beb29ff354c3f",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.9081518704634283,
+  "scores": {
+    "accuracy": 0.9081518704634283,
+    "f1_macro": 0.9078011753735923
+  },
+  "leakage": "unseen",
+  "evaluation_time": 10.692282979027368,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T11:09:31+00:00"
+}

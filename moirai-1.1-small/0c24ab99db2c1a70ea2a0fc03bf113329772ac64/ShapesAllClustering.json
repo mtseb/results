@@ -1,0 +1,48 @@
+{
+  "task_name": "ShapesAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "moirai-1.1-small",
+  "model_revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6694360770475817,
+  "scores": {
+    "v_measure": 0.6694360770475817,
+    "ari": 0.24628874016243504,
+    "v_measure_per_seed": [
+      0.6627121807145189,
+      0.662422158296186,
+      0.6784189390660161,
+      0.6827610297453189,
+      0.6646687527814581,
+      0.6705618435392182,
+      0.6741341156341301,
+      0.6750001879441339,
+      0.6572670259449653,
+      0.6664145368098708
+    ],
+    "ari_per_seed": [
+      0.24041204556845633,
+      0.23917564825384066,
+      0.2643550697144083,
+      0.26292018615792895,
+      0.235342468079006,
+      0.2472395407571894,
+      0.26055825174982994,
+      0.25273496303680126,
+      0.2293577917188285,
+      0.23079143658806117
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.1774912539985962,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-22T23:49:36+00:00"
+}
