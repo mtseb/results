@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.33937189292447184,
+  "scores": {
+    "v_measure": 0.33937189292447184,
+    "ari": 0.22842935221175337,
+    "v_measure_per_seed": [
+      0.3373894147462238,
+      0.33648445305325236,
+      0.3377189595110727,
+      0.3379135881284387,
+      0.3390150802134504,
+      0.34170117926608423,
+      0.3381811014945585,
+      0.34581774892870476,
+      0.34066489502926506,
+      0.33883250887366784
+    ],
+    "ari_per_seed": [
+      0.23034074035049623,
+      0.2225862492507044,
+      0.2285471773847449,
+      0.22927554463928845,
+      0.2306910052494291,
+      0.23288082404034754,
+      0.22895907299856777,
+      0.22443633382052577,
+      0.22705070412159628,
+      0.22952587026183352
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 11.370027190016117,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T23:30:55+00:00"
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "MSL-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "MSL-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "a36948dfbb629376730250ab34ab6b958d538ae2",
+  "is_code_modified": false,
+  "main_score": 0.18593807426321876,
+  "scores": {
+    "vus_pr": 0.18593807426321876,
+    "auc_pr": 0.1165017090564036,
+    "n_series": 7,
+    "n_series_skipped": 4,
+    "skipped_series": [
+      "140_MSL_id_1_Sensor_tr_530_1st_630.csv",
+      "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+      "145_MSL_id_6_Sensor_tr_530_1st_630.csv",
+      "148_MSL_id_9_Sensor_tr_883_1st_1238.csv"
+    ],
+    "per_series": {
+      "141_MSL_id_2_Sensor_tr_500_1st_550.csv": {
+        "vus_pr": 0.10023519526466214,
+        "auc_pr": 0.0847025819756507,
+        "period": 85.0,
+        "window": 170.0
+      },
+      "144_MSL_id_5_Sensor_tr_1525_1st_4590.csv": {
+        "vus_pr": 0.23270903947164653,
+        "auc_pr": 0.12234088430653314,
+        "period": 200.0,
+        "window": 400.0
+      },
+      "147_MSL_id_8_Sensor_tr_590_1st_690.csv": {
+        "vus_pr": 0.2248699880533476,
+        "auc_pr": 0.14246166088702694,
+        "period": 125.0,
+        "window": 250.0
+      }
+    }
+  },
+  "leakage": "unknown",
+  "evaluation_time": 2.4559146049432456,
+  "hardware": {
+    "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T13:57:27+00:00"
+}

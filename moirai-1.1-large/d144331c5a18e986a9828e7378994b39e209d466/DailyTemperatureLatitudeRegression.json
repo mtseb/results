@@ -1,0 +1,25 @@
+{
+  "task_name": "DailyTemperatureLatitudeRegression",
+  "task_type": "Regression",
+  "dataset_name": "DailyTemperatureLatitude",
+  "dataset_revision": "zenodo:11235506",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.9440179032065988,
+  "scores": {
+    "r2": 0.9440179032065988,
+    "rmse": 4.994366697897912,
+    "alpha": 31.622776601683793
+  },
+  "leakage": "unseen",
+  "evaluation_time": 160.07483798800968,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T02:00:13+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "task_name": "SolarRadiationAndalusia_nmvRegression",
+  "task_type": "Regression",
+  "dataset_name": "SolarRadiationAndalusia_nmv",
+  "dataset_revision": "zenodo:11236753",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.3060810022403325,
+  "scores": {
+    "r2": 0.3060810022403325,
+    "rmse": 0.6503929084956878,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.834463548031636,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T02:02:48+00:00"
+}

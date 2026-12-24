@@ -1,0 +1,35 @@
+{
+  "task_name": "GECCO-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "GECCO-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.023433410473392424,
+  "scores": {
+    "vus_pr": 0.023433410473392424,
+    "auc_pr": 0.014380046513062655,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "173_GECCO_id_1_Sensor_tr_16165_1st_16265.csv": {
+        "vus_pr": 0.023433410473392424,
+        "auc_pr": 0.014380046513062655,
+        "period": 57.0,
+        "window": 114.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 104.18962430098327,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T16:37:16+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "MixedShapesRegularTrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MixedShapesRegularTrain",
+  "dataset_revision": "zenodo:11197803",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "a36948dfbb629376730250ab34ab6b958d538ae2",
+  "is_code_modified": false,
+  "main_score": 0.3800799186269139,
+  "scores": {
+    "v_measure": 0.3800799186269139,
+    "ari": 0.3193490939337528,
+    "v_measure_per_seed": [
+      0.3858905416788517,
+      0.37367962283562567,
+      0.37367962283562567,
+      0.38515276354941136,
+      0.38589054167885173,
+      0.37367962283562567,
+      0.38589054167885173,
+      0.3736796228356257,
+      0.37736576466181787,
+      0.38589054167885173
+    ],
+    "ari_per_seed": [
+      0.32289051548054437,
+      0.3148915093686852,
+      0.3148915093686852,
+      0.32428571491153146,
+      0.32289051548054437,
+      0.3148915093686852,
+      0.32289051548054437,
+      0.3148915093686852,
+      0.31807712502907876,
+      0.32289051548054437
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 30.438492137938738,
+  "hardware": {
+    "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T13:51:33+00:00"
+}

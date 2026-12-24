@@ -1,0 +1,24 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClassification",
+  "task_type": "Classification",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.7995337995337995,
+  "scores": {
+    "accuracy": 0.7995337995337995,
+    "f1_macro": 0.7862357467321777
+  },
+  "leakage": "unknown",
+  "evaluation_time": 13.732537043979391,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T23:32:56+00:00"
+}

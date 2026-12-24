@@ -1,0 +1,24 @@
+{
+  "task_name": "HeartbeatClassification",
+  "task_type": "Classification",
+  "dataset_name": "Heartbeat",
+  "dataset_revision": "zenodo:11206229",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.7658536585365854,
+  "scores": {
+    "accuracy": 0.7658536585365854,
+    "f1_macro": 0.7083926031294452
+  },
+  "leakage": "unseen",
+  "evaluation_time": 98.55263102403842,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T02:04:35+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "UWaveGestureLibraryAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "a36948dfbb629376730250ab34ab6b958d538ae2",
+  "is_code_modified": false,
+  "main_score": 0.2208338324621642,
+  "scores": {
+    "v_measure": 0.2208338324621642,
+    "ari": 0.12761297306706565,
+    "v_measure_per_seed": [
+      0.22073069250007385,
+      0.22116402258645737,
+      0.2214092286108623,
+      0.22114204207282592,
+      0.21741753144560866,
+      0.22101757611886733,
+      0.2215851574589107,
+      0.22156446434413243,
+      0.22320060391025418,
+      0.21910700557364945
+    ],
+    "ari_per_seed": [
+      0.1282831313288385,
+      0.12867803720858131,
+      0.12841261872123827,
+      0.12863880169015682,
+      0.1287512918197326,
+      0.12398483340958347,
+      0.12916037426324975,
+      0.12835205162979155,
+      0.12443073257906608,
+      0.12743785802041824
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 42.327584818936884,
+  "hardware": {
+    "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T13:50:04+00:00"
+}

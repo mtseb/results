@@ -1,0 +1,74 @@
+{
+  "task_name": "MSL-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "MSL-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.3053939223665425,
+  "scores": {
+    "vus_pr": 0.3053939223665425,
+    "auc_pr": 0.2731682472104949,
+    "n_series": 14,
+    "n_series_skipped": 8,
+    "skipped_series": [
+      "002_MSL_id_1_Sensor_tr_500_1st_900.csv",
+      "003_MSL_id_2_Sensor_tr_883_1st_1238.csv",
+      "005_MSL_id_4_Sensor_tr_855_1st_2700.csv",
+      "007_MSL_id_6_Sensor_tr_980_1st_3550.csv",
+      "010_MSL_id_9_Sensor_tr_554_1st_1172.csv",
+      "012_MSL_id_11_Sensor_tr_539_1st_940.csv",
+      "013_MSL_id_12_Sensor_tr_554_1st_1200.csv",
+      "017_MSL_id_16_Sensor_tr_512_1st_1850.csv"
+    ],
+    "per_series": {
+      "006_MSL_id_5_Sensor_tr_1150_1st_1250.csv": {
+        "vus_pr": 0.08289075796223883,
+        "auc_pr": 0.07813145667876671,
+        "period": 23.0,
+        "window": 46.0
+      },
+      "008_MSL_id_7_Sensor_tr_656_1st_1630.csv": {
+        "vus_pr": 0.46021688444623293,
+        "auc_pr": 0.4112699237699238,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "009_MSL_id_8_Sensor_tr_714_1st_1390.csv": {
+        "vus_pr": 0.647055402175949,
+        "auc_pr": 0.542,
+        "period": 125.0,
+        "window": 250.0
+      },
+      "014_MSL_id_13_Sensor_tr_1525_1st_4575.csv": {
+        "vus_pr": 0.07743006714836344,
+        "auc_pr": 0.0609490025816269,
+        "period": 194.0,
+        "window": 388.0
+      },
+      "015_MSL_id_14_Sensor_tr_575_1st_1250.csv": {
+        "vus_pr": 0.20671680924096875,
+        "auc_pr": 0.2005495069100666,
+        "period": 18.0,
+        "window": 36.0
+      },
+      "016_MSL_id_15_Sensor_tr_500_1st_780.csv": {
+        "vus_pr": 0.3580536132255021,
+        "auc_pr": 0.3461095933225851,
+        "period": 7.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 130.5220656869933,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T02:19:30+00:00"
+}

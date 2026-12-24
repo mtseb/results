@@ -1,0 +1,25 @@
+{
+  "task_name": "PhosphorusConcentrationRegression",
+  "task_type": "Regression",
+  "dataset_name": "PhosphorusConcentration",
+  "dataset_revision": "zenodo:11236716",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.5467618432887703,
+  "scores": {
+    "r2": 0.5467618432887703,
+    "rmse": 17.468537532895624,
+    "alpha": 3.1622776601683795
+  },
+  "leakage": "unseen",
+  "evaluation_time": 41.88475806399947,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T02:16:27+00:00"
+}

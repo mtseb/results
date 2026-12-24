@@ -1,0 +1,48 @@
+{
+  "task_name": "ElectricDevicesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ElectricDevices",
+  "dataset_revision": "zenodo:11190880",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.2675781707143813,
+  "scores": {
+    "v_measure": 0.2675781707143813,
+    "ari": 0.1683520737883614,
+    "v_measure_per_seed": [
+      0.25831138116756136,
+      0.27039415547721357,
+      0.27039415547721357,
+      0.2632702245870125,
+      0.27058133267277334,
+      0.2705813326727733,
+      0.2702249298300353,
+      0.27046964727259987,
+      0.2706258795028884,
+      0.2609286684837409
+    ],
+    "ari_per_seed": [
+      0.16369761888298373,
+      0.16874882781929745,
+      0.16874882781929745,
+      0.16615626712127385,
+      0.16896769470584083,
+      0.16896769470584083,
+      0.16888644764960878,
+      0.16890882224049836,
+      0.16883601336191564,
+      0.17160252357705705
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 21.657202998001594,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T01:15:18+00:00"
+}

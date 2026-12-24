@@ -1,0 +1,25 @@
+{
+  "task_name": "NewsHeadlineSentimentRegression",
+  "task_type": "Regression",
+  "dataset_name": "NewsHeadlineSentiment",
+  "dataset_revision": "zenodo:18485036",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": -0.016461086083926713,
+  "scores": {
+    "r2": -0.016461086083926713,
+    "rmse": 0.14340848069713732,
+    "alpha": 1000.0
+  },
+  "leakage": "unknown",
+  "evaluation_time": 1753.8808556930162,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T00:17:14+00:00"
+}

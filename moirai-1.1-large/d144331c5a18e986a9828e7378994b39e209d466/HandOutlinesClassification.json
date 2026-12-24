@@ -1,0 +1,24 @@
+{
+  "task_name": "HandOutlinesClassification",
+  "task_type": "Classification",
+  "dataset_name": "HandOutlines",
+  "dataset_revision": "zenodo:11197528",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.9351351351351351,
+  "scores": {
+    "accuracy": 0.9351351351351351,
+    "f1_macro": 0.9298001517834555
+  },
+  "leakage": "unseen",
+  "evaluation_time": 22.846609780972358,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T02:15:38+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "task_name": "ScreenTypeClassification",
+  "task_type": "Classification",
+  "dataset_name": "ScreenType",
+  "dataset_revision": "zenodo:11198182",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "a36948dfbb629376730250ab34ab6b958d538ae2",
+  "is_code_modified": false,
+  "main_score": 0.5173333333333333,
+  "scores": {
+    "accuracy": 0.5173333333333333,
+    "f1_macro": 0.5165819789070335
+  },
+  "leakage": "unknown",
+  "evaluation_time": 7.182766926009208,
+  "hardware": {
+    "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T13:47:25+00:00"
+}

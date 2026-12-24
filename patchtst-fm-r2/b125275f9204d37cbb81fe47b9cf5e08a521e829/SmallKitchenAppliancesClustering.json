@@ -1,0 +1,48 @@
+{
+  "task_name": "SmallKitchenAppliancesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SmallKitchenAppliances",
+  "dataset_revision": "zenodo:11198251",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "a36948dfbb629376730250ab34ab6b958d538ae2",
+  "is_code_modified": false,
+  "main_score": 0.19123423971499381,
+  "scores": {
+    "v_measure": 0.19123423971499381,
+    "ari": 0.16971856752438,
+    "v_measure_per_seed": [
+      0.16424916473081377,
+      0.20480664788105343,
+      0.163964212862824,
+      0.1642491647308137,
+      0.2061216793137441,
+      0.2011310549115428,
+      0.20273337455454632,
+      0.20273337455454635,
+      0.20032364645273107,
+      0.2020300771573227
+    ],
+    "ari_per_seed": [
+      0.12323904095027144,
+      0.1865133803279853,
+      0.12192149598841344,
+      0.12323904095027144,
+      0.19697347045784144,
+      0.19002875556326224,
+      0.1916661774941509,
+      0.1916661774941509,
+      0.18866950206162852,
+      0.18326863395582424
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 3.597736224066466,
+  "hardware": {
+    "platform": "Linux-5.4.0-216-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T13:47:32+00:00"
+}

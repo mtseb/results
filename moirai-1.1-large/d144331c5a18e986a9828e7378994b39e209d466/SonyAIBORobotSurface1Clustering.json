@@ -1,0 +1,48 @@
+{
+  "task_name": "SonyAIBORobotSurface1Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SonyAIBORobotSurface1",
+  "dataset_revision": "zenodo:11198277",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.4388726494481315,
+  "scores": {
+    "v_measure": 0.4388726494481315,
+    "ari": 0.4530250158921267,
+    "v_measure_per_seed": [
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314,
+      0.4388726494481314
+    ],
+    "ari_per_seed": [
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267,
+      0.4530250158921267
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.3287442449945956,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T01:06:40+00:00"
+}

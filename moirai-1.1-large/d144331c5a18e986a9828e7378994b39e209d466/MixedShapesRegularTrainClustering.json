@@ -1,0 +1,48 @@
+{
+  "task_name": "MixedShapesRegularTrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MixedShapesRegularTrain",
+  "dataset_revision": "zenodo:11197803",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.24880664617856638,
+  "scores": {
+    "v_measure": 0.24880664617856638,
+    "ari": 0.19201880046611458,
+    "v_measure_per_seed": [
+      0.25057131511502523,
+      0.24725730291533754,
+      0.24724109046982026,
+      0.25057131511502523,
+      0.2504460685914308,
+      0.24724109046982032,
+      0.25057131511502523,
+      0.24645491977379475,
+      0.24714072910535934,
+      0.25057131511502523
+    ],
+    "ari_per_seed": [
+      0.19279278022892807,
+      0.190112585770472,
+      0.19200743209273935,
+      0.19279278022892807,
+      0.1923769132024251,
+      0.19200743209273935,
+      0.19279278022892807,
+      0.19103622868322778,
+      0.19147629190383,
+      0.19279278022892807
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 21.480455258046277,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T02:09:21+00:00"
+}

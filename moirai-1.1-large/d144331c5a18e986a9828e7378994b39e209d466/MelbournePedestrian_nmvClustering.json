@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "moirai-1.1-large",
+  "model_revision": "d144331c5a18e986a9828e7378994b39e209d466",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.27338144832398087,
+  "scores": {
+    "v_measure": 0.27338144832398087,
+    "ari": 0.1396140375193447,
+    "v_measure_per_seed": [
+      0.2734456683048718,
+      0.2697435611935748,
+      0.27488030875284575,
+      0.27696433350806976,
+      0.27413456281362064,
+      0.27341913292138514,
+      0.2766396558091464,
+      0.26663227147276597,
+      0.2774542593215288,
+      0.27050072914199974
+    ],
+    "ari_per_seed": [
+      0.1348497896925303,
+      0.13153652010214495,
+      0.1536449312831667,
+      0.13843998764999965,
+      0.14199702667965655,
+      0.14126473144583443,
+      0.1388078199498972,
+      0.122849349730686,
+      0.1518060232906244,
+      0.1409441953689067
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 5.479181513946969,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T00:50:40+00:00"
+}

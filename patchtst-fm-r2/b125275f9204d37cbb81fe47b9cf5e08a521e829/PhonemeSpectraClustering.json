@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeSpectraClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhonemeSpectra",
+  "dataset_revision": "zenodo:11206261",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.20139069124313483,
+  "scores": {
+    "v_measure": 0.20139069124313483,
+    "ari": 0.03650931990424711,
+    "v_measure_per_seed": [
+      0.2069765200262284,
+      0.19784524000476258,
+      0.20557881884384488,
+      0.20260548034905335,
+      0.20111251771469726,
+      0.2009099664773239,
+      0.1965545049662904,
+      0.2017754750283145,
+      0.20176452244806473,
+      0.1987838665727682
+    ],
+    "ari_per_seed": [
+      0.03810832777031801,
+      0.03465839828537482,
+      0.03665843197747167,
+      0.0362806659319055,
+      0.036713088381458606,
+      0.03364406301674204,
+      0.03789175971283428,
+      0.03774016162104453,
+      0.037556884105178635,
+      0.03584141824014302
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 342.9464961970225,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T00:26:06+00:00"
+}

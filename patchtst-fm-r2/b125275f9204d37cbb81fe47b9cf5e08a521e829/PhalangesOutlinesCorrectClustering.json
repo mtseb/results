@@ -1,0 +1,48 @@
+{
+  "task_name": "PhalangesOutlinesCorrectClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhalangesOutlinesCorrect",
+  "dataset_revision": "zenodo:11197875",
+  "model_name": "patchtst-fm-r2",
+  "model_revision": "b125275f9204d37cbb81fe47b9cf5e08a521e829",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.008856755001545067,
+  "scores": {
+    "v_measure": 0.008856755001545067,
+    "ari": 0.025445289221556578,
+    "v_measure_per_seed": [
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067,
+      0.008856755001545067
+    ],
+    "ari_per_seed": [
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578,
+      0.025445289221556578
+    ]
+  },
+  "leakage": "unknown",
+  "evaluation_time": 4.524818365985993,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T23:33:00+00:00"
+}
