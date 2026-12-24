@@ -1,0 +1,24 @@
+{
+  "task_name": "StrawberryClassification",
+  "task_type": "Classification",
+  "dataset_name": "Strawberry",
+  "dataset_revision": "zenodo:11198313",
+  "model_name": "moirai-1.1-base",
+  "model_revision": "a0358780de4cdd7ac7963b12ae9985d225d55026",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.9702702702702702,
+  "scores": {
+    "accuracy": 0.9702702702702702,
+    "f1_macro": 0.9676663356504469
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.9213975099846721,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T16:14:48+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "task_name": "Daphnet-UAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "Daphnet-U",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.1899714003496308,
+  "scores": {
+    "vus_pr": 0.1899714003496308,
+    "auc_pr": 0.186456431805001,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "169_Daphnet_id_1_HumanActivity_tr_9693_1st_20732.csv": {
+        "vus_pr": 0.1899714003496308,
+        "auc_pr": 0.186456431805001,
+        "period": 7.0,
+        "window": 32.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.3638283850159496,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T06:10:54+00:00"
+}

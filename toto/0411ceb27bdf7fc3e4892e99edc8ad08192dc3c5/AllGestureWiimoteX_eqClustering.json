@@ -1,0 +1,48 @@
+{
+  "task_name": "AllGestureWiimoteX_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AllGestureWiimoteX_eq",
+  "dataset_revision": "zenodo:11185036",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.27650264259069884,
+  "scores": {
+    "v_measure": 0.27650264259069884,
+    "ari": 0.12053283549731317,
+    "v_measure_per_seed": [
+      0.279894397450231,
+      0.27290377661106857,
+      0.2787050780829559,
+      0.28373981418669936,
+      0.2677546197493483,
+      0.2771563263311143,
+      0.28028706225308914,
+      0.274920681254755,
+      0.2704746184324564,
+      0.2791900515552705
+    ],
+    "ari_per_seed": [
+      0.12758844935586394,
+      0.10743734237276618,
+      0.1304976342424522,
+      0.11332141610832412,
+      0.11291882064404693,
+      0.11676538711054091,
+      0.11839343916059582,
+      0.12813709772993762,
+      0.1201397056995813,
+      0.13012906254902276
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0691557749523781,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:09:24+00:00"
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "MelbournePedestrian_nmvClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MelbournePedestrian_nmv",
+  "dataset_revision": "zenodo:11197762",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.27335666127197394,
+  "scores": {
+    "v_measure": 0.27335666127197394,
+    "ari": 0.16925589167886376,
+    "v_measure_per_seed": [
+      0.2295981708483566,
+      0.24903066565601856,
+      0.2700945667611365,
+      0.2883379191991822,
+      0.3154261715546851,
+      0.3018427435759707,
+      0.2976924023091178,
+      0.26839586767944784,
+      0.2723634071312968,
+      0.24078469800452776
+    ],
+    "ari_per_seed": [
+      0.12194876412549784,
+      0.13588810248569883,
+      0.17149536681979483,
+      0.18750526153960295,
+      0.21030805044647372,
+      0.19206576076809995,
+      0.2063436207128111,
+      0.1606293270322481,
+      0.1615266122054036,
+      0.1448480506530069
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.150289323995821,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:41:10+00:00"
+}

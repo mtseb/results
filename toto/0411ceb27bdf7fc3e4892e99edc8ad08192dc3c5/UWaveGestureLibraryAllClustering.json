@@ -1,0 +1,48 @@
+{
+  "task_name": "UWaveGestureLibraryAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "UWaveGestureLibraryAll",
+  "dataset_revision": "zenodo:11198366",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.2710688283317531,
+  "scores": {
+    "v_measure": 0.2710688283317531,
+    "ari": 0.16035949468576594,
+    "v_measure_per_seed": [
+      0.26964918151887113,
+      0.2695705436898192,
+      0.27215005554059757,
+      0.26843391854572574,
+      0.2740237608253714,
+      0.27451688315535894,
+      0.27038756522403373,
+      0.2679666287113335,
+      0.2678854367916542,
+      0.27610430931476604
+    ],
+    "ari_per_seed": [
+      0.16854338158700277,
+      0.16901700856137233,
+      0.15506538063789113,
+      0.15248170281090587,
+      0.17330662005036054,
+      0.15573334095603938,
+      0.1547122067222844,
+      0.15296063847538777,
+      0.15169858238758407,
+      0.1700760846688311
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 6.564073297951836,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:10:06+00:00"
+}

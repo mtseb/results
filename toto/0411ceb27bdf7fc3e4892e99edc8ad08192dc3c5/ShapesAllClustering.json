@@ -1,0 +1,48 @@
+{
+  "task_name": "ShapesAllClustering",
+  "task_type": "Clustering",
+  "dataset_name": "ShapesAll",
+  "dataset_revision": "zenodo:11198237",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6779870754554455,
+  "scores": {
+    "v_measure": 0.6779870754554455,
+    "ari": 0.2751441437705352,
+    "v_measure_per_seed": [
+      0.6831650381174166,
+      0.667224366463613,
+      0.6874665627709846,
+      0.6817838360533496,
+      0.676782307391733,
+      0.6772195068345709,
+      0.6799483331268484,
+      0.6768424953030161,
+      0.6761785837583463,
+      0.6732597247345756
+    ],
+    "ari_per_seed": [
+      0.2830490287525009,
+      0.2521405257579134,
+      0.2938449202986598,
+      0.27705658998761945,
+      0.277455173394868,
+      0.27745135614216393,
+      0.27785060542847356,
+      0.2634476869343031,
+      0.27465483459400347,
+      0.2744907164148456
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.9613124430179596,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:09:40+00:00"
+}

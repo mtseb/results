@@ -1,0 +1,25 @@
+{
+  "task_name": "VentilatorPressureRegression",
+  "task_type": "Regression",
+  "dataset_name": "VentilatorPressure",
+  "dataset_revision": "zenodo:11236769",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.8046467348765238,
+  "scores": {
+    "r2": 0.8046467348765238,
+    "rmse": 1.3867246095626398,
+    "alpha": 0.31622776601683794
+  },
+  "leakage": "unseen",
+  "evaluation_time": 167.9216532810242,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:51:25+00:00"
+}

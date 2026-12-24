@@ -1,0 +1,25 @@
+{
+  "task_name": "ParkingBirmingham_eqRegression",
+  "task_type": "Regression",
+  "dataset_name": "ParkingBirmingham_eq",
+  "dataset_revision": "zenodo:11236708",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.4032807048642454,
+  "scores": {
+    "r2": 0.4032807048642454,
+    "rmse": 0.18044802419611522,
+    "alpha": 100.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 15.749380177992862,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:30:38+00:00"
+}

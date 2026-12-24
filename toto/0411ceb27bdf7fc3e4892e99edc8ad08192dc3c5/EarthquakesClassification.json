@@ -1,0 +1,24 @@
+{
+  "task_name": "EarthquakesClassification",
+  "task_type": "Classification",
+  "dataset_name": "Earthquakes",
+  "dataset_revision": "zenodo:11186659",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6618705035971223,
+  "scores": {
+    "accuracy": 0.6618705035971223,
+    "f1_macro": 0.5378793237603452
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.49955559795489535,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:09:37+00:00"
+}

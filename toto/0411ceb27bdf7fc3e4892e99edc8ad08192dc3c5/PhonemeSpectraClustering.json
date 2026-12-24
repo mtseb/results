@@ -1,0 +1,48 @@
+{
+  "task_name": "PhonemeSpectraClustering",
+  "task_type": "Clustering",
+  "dataset_name": "PhonemeSpectra",
+  "dataset_revision": "zenodo:11206261",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.17083196746048937,
+  "scores": {
+    "v_measure": 0.17083196746048937,
+    "ari": 0.02368498209453624,
+    "v_measure_per_seed": [
+      0.17017633481232683,
+      0.16950787240214982,
+      0.1715248195090264,
+      0.16823314053448135,
+      0.17666928551511785,
+      0.17247933313158817,
+      0.1677151801643246,
+      0.16945155887549873,
+      0.17038694983743727,
+      0.17217519982294258
+    ],
+    "ari_per_seed": [
+      0.023555423547351968,
+      0.023731368302080356,
+      0.02353821717422865,
+      0.021961824999372846,
+      0.025495905080280688,
+      0.024639885434060923,
+      0.02303604445798753,
+      0.022111089831821078,
+      0.02358742731438792,
+      0.02519263480379044
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 90.2994427359663,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:00:05+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "task_name": "GECCO-MAnomaly",
+  "task_type": "Anomaly",
+  "dataset_name": "GECCO-M",
+  "dataset_revision": "tsb-ad:303dffb",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.058635976535013457,
+  "scores": {
+    "vus_pr": 0.058635976535013457,
+    "auc_pr": 0.07828755743867664,
+    "n_series": 1,
+    "n_series_skipped": 0,
+    "skipped_series": [],
+    "per_series": {
+      "173_GECCO_id_1_Sensor_tr_16165_1st_16265.csv": {
+        "vus_pr": 0.058635976535013457,
+        "auc_pr": 0.07828755743867664,
+        "period": 57.0,
+        "window": 114.0
+      }
+    }
+  },
+  "leakage": "unseen",
+  "evaluation_time": 31.706318272044882,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T06:40:24+00:00"
+}

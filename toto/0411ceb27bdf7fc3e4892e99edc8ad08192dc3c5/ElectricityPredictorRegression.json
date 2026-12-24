@@ -1,0 +1,25 @@
+{
+  "task_name": "ElectricityPredictorRegression",
+  "task_type": "Regression",
+  "dataset_name": "ElectricityPredictor",
+  "dataset_revision": "zenodo:11235530",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": -0.006008478280988383,
+  "scores": {
+    "r2": -0.006008478280988383,
+    "rmse": 515.4493112355983,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.108896989026107,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:57:56+00:00"
+}

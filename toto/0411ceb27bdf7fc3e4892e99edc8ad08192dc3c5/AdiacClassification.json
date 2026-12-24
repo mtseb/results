@@ -1,0 +1,24 @@
+{
+  "task_name": "AdiacClassification",
+  "task_type": "Classification",
+  "dataset_name": "Adiac",
+  "dataset_revision": "zenodo:11179788",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.7774936061381074,
+  "scores": {
+    "accuracy": 0.7774936061381074,
+    "f1_macro": 0.768409492272615
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.250726461003069,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:58:34+00:00"
+}

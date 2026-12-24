@@ -1,0 +1,25 @@
+{
+  "task_name": "FloodModeling1Regression",
+  "task_type": "Regression",
+  "dataset_name": "FloodModeling1",
+  "dataset_revision": "zenodo:18484910",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.2854459787627385,
+  "scores": {
+    "r2": 0.2854459787627385,
+    "rmse": 0.01593261836876848,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.5839126679929905,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:07:30+00:00"
+}

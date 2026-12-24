@@ -1,0 +1,48 @@
+{
+  "task_name": "MixedShapesRegularTrainClustering",
+  "task_type": "Clustering",
+  "dataset_name": "MixedShapesRegularTrain",
+  "dataset_revision": "zenodo:11197803",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.4296169701161273,
+  "scores": {
+    "v_measure": 0.4296169701161273,
+    "ari": 0.3772414768011276,
+    "v_measure_per_seed": [
+      0.4230518735644347,
+      0.422443742338153,
+      0.44438506794274857,
+      0.4323115079138637,
+      0.44292760193589764,
+      0.4212807160351562,
+      0.42363091567128885,
+      0.44257996095002144,
+      0.4228483432080601,
+      0.4207099716016486
+    ],
+    "ari_per_seed": [
+      0.35772757111941134,
+      0.35808615991673404,
+      0.41048502516803026,
+      0.4028659825506049,
+      0.4104409254153721,
+      0.3561026341880383,
+      0.355201950805426,
+      0.40875499595041714,
+      0.35819616790099823,
+      0.354553354996243
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 4.169098118029069,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:10:18+00:00"
+}

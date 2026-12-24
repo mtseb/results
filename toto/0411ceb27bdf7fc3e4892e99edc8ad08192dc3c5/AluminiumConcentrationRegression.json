@@ -1,0 +1,25 @@
+{
+  "task_name": "AluminiumConcentrationRegression",
+  "task_type": "Regression",
+  "dataset_name": "AluminiumConcentration",
+  "dataset_revision": "zenodo:11235367",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.601746347051401,
+  "scores": {
+    "r2": 0.601746347051401,
+    "rmse": 298.45915053654164,
+    "alpha": 31.622776601683793
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.28306408401113,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:11:22+00:00"
+}

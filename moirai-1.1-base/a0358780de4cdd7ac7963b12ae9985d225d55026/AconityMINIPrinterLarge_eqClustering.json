@@ -1,0 +1,48 @@
+{
+  "task_name": "AconityMINIPrinterLarge_eqClustering",
+  "task_type": "Clustering",
+  "dataset_name": "AconityMINIPrinterLarge_eq",
+  "dataset_revision": "zenodo:24305012",
+  "model_name": "moirai-1.1-base",
+  "model_revision": "a0358780de4cdd7ac7963b12ae9985d225d55026",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.0024427940640373803,
+  "scores": {
+    "v_measure": 0.0024427940640373803,
+    "ari": -0.00791062512088647,
+    "v_measure_per_seed": [
+      0.002214797232319794,
+      0.002214797232319794,
+      0.002214797232319794,
+      0.002214797232319794,
+      0.0027847893116137597,
+      0.0027847893116137597,
+      0.0027847893116137597,
+      0.0027847893116137597,
+      0.002214797232319794,
+      0.002214797232319794
+    ],
+    "ari_per_seed": [
+      -0.007489731904031413,
+      -0.007489731904031413,
+      -0.007489731904031413,
+      -0.007489731904031413,
+      -0.008541964946169055,
+      -0.008541964946169055,
+      -0.008541964946169055,
+      -0.008541964946169055,
+      -0.007489731904031413,
+      -0.007489731904031413
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.8261625120067038,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T16:23:41+00:00"
+}

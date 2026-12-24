@@ -1,0 +1,48 @@
+{
+  "task_name": "SwedishLeafClustering",
+  "task_type": "Clustering",
+  "dataset_name": "SwedishLeaf",
+  "dataset_revision": "zenodo:11198315",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6036323957476516,
+  "scores": {
+    "v_measure": 0.6036323957476516,
+    "ari": 0.36640769548259045,
+    "v_measure_per_seed": [
+      0.6174444372027941,
+      0.6094233338682594,
+      0.6068178831085405,
+      0.5960544068627477,
+      0.5936772596882953,
+      0.5975017364982674,
+      0.5841637974196082,
+      0.599811794413931,
+      0.627816513072154,
+      0.6036127953419185
+    ],
+    "ari_per_seed": [
+      0.3678635292543461,
+      0.37575602376489425,
+      0.37750367635672627,
+      0.341342905161887,
+      0.37048462710753105,
+      0.3629449225611957,
+      0.3282858378316995,
+      0.3519991089874456,
+      0.40681507636595854,
+      0.38108124743422045
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.0422500930144452,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:52:06+00:00"
+}

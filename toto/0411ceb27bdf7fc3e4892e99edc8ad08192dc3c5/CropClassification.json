@@ -1,0 +1,24 @@
+{
+  "task_name": "CropClassification",
+  "task_type": "Classification",
+  "dataset_name": "Crop",
+  "dataset_revision": "zenodo:11186344",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.6627380952380952,
+  "scores": {
+    "accuracy": 0.6627380952380952,
+    "f1_macro": 0.6595907940364601
+  },
+  "leakage": "unseen",
+  "evaluation_time": 25.840072606981266,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:42:34+00:00"
+}

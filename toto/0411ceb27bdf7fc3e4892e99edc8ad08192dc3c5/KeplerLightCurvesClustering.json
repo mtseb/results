@@ -1,0 +1,48 @@
+{
+  "task_name": "KeplerLightCurvesClustering",
+  "task_type": "Clustering",
+  "dataset_name": "KeplerLightCurves",
+  "dataset_revision": "zenodo:11218015",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.39429206596576716,
+  "scores": {
+    "v_measure": 0.39429206596576716,
+    "ari": 0.2372018683767724,
+    "v_measure_per_seed": [
+      0.3927813508955886,
+      0.3833486584707363,
+      0.39634761811801117,
+      0.3838840754781771,
+      0.4019975243315537,
+      0.3978158056341537,
+      0.38306861089243444,
+      0.40463966972837984,
+      0.3971340238222124,
+      0.4019033222864246
+    ],
+    "ari_per_seed": [
+      0.23770409419951016,
+      0.23781734776606753,
+      0.2339670696039303,
+      0.23185642288869945,
+      0.23958030105634523,
+      0.23485870250150745,
+      0.23857969367906212,
+      0.24035515162563326,
+      0.2390574041889947,
+      0.2382424962579739
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 3.9040956589742564,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:11:43+00:00"
+}

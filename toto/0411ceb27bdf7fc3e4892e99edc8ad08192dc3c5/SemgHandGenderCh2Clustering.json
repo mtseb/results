@@ -1,0 +1,48 @@
+{
+  "task_name": "SemgHandGenderCh2Clustering",
+  "task_type": "Clustering",
+  "dataset_name": "SemgHandGenderCh2",
+  "dataset_revision": "zenodo:11198193",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.07321327678123397,
+  "scores": {
+    "v_measure": 0.07321327678123397,
+    "ari": 0.08680828901070942,
+    "v_measure_per_seed": [
+      0.0769455970487983,
+      0.0721423772419506,
+      0.0678230933726131,
+      0.08302213950187719,
+      0.08302213950187719,
+      0.0769455970487983,
+      0.06876254397858587,
+      0.0678230933726131,
+      0.0678230933726131,
+      0.0678230933726131
+    ],
+    "ari_per_seed": [
+      0.09468102880524869,
+      0.07493445976047164,
+      0.0657361166911959,
+      0.13288813781338088,
+      0.13288813781338088,
+      0.09468102880524869,
+      0.07506563034457968,
+      0.0657361166911959,
+      0.0657361166911959,
+      0.0657361166911959
+    ]
+  },
+  "leakage": "unseen",
+  "evaluation_time": 1.4577577100135386,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T05:11:07+00:00"
+}

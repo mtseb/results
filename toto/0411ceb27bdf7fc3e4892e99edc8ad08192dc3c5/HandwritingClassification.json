@@ -1,0 +1,24 @@
+{
+  "task_name": "HandwritingClassification",
+  "task_type": "Classification",
+  "dataset_name": "Handwriting",
+  "dataset_revision": "zenodo:11206227",
+  "model_name": "toto",
+  "model_revision": "0411ceb27bdf7fc3e4892e99edc8ad08192dc3c5",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.18470588235294116,
+  "scores": {
+    "accuracy": 0.18470588235294116,
+    "f1_macro": 0.15159740347153902
+  },
+  "leakage": "unseen",
+  "evaluation_time": 2.2148829119978473,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-24T04:57:42+00:00"
+}

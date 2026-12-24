@@ -1,0 +1,25 @@
+{
+  "task_name": "OccupancyDetectionLightRegression",
+  "task_type": "Regression",
+  "dataset_name": "OccupancyDetectionLight",
+  "dataset_revision": "zenodo:11236697",
+  "model_name": "moirai-1.1-base",
+  "model_revision": "a0358780de4cdd7ac7963b12ae9985d225d55026",
+  "mtseb_version": "0.1.0",
+  "code_commit": "dd295f88fbce3efdf50fca35bb0786ae40766cfc",
+  "is_code_modified": false,
+  "main_score": 0.5273784320468968,
+  "scores": {
+    "r2": 0.5273784320468968,
+    "rmse": 137.71884040428426,
+    "alpha": 1000.0
+  },
+  "leakage": "unseen",
+  "evaluation_time": 0.8407722020056099,
+  "hardware": {
+    "platform": "Linux-5.15.0-208-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "device": "cuda"
+  },
+  "date": "2026-12-23T16:03:34+00:00"
+}
